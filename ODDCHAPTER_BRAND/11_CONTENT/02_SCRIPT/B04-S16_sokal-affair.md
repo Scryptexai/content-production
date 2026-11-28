@@ -1,9 +1,9 @@
 # B04-S16 — Artikel Parodi yang Lolos Terbit
 
 **Slot target:** Selasa, 1 Desember 2026 · 21.00 WIB
-**Format:** YouTube Short 9:16 · target VO 42–50 detik
-**Status:** DRAF SKRIP BERBASIS SUMBER — belum direkam, belum dirender, belum
-boleh diunggah/dijadwalkan.
+**Format:** YouTube Short 9:16 · target VO internal 42–45 detik
+**Status:** DRAF PRODUKSI TERKENDALI — VO final internal dan visual
+original-only diotorisasi pemilik; belum boleh diunggah/dijadwalkan.
 
 ## Premis
 
@@ -27,7 +27,7 @@ argumen teknis, praktik editorial, kepercayaan antarbidang, dan etika hoaks.
 > nyaman: jika sebuah argumen memakai bahasa yang tidak bisa kita cek, kita harus
 > bertanya—siapa yang seharusnya memeriksanya, dan apakah kita sungguh mengerti?
 
-**Perkiraan:** 81 kata; ±42–50 detik pada pembacaan Indonesia yang jelas.
+**Perkiraan:** 81 kata; 42–45 detik pada VO final internal terukur.
 
 ## Ledger klaim narasi
 

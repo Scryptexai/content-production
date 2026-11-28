@@ -1,9 +1,9 @@
 # B04-S06 — Kuda yang Membaca Manusia
 
 **Slot target:** Minggu, 29 November 2026 · 12.00 WIB
-**Format:** YouTube Short 9:16 · target VO 40–48 detik
-**Status:** DRAF SKRIP BERBASIS SUMBER — belum direkam, belum dirender, belum
-boleh diunggah/dijadwalkan.
+**Format:** YouTube Short 9:16 · target VO internal 48–51 detik
+**Status:** DRAF PRODUKSI TERKENDALI — VO final internal dan visual
+original-only diotorisasi pemilik; belum boleh diunggah/dijadwalkan.
 
 ## Premis
 
@@ -31,7 +31,7 @@ memberikannya.
 > eksperimen, subjek kadang melihat petunjuk yang peneliti sendiri tidak tahu
 > sedang ia kirim.
 
-**Perkiraan:** 101 kata; ±40–48 detik pada pembacaan Indonesia yang jelas.
+**Perkiraan:** 101 kata; 48–51 detik pada VO final internal terukur.
 
 ## Ledger klaim narasi
 

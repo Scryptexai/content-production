@@ -17,6 +17,8 @@ import { ShortOutro, OUTRO_FRAMES } from "./scenes/ShortOutro";
 import { MapZoom, MapZoomProps } from "./scenes/MapZoom";
 import { SmongReview } from "./scenes/SmongReview";
 import { AK_EP12_PREPROD_FRAMES, SinarBangunPreprod } from "./scenes/SinarBangunPreprod";
+import { BATCH04_SHORTS } from "./batch04.generated";
+import { Batch04Short } from "./scenes/Batch04Short";
 
 const ease = Easing.bezier(...BRAND_BEZIER);
 
@@ -193,6 +195,20 @@ export const RemotionRoot: React.FC = () => (
       width={W}
       height={H}
     />
+    {/* Owner-authorized, original-only internal masters. They deliberately use
+        no external plates and remain blocked from upload until the release gate. */}
+    {BATCH04_SHORTS.map((entry) => (
+      <Composition
+        key={entry.id}
+        id={entry.id}
+        component={Batch04Short}
+        defaultProps={{ shortId: entry.id }}
+        durationInFrames={entry.durationInFrames}
+        fps={FPS}
+        width={W}
+        height={H}
+      />
+    ))}
     <Composition
       id="SHORT-OUTRO-9X16"
       component={ShortOutro}

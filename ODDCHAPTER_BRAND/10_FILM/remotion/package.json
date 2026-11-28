@@ -11,6 +11,8 @@
     "render": "npm run assets && node scripts/render.mjs",
     "render:ak-ep11-review": "node scripts/render-ak-ep11-remotion-review.mjs",
     "render:ak-ep12-review": "node scripts/render-ak-ep12-sinar-bangun-review.mjs",
+    "render:batch04-original-only": "node scripts/render-batch04-original-only.mjs",
+    "qc:batch04-original-only": "node scripts/qc-batch04-original-only.mjs",
     "validate": "node scripts/validate.mjs",
     "validate:ak-ep11-review": "node scripts/validate.mjs ../../../work/smong-simeulue/remotion-review/AK-EP11_smong-simeulue_remotion-review.mp4"
   },

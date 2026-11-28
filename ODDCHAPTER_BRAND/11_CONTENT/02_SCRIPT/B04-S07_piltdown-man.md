@@ -1,9 +1,9 @@
 # B04-S07 — Tulang yang Terlihat Terlalu Cocok
 
 **Slot target:** Minggu, 29 November 2026 · 18.00 WIB
-**Format:** YouTube Short 9:16 · target VO 38–46 detik
-**Status:** DRAF SKRIP BERBASIS SUMBER — belum direkam, belum dirender, belum
-boleh diunggah/dijadwalkan.
+**Format:** YouTube Short 9:16 · target VO internal 47–50 detik
+**Status:** DRAF PRODUKSI TERKENDALI — VO final internal dan visual
+original-only diotorisasi pemilik; belum boleh diunggah/dijadwalkan.
 
 ## Premis
 
@@ -29,7 +29,7 @@ menguji cerita yang tampak sangat meyakinkan.
 > Piltdown tidak runtuh karena satu orang menemukan jawaban ajaib. Ia runtuh
 > karena bahan fisik akhirnya boleh membantah cerita yang terlalu pas.
 
-**Perkiraan:** 95 kata; ±38–46 detik pada pembacaan Indonesia yang jelas.
+**Perkiraan:** 95 kata; 47–50 detik pada VO final internal terukur.
 
 ## Ledger klaim narasi
 

@@ -1,9 +1,9 @@
 # B04-S15 — Ketika Kertas Membantah Sensasi
 
 **Slot target:** Selasa, 1 Desember 2026 · 18.00 WIB
-**Format:** YouTube Short 9:16 · target VO 44–52 detik
-**Status:** DRAF SKRIP BERBASIS SUMBER — belum direkam, belum dirender, belum
-boleh diunggah/dijadwalkan.
+**Format:** YouTube Short 9:16 · target VO internal 54–57 detik
+**Status:** DRAF PRODUKSI TERKENDALI — VO final internal dan visual
+original-only diotorisasi pemilik; belum boleh diunggah/dijadwalkan.
 
 ## Premis
 
@@ -30,7 +30,7 @@ teks yang teliti.
 > Pelajaran kasus ini bukan soal tulisan tangan yang mirip. Dokumen harus lolos
 > tiga hal sekaligus: bahannya, asal-usulnya, dan ceritanya sendiri.
 
-**Perkiraan:** 103 kata; ±44–52 detik pada pembacaan Indonesia yang jelas.
+**Perkiraan:** 103 kata; 54–57 detik pada VO final internal terukur.
 
 ## Ledger klaim narasi
 

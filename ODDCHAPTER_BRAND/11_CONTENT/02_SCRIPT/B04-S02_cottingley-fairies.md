@@ -1,9 +1,9 @@
 # B04-S02 — Lima Foto Peri dan Surat yang Tersisa
 
 **Slot target:** Sabtu, 28 November 2026 · 12.00 WIB
-**Format:** YouTube Short 9:16 · target VO 46–55 detik
-**Status:** DRAF SKRIP BERBASIS SUMBER — belum direkam, belum dirender, belum
-boleh diunggah/dijadwalkan.
+**Format:** YouTube Short 9:16 · target VO internal 54–57 detik
+**Status:** DRAF PRODUKSI TERKENDALI — VO final internal dan visual
+original-only diotorisasi pemilik; belum boleh diunggah/dijadwalkan.
 
 ## Premis
 
@@ -30,7 +30,7 @@ ketika orang dewasa memberinya otoritas.
 > Jadi, yang runtuh bukan cuma satu foto. Yang diuji adalah kebiasaan kita:
 > menganggap kamera selalu lebih jujur daripada orang yang memegangnya.
 
-**Perkiraan:** 115 kata; ±46–55 detik pada pembacaan Indonesia yang jelas.
+**Perkiraan:** 115 kata; 54–57 detik pada VO final internal terukur.
 
 ## Ledger klaim narasi
 

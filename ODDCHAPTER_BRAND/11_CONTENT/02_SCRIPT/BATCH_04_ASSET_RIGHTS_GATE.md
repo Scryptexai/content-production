@@ -2,12 +2,15 @@
 
 **Tanggal pemeriksaan:** 6 November 2026
 **Ruang lingkup:** B04-S02, B04-S06, B04-S07, B04-S15, B04-S16
-**Status keseluruhan:** `0 ASET CLEARED · JANGAN RENDER · JANGAN BUAT THUMBNAIL / MASTER / QUEUE`
+**Status pihak ketiga:** `0 ASET PIHAK KETIGA CLEARED`
+**Pengecualian pemilik:** `ORIGINAL-ONLY INTERNAL MASTER UNTUK B04-S02/S06/S07/S15/S16`
 
 Dokumen ini menerjemahkan hasil review sumber menjadi pagar aset. Ia **bukan**
 manifest aset final dan tidak mengizinkan unduhan, screenshot, crop, AI-image,
-footage, musik, atau penggunaan ulang. Status `SOURCE READ` selalu berbeda dari
-status hak pakai visual.
+footage, musik, atau penggunaan ulang dari pihak ketiga. Status `SOURCE READ`
+selalu berbeda dari status hak pakai visual. Pengecualian owner yang dicatat di
+`BATCH_04_OWNER_PRODUCTION_EXCEPTION.md` hanya membolehkan diagram dan tipografi
+orisinal untuk lima internal master; tidak memberi hak atas materi pihak ketiga.
 
 ## Aturan yang berlaku untuk kelima episode
 
@@ -74,6 +77,8 @@ Semua syarat berikut wajib dipenuhi per episode, bukan sekali untuk batch:
 - VO final, caption timing, dan persetujuan naskah tetap merupakan gerbang
   sendiri setelah hak aset.
 
-Sampai kondisi itu terpenuhi, tidak boleh ada komposisi Remotion Batch 04,
-render, master, thumbnail, Drive verification, metadata unggah, atau request
-queue. Semua slot Batch 04 tetap `DO_NOT_QUEUE`.
+Sampai kondisi itu terpenuhi, tidak boleh ada aset pihak ketiga, thumbnail,
+Drive verification, metadata unggah, atau request queue Batch 04. Pengecualian
+pemilik hanya mengizinkan komposisi/render **internal master candidate**
+original-only untuk B04-S02/S06/S07/S15/S16. Semua 16 slot tetap
+`DO_NOT_QUEUE`; sebelas slot tanpa skrip tetap tidak boleh dirender.
