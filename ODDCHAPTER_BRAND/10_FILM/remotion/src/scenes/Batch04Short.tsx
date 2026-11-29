@@ -66,12 +66,17 @@ const Motif: React.FC<{ type: Batch04Motif; progress: number }> = ({ type, progr
 
   if (type === "document") {
     return (
-      <svg viewBox="0 0 800 800" style={common} aria-label="Diagram pemeriksaan dokumen orisinal">
-        <rect x="151" y="102" width="448" height="562" rx="22" fill="none" stroke={C.sage} strokeWidth="4" />
-        <rect x="216" y="172" width="319" height="19" rx="9" fill={C.orange} />
-        {[244, 306, 368, 430, 492].map((y, index) => <rect key={y} x="216" y={y} width={index % 2 ? 248 : 294} height="11" rx="5" fill={C.sage} />)}
-        <circle cx="557" cy="580" r="83" fill="none" stroke={C.orange} strokeWidth="12" strokeDasharray="11 15" />
-        <path d="M556 522V638M498 580H614" stroke={C.orange} strokeWidth="10" strokeLinecap="round" />
+      <svg viewBox="0 0 800 800" style={common} aria-label="Diagram verifikasi orisinal">
+        <path d="M196 571L398 160L604 571Z" fill="none" stroke={C.sage} strokeWidth="4" />
+        {[{ x: 398, y: 160 }, { x: 196, y: 571 }, { x: 604, y: 571 }].map(({ x, y }, index) => (
+          <g key={`${x}-${y}`}>
+            <circle cx={x} cy={y} r="54" fill={C.ink} stroke={index === 0 ? C.orange : C.sage} strokeWidth="10" />
+            <circle cx={x} cy={y} r="20" fill={index === 0 ? C.orange : C.sage} />
+          </g>
+        ))}
+        <path d="M270 412H526M310 490H486" stroke={C.sage} strokeWidth="9" strokeLinecap="round" opacity="0.75" />
+        <circle cx="398" cy="414" r="113" fill="none" stroke={C.orange} strokeWidth="2" strokeDasharray="12 20" />
+        <path d="M378 414L394 430L430 388" fill="none" stroke={C.orange} strokeWidth="12" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
     );
   }
@@ -107,6 +112,65 @@ const KineticLine: React.FC<{ text: string; age: number; delay: number; large?: 
           </span>
         );
       })}
+    </div>
+  );
+};
+
+const TRACE_LABELS: Record<Batch04Motif, string[]> = {
+  lens: ["FRAME", "ULANG", "BANDINGKAN", "PERIKSA", "SIMPULKAN"],
+  signal: ["PERTANYAAN", "PENGAMAT", "ISYARAT", "RESPONS"],
+  specimen: ["SAMPEL", "UJI", "BANDINGKAN", "TEMUAN"],
+  document: ["BAHAN", "FORENSIK", "ARSIP", "TEKS"],
+  argument: ["KLAIM", "BACA", "UJI", "TANGGAPAN"],
+};
+
+const TRACE_POINTS: Record<Batch04Motif, Array<[number, number]>> = {
+  lens: [[86, 126], [235, 92], [386, 145], [535, 78], [688, 126]],
+  signal: [[86, 132], [286, 132], [496, 70], [688, 132]],
+  specimen: [[92, 82], [280, 164], [486, 89], [688, 142]],
+  document: [[108, 161], [397, 64], [686, 161], [397, 208]],
+  argument: [[92, 75], [282, 148], [495, 74], [689, 149]],
+};
+
+/** A motion-only evidence trace. It is deliberately an abstract process diagram,
+ * not a simulated photograph, paper, fossil, animal, or historical object. */
+const EvidenceTrace: React.FC<{ motif: Batch04Motif; age: number; sceneIndex: number }> = ({ motif, age, sceneIndex }) => {
+  const points = TRACE_POINTS[motif];
+  const labels = TRACE_LABELS[motif];
+  const reveal = interpolate(age, [22, 52], [0, 1], { ...clamp, easing: ease });
+  const sweep = interpolate(age, [10, 92], [-80, 860], clamp);
+  const active = Math.min(points.length - 1, Math.max(0, Math.floor((age - 30) / 18)));
+  const pulse = 0.82 + Math.sin((age + sceneIndex * 9) / 6) * 0.12;
+  const pathData = points.map(([x, y], index) => `${index ? "L" : "M"}${x} ${y}`).join(" ");
+
+  return (
+    <div style={{ position: "absolute", left: MARGIN, right: MARGIN, top: 1124, height: 322, opacity: reveal, transform: `translateY(${(1 - reveal) * 26}px)` }}>
+      <div style={{ position: "absolute", inset: 0, overflow: "hidden", borderTop: `1px solid ${C.sage}55`, borderBottom: `1px solid ${C.sage}33` }}>
+        <div style={{ position: "absolute", inset: 0, opacity: 0.22, background: `linear-gradient(90deg, transparent 0%, transparent ${Math.max(0, sweep - 120)}px, ${C.orange} 0px, transparent ${sweep + 100}px, transparent 100%)` }} />
+        <svg viewBox="0 0 800 250" style={{ position: "absolute", left: "50%", top: 26, width: 800, height: 250, transform: "translateX(-50%)" }} aria-label="Jejak pemeriksaan orisinal">
+          <path d={pathData} fill="none" stroke={C.sage} strokeWidth="3" opacity="0.44" />
+          <path d={pathData} fill="none" stroke={C.orange} strokeWidth="5" strokeDasharray="18 32" strokeDashoffset={-age * 2} opacity="0.9" />
+          {points.map(([x, y], index) => {
+            const isActive = index <= active;
+            const scale = index === active ? pulse : 1;
+            return (
+              <g key={`${x}-${y}`} transform={`translate(${x} ${y}) scale(${scale})`}>
+                <circle r="27" fill={C.ink} stroke={isActive ? C.orange : C.sage} strokeWidth={isActive ? 7 : 3} />
+                <circle r={isActive ? 8 : 4} fill={isActive ? C.orange : C.sage} />
+              </g>
+            );
+          })}
+        </svg>
+        <div style={{ position: "absolute", top: 25, left: 0, right: 0, display: "flex", justifyContent: "space-between", fontFamily: "Inter", fontWeight: 600, fontSize: 16, letterSpacing: "0.17em", color: C.sage }}>
+          <span>JEJAK PEMERIKSAAN · {String(sceneIndex + 1).padStart(2, "0")}</span>
+          <span>VISUALISASI ORISINAL</span>
+        </div>
+        <div style={{ position: "absolute", bottom: 23, left: 0, right: 0, display: "flex", justifyContent: "space-between", gap: 12 }}>
+          {labels.slice(0, points.length).map((label, index) => (
+            <span key={label} style={{ flex: 1, textAlign: index === 0 ? "left" : index === points.length - 1 ? "right" : "center", fontFamily: "Inter", fontWeight: 600, fontSize: 15, letterSpacing: "0.12em", color: index <= active ? C.ivory : C.sage, opacity: index <= active ? 0.84 : 0.6 }}>{label}</span>
+          ))}
+        </div>
+      </div>
     </div>
   );
 };
@@ -154,6 +218,7 @@ const Scene: React.FC<{ item: Batch04Short; scene: Batch04Scene; frame: number; 
         </div>
       </div>
 
+      <EvidenceTrace motif={scene.motif} age={age} sceneIndex={sceneIndex} />
       <div style={{ position: "absolute", right: MARGIN - 16, bottom: 388, fontFamily: "Space Grotesk", fontWeight: 700, fontSize: scene.stamp.length <= 2 ? 274 : 152, lineHeight: 0.84, letterSpacing: "-0.09em", color: C.ivory, opacity: 0.075, transform: `translateY(${(1 - inScene) * 30}px)` }}>{scene.stamp}</div>
 
       <div style={{ position: "absolute", left: MARGIN, right: MARGIN, bottom: 98, opacity: sourceIn }}>
