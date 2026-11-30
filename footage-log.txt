@@ -1,23 +1,32 @@
-forest: 24 kandidat
-river: 24 kandidat
-camera: 22 kandidat
-photo: 19 kandidat
-paper: 11 kandidat
-scissors: 17 kandidat
-writing: 21 kandidat
-horse: 23 kandidat
-stable: 18 kandidat
-people office: 24 kandidat
-hands: 23 kandidat
-rocks: 24 kandidat
-mountain: 19 kandidat
-science: 4 kandidat
-laboratory: 3 kandidat
-books: 21 kandidat
-newspaper: 4 kandidat
-printing: 23 kandidat
-desk: 22 kandidat
-library: 1 kandidat
-typewriter: 0 kandidat
-meeting: 18 kandidat
-kandidat -> /home/runner/work/content-production/content-production/footage-candidates-batch04-round2.json
+  ok: b04_s02_branch (1634 KB)
+  ok: b04_s02_vintage_camera (1918 KB)
+  ok: b04_s02_lens (2301 KB)
+  ok: b04_s02_scissors (1891 KB)
+  ok: b04_s02_pencil (2773 KB)
+  ok: b04_s02_sunrays (2918 KB)
+  ok: b04_s06_white_horse (3663 KB)
+  ok: b04_s06_ranch_horse (4676 KB)
+  ok: b04_s06_two_horses (4154 KB)
+  ok: b04_s06_wooden_horse (1837 KB)
+  ok: b04_s06_conference_seats (1791 KB)
+  ok: b04_s06_audience (2035 KB)
+  ok: b04_s07_moss_rocks (3139 KB)
+  ok: b04_s07_red_rocks (4617 KB)
+  ok: b04_s07_rocky_landscape (4644 KB)
+  ok: b04_s07_bookshelf (2278 KB)
+  ok: b04_s07_notebooks (1817 KB)
+  ok: b04_s07_misty_rocks (3296 KB)
+  ok: b04_s15_newsstand (1897 KB)
+  ok: b04_s15_newspaper (1040 KB)
+  ok: b04_s15_printer (1448 KB)
+  ok: b04_s15_paperwork (1598 KB)
+  ok: b04_s15_whiteboard (2187 KB)
+  ok: b04_s15_concentrating (1722 KB)
+  ok: b04_s16_student (1640 KB)
+  ok: b04_s16_studying (1471 KB)
+  ok: b04_s16_typing (1620 KB)
+  ok: b04_s16_books_laptop (2180 KB)
+  ok: b04_s16_reading (1622 KB)
+  ok: b04_s16_notebook (1560 KB)
+  ok: b04_s16_meeting (888 KB)
+{"ok": 31, "failed": 0}
