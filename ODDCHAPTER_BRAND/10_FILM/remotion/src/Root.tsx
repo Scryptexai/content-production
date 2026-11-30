@@ -18,7 +18,9 @@ import { MapZoom, MapZoomProps } from "./scenes/MapZoom";
 import { SmongReview } from "./scenes/SmongReview";
 import { AK_EP12_PREPROD_FRAMES, SinarBangunPreprod } from "./scenes/SinarBangunPreprod";
 import { BATCH04_SHORTS } from "./batch04.generated";
+import { BATCH04_FOOTAGE_SHORTS } from "./batch04.footage.generated";
 import { Batch04Short } from "./scenes/Batch04Short";
+import { Batch04FootageShort } from "./scenes/Batch04FootageShort";
 
 const ease = Easing.bezier(...BRAND_BEZIER);
 
@@ -202,6 +204,20 @@ export const RemotionRoot: React.FC = () => (
         key={entry.id}
         id={entry.id}
         component={Batch04Short}
+        defaultProps={{ shortId: entry.id }}
+        durationInFrames={entry.durationInFrames}
+        fps={FPS}
+        width={W}
+        height={H}
+      />
+    ))}
+    {/* Footage-led internal-review successors: Coverr stock is labelled as
+        illustration and does not represent archival evidence. */}
+    {BATCH04_FOOTAGE_SHORTS.map((entry) => (
+      <Composition
+        key={entry.id}
+        id={entry.id}
+        component={Batch04FootageShort}
         defaultProps={{ shortId: entry.id }}
         durationInFrames={entry.durationInFrames}
         fps={FPS}
