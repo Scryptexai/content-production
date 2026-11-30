@@ -1,0 +1,41 @@
+{
+  "episode": "BATCH04-FOOTAGE-REVIEW-V1",
+  "purpose": "Build-only source set for the five Batch 04 footage-led internal review cuts. All clips are from the previously recorded Coverr candidate manifest; no historical/archive material, AI-labelled media, existing Drive assets, or prior ODDCHAPTER clip is included. Each clip must be labelled on-screen as stock illustration and remains ineligible for public release until the rights gate and final editorial review are complete.",
+  "picks": [
+    {"name":"b04_s02_branch","title":"Water droplets on a branch","base":"coverr-water-droplets-on-a-branch-7524","playback":"Znbqhu01M3HqLTEImFgxLUrDoFASrczhj"},
+    {"name":"b04_s02_vintage_camera","title":"Man taking photos with a vintage camera","base":"coverr-man-taking-photos-with-a-vintage-camera-2789","playback":"8Bc7ThsmnaRsBc1DXC8azbKUTcRiUPaH"},
+    {"name":"b04_s02_lens","title":"Inspecting a camera lens","base":"coverr-inspecting-a-camera-lens-1229","playback":"tZ8JHIQOdYWGSC9TRhdzFZDyjN5tyGB3"},
+    {"name":"b04_s02_scissors","title":"Cutting cardboard with scissors","base":"coverr-cutting-cardboard-with-scissors-8951","playback":"EHY00TTVPpFNDlTv02ClIlUWE01023YKHg99"},
+    {"name":"b04_s02_pencil","title":"Pencil writing and erasing","base":"coverr-pencil-writing-and-erasing-7073","playback":"D1tFxc02f2Gg55zev8Yr7zbyt01FxcsdA02"},
+    {"name":"b04_s02_sunrays","title":"Sun rays coming through the branches","base":"coverr-sun-rays-coming-through-the-branches-1767","playback":"0073Wuk00fv018sI900ZvJdPti7sRmbrH01Aj"},
+
+    {"name":"b04_s06_white_horse","title":"White horse","base":"coverr-white-horse-3376","playback":"koa802gCvzaGIzFwPiSwQ3q9Nn008qN400F"},
+    {"name":"b04_s06_ranch_horse","title":"Horse in the ranch","base":"coverr-horse-in-the-ranch-2709","playback":"gk6Csj3e01pyBLw01a019D5aJseIm4uoAdM"},
+    {"name":"b04_s06_two_horses","title":"Two horses meeting","base":"coverr-two-horses-meeting-949","playback":"RtbpYge49fcNhf1C01ND2EF7I7017PUcg5"},
+    {"name":"b04_s06_wooden_horse","title":"Wooden horse sculpture","base":"coverr-wooden-horse-sculpture-4079","playback":"E6BDr7dfcfUxIWRUWB51UZCjLkB8e9hQ"},
+    {"name":"b04_s06_conference_seats","title":"Conference seats","base":"coverr-conference-seats-2895","playback":"00NV2E01i7E2026WjdWVnOS1nU7Svo4RXUO"},
+    {"name":"b04_s06_audience","title":"Audience","base":"coverr-audience-5684","playback":"uywZ7Y015MF1y7c4kRmESEskHF2gTDUjn"},
+
+    {"name":"b04_s07_moss_rocks","title":"Rocks covered in moss","base":"coverr-rocks-covered-in-moss-3033","playback":"2wGk6E01Ff3tJ4CLiQcr2MFydgfC502VVD"},
+    {"name":"b04_s07_red_rocks","title":"Red rocks in Salta, Argentina","base":"coverr-red-rocks-in-salta-argentina-4265","playback":"mZ6j0002nJdgzPAdeeT6tmKgUZm96sgb9A"},
+    {"name":"b04_s07_rocky_landscape","title":"Rocky landscape in Salta, Argentina","base":"coverr-rocky-landscape-in-salta-argentina-9348","playback":"g01cdcFhvxXT00O9ngLvCXEt87clPLmGwX"},
+    {"name":"b04_s07_bookshelf","title":"Picking up a book from the bookshelf","base":"coverr-picking-up-a-book-from-the-bookshelf-7954","playback":"XKKIvUFTUGtOJnUeAklmLd01YEkOSaAMP"},
+    {"name":"b04_s07_notebooks","title":"Glasses and notebooks on a desk","base":"coverr-glasses-and-notebooks-on-a-desk-8941","playback":"ULPgni9yGTA4HctE9daFZPNtb8TCsJto"},
+    {"name":"b04_s07_misty_rocks","title":"Misty rocks in Salta, Argentina","base":"coverr-misty-rocks-in-salta-argentina-9955","playback":"euaPfckWZLLaxv3XG1Ybb4urbyLK754z"},
+
+    {"name":"b04_s15_newsstand","title":"Queue to a newspaper store","base":"coverr-queue-to-a-newspaper-store-568","playback":"U3iQ2aKvdBiOtUWEeOkNtlezivx5UHR5"},
+    {"name":"b04_s15_newspaper","title":"Man puts away his laptop and reads a newspaper","base":"coverr-man-puts-away-his-laptop-and-reads-a-newspaper-3710","playback":"6PWMYAmu45DgyTogRiX4IeOZuPUf01mkj"},
+    {"name":"b04_s15_printer","title":"A printer at work in the office","base":"coverr-a-printer-at-work-in-the-office-5252","playback":"x02kP01Yxm8hF2Xrkx5GKkoppWF6hekZ62"},
+    {"name":"b04_s15_paperwork","title":"Looking at paperwork","base":"coverr-looking-at-paperwork-2175","playback":"ZTI00tyuxTIBF7kEhCkTKOkGlS02102abJn"},
+    {"name":"b04_s15_whiteboard","title":"Writing on a white board","base":"coverr-writing-on-a-white-board-3096","playback":"vFTHYg5LW9G1Z6SzaUaumMg8K7QYgCIz"},
+    {"name":"b04_s15_concentrating","title":"Man concentrating","base":"coverr-man-concentrating-7147","playback":"boHhFUiR029ERNQ00DCtMmvF4Cf02qX5buT"},
+
+    {"name":"b04_s16_student","title":"Focused Student Studying with Laptop and Tablet at Park","base":"coverr-focused-student-with-digital-devices"},
+    {"name":"b04_s16_studying","title":"Studying","base":"coverr-studying-9024","playback":"Y01pk01dAUC4AIEtXEyKY58dxRyqgPgqWs"},
+    {"name":"b04_s16_typing","title":"Typing on laptop","base":"coverr-typing-on-laptop-5877","playback":"D7D00MDlf9inAEac8ivmZ4Q5bJMNLwIOs"},
+    {"name":"b04_s16_books_laptop","title":"Taking out books and a laptop","base":"coverr-taking-out-books-and-a-laptop-2126","playback":"yy02fuL00Tz2FTHc1vWcfBwxjEbXI3sYgW"},
+    {"name":"b04_s16_reading","title":"Reading a book","base":"coverr-reading-a-book-2378","playback":"DY9eNRnrvn00ZyE5zen83jlhCWnKHLYy5"},
+    {"name":"b04_s16_notebook","title":"Flicking through a notebook","base":"coverr-flicking-through-a-notebook-7162","playback":"kt00A8RZjNSwXrpa5Anw02T4k6LYojEINj"},
+    {"name":"b04_s16_meeting","title":"Conference meeting","base":"coverr-conference-meeting-9389","playback":"AZmIRPxzoQ01JPGGEK01KPcsWwcqTYaFrG"}
+  ]
+}

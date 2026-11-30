@@ -1,0 +1,8 @@
+{
+  "episode": "BATCH04-FOOTAGE-REVIEW-V1",
+  "mode": "picks",
+  "picks": "tools/footage_picks/BATCH04-footage-review-v1.json",
+  "report": "footage-report-batch04-footage-review-v1.json",
+  "target_dir": "footage/batch04",
+  "catatan": "Unduh 31 klip Coverr yang sudah di-shortlist untuk membangun lima cut Batch 04 berbasis footage. Build ini hanya untuk internal review. Semua footage wajib tampil sebagai ilustrasi stok; tidak membuat clearance akhir, master publik, jadwal, atau request queue. Setelah unduh, setiap klip harus melalui preview visual dan audit hak/reuse final sebelum render review dipromosikan ke tahap rilis."
+}
