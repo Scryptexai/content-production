@@ -1,11 +1,24 @@
-  ok: piri_boats_sailing (6577 KB)
-  ok: piri_sea_sao_vicente (2121 KB)
-  ok: piri_atlantic_sunset (1959 KB)
-  ok: piri_pages_notebook (2442 KB)
-  ok: piri_reading_night (1629 KB)
-  ok: baghdad_pottery (4796 KB)
-  ok: baghdad_writing_notebook (1723 KB)
-  ok: baghdad_oldman_writing (2116 KB)
-  ok: baghdad_elder_writing (1954 KB)
-  ok: baghdad_writing_coffee (2316 KB)
-{"ok": 10, "failed": 0}
+woodland stream: 0 kandidat
+vintage camera: 17 kandidat
+paper craft scissors: 2 kandidat
+handwriting letter: 4 kandidat
+photo negatives: 0 kandidat
+horse field: 24 kandidat
+horse close up calm: 0 kandidat
+observer classroom: 0 kandidat
+subtle hand gesture: 0 kandidat
+rocks geology: 0 kandidat
+laboratory microscope: 0 kandidat
+laboratory gloves specimen: 0 kandidat
+museum storage shelves: 0 kandidat
+newspaper printing press: 0 kandidat
+paper texture macro: 0 kandidat
+thread macro: 0 kandidat
+document forensic laboratory: 0 kandidat
+archive shelves: 0 kandidat
+university library: 0 kandidat
+academic writing: 0 kandidat
+typewriter hands: 0 kandidat
+reading journal library: 0 kandidat
+discussion table university: 0 kandidat
+kandidat -> /home/runner/work/content-production/content-production/footage-candidates-batch04.json
