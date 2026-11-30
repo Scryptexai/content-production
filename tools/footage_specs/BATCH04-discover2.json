@@ -1,0 +1,31 @@
+{
+  "episode": "BATCH04",
+  "mode": "discover",
+  "target_dir": "footage/batch04",
+  "candidates_out": "footage-candidates-batch04-round2.json",
+  "catatan": "Putaran discover kedua memakai query katalog yang lebih lebar setelah query tematik pertama hampir seluruhnya kosong. Hasil bukan izin pakai dan bukan pilihan final. Tolak setiap user-ai-generation, kandidat dengan unsur sensitif, serta base filename yang sudah muncul pada footage/manifes ODDCHAPTER sebelumnya.",
+  "queries": [
+    {"q": "forest", "want": 12},
+    {"q": "river", "want": 12},
+    {"q": "camera", "want": 12},
+    {"q": "photo", "want": 12},
+    {"q": "paper", "want": 12},
+    {"q": "scissors", "want": 10},
+    {"q": "writing", "want": 12},
+    {"q": "horse", "want": 12},
+    {"q": "stable", "want": 10},
+    {"q": "people office", "want": 12},
+    {"q": "hands", "want": 12},
+    {"q": "rocks", "want": 12},
+    {"q": "mountain", "want": 12},
+    {"q": "science", "want": 12},
+    {"q": "laboratory", "want": 12},
+    {"q": "books", "want": 12},
+    {"q": "newspaper", "want": 12},
+    {"q": "printing", "want": 12},
+    {"q": "desk", "want": 12},
+    {"q": "library", "want": 12},
+    {"q": "typewriter", "want": 12},
+    {"q": "meeting", "want": 12}
+  ]
+}
