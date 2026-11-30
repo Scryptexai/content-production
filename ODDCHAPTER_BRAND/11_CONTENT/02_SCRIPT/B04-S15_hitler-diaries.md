@@ -2,8 +2,9 @@
 
 **Slot target:** Selasa, 1 Desember 2026 · 18.00 WIB
 **Format:** YouTube Short 9:16 · target VO internal 54–57 detik
-**Status:** DRAF PRODUKSI TERKENDALI — VO final internal dan visual
-original-only diotorisasi pemilik; belum boleh diunggah/dijadwalkan.
+**Status:** DRAF PRODUKSI TERKENDALI — VO final internal tersedia. Pemilik
+meminta master baru berbasis foto/footage per scene; asset clearance, render, dan
+caption final masih wajib sebelum video boleh diunggah/dijadwalkan.
 
 ## Premis
 

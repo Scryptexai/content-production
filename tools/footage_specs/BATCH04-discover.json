@@ -1,0 +1,32 @@
+{
+  "episode": "BATCH04",
+  "mode": "discover",
+  "target_dir": "footage/batch04",
+  "candidates_out": "footage-candidates-batch04.json",
+  "catatan": "Discover saja, tanpa unduhan. Kandidat ini untuk lima Shorts Batch 04 yang arahan visualnya diubah pemilik menjadi footage/foto per scene. Semua kandidat harus dipilih manual, diperiksa terhadap reuse seluruh episode ODDCHAPTER, lalu dicatat di manifest clearance sebelum dipakai. Tidak ada query Nazi, dokumen Hitler, foto anak Cottingley, atau rekonstruksi hominin.",
+  "queries": [
+    {"q": "woodland stream", "want": 8},
+    {"q": "vintage camera", "want": 8},
+    {"q": "paper craft scissors", "want": 8},
+    {"q": "handwriting letter", "want": 8},
+    {"q": "photo negatives", "want": 8},
+    {"q": "horse field", "want": 8},
+    {"q": "horse close up calm", "want": 8},
+    {"q": "observer classroom", "want": 8},
+    {"q": "subtle hand gesture", "want": 8},
+    {"q": "rocks geology", "want": 8},
+    {"q": "laboratory microscope", "want": 8},
+    {"q": "laboratory gloves specimen", "want": 8},
+    {"q": "museum storage shelves", "want": 8},
+    {"q": "newspaper printing press", "want": 8},
+    {"q": "paper texture macro", "want": 8},
+    {"q": "thread macro", "want": 8},
+    {"q": "document forensic laboratory", "want": 8},
+    {"q": "archive shelves", "want": 8},
+    {"q": "university library", "want": 8},
+    {"q": "academic writing", "want": 8},
+    {"q": "typewriter hands", "want": 8},
+    {"q": "reading journal library", "want": 8},
+    {"q": "discussion table university", "want": 8}
+  ]
+}

@@ -1,9 +1,14 @@
-# Batch 04 — QC visualisasi v2 internal master candidate
+# Batch 04 — QC visualisasi v2 (artefak internal, disupersede)
 
 **Tanggal render/QC:** 6 November 2026
-**Klasifikasi:** `INTERNAL_MASTER_CANDIDATE · VISUALISASI V2 · DRIVE-VERIFIED · BUKAN MASTER PUBLIK`
+**Klasifikasi:** `INTERNAL_QC_ARTIFACT · VISUALISASI V2 · DRIVE-VERIFIED · BUKAN MASTER PUBLIK`
 **Kebijakan visual:** diagram dan tipografi orisinal saja, berdasarkan
 `02_SCRIPT/BATCH_04_OWNER_PRODUCTION_EXCEPTION.md`.
+
+> **Status terkini:** pemilik menolak pass ini sebagai bentuk visual rilis karena
+> ia tidak menyajikan footage/foto per scene. Dokumen ini mempertahankan bukti
+> render dan QC saja; pass v2 tidak boleh dipakai untuk upload atau penjadwalan.
+> Master berikutnya wajib memakai asset manifest foto/footage yang telah cleared.
 
 Lima master berikut dirender dengan `@remotion/renderer` memakai Chromium
 `@sparticuz/chromium` 153.0.8010.0. Tidak ada foto, scan, arsip, footage stok,
@@ -62,8 +67,8 @@ dan outro sumber. Tidak ada visual yang menyerupai foto/arsip.
 Kelima master visualisasi v2 diunggah sebagai kandidat review ke subfolder
 [`VISUALISASI V2 — INTERNAL MASTER CANDIDATES — DO NOT UPLOAD`](https://drive.google.com/drive/folders/1yV-4xCb0NYlkwsofqPCD8ZelQA0qMYfM).
 Ukuran remote dan MD5 Drive cocok dengan berkas lokal sebelum/ sesudah upload.
-Folder induk tetap menyimpan pass v1 sebagai riwayat review; pass v2 di bawah
-adalah satu-satunya candidate yang harus direview untuk keputusan rilis.
+Folder induk tetap menyimpan pass v1 sebagai riwayat review. Kedua pass tidak
+lagi menjadi kandidat rilis setelah arahan pemilik meminta footage/foto per scene.
 
 | Slot | Drive file ID | Ukuran Drive | MD5 lokal = Drive |
 |---|---|---:|---|

@@ -3,14 +3,15 @@
 **Tanggal pemeriksaan:** 6 November 2026
 **Ruang lingkup:** B04-S02, B04-S06, B04-S07, B04-S15, B04-S16
 **Status pihak ketiga:** `0 ASET PIHAK KETIGA CLEARED`
-**Pengecualian pemilik:** `ORIGINAL-ONLY INTERNAL MASTER UNTUK B04-S02/S06/S07/S15/S16`
+**Arah visual pemilik terbaru:** `FOTO/FOOTAGE PER SCENE · CLEARANCE WAJIB`
 
-Dokumen ini menerjemahkan hasil review sumber menjadi pagar aset. Ia **bukan**
-manifest aset final dan tidak mengizinkan unduhan, screenshot, crop, AI-image,
-footage, musik, atau penggunaan ulang dari pihak ketiga. Status `SOURCE READ`
-selalu berbeda dari status hak pakai visual. Pengecualian owner yang dicatat di
-`BATCH_04_OWNER_PRODUCTION_EXCEPTION.md` hanya membolehkan diagram dan tipografi
-orisinal untuk lima internal master; tidak memberi hak atas materi pihak ketiga.
+Dokumen ini menerjemahkan hasil review sumber menjadi pagar aset. Arahan pemilik
+terbaru meminta foto/footage nyata per scene narasi dan membatalkan original-only
+sebagai bentuk visual rilis final. Namun arahan itu **bukan** manifest aset final
+dan belum mengizinkan unduhan, screenshot, crop, AI-image, footage, musik, atau
+penggunaan ulang dari pihak ketiga. Status `SOURCE READ` selalu berbeda dari
+status hak pakai visual. Rincian keputusan terbaru ada di
+`BATCH_04_OWNER_PRODUCTION_EXCEPTION.md`.
 
 ## Aturan yang berlaku untuk kelima episode
 
@@ -25,6 +26,17 @@ orisinal untuk lima internal master; tidak memberi hak atas materi pihak ketiga.
    kandidat atau file yang dipilih untuk Batch 04.
 5. Tidak ada sumber musik, SFX, thumbnail, peta, footage, scan, atau foto yang
    dinilai cleared dalam dokumen ini.
+
+## Pola visual yang diminta pemilik — belum clearance
+
+Rilis final lima video harus memakai footage atau foto per beat (target cut
+3–5 detik) dengan zoom/pan/cut dan point text Remotion. Untuk menjaga kebaruan,
+setiap klip stok harus kandidat baru untuk Batch 04; file atau klip yang pernah
+muncul dalam episode ODDCHAPTER sebelumnya tidak boleh dipilih lagi. Footage
+stok selalu diberi label `ILUSTRASI · FOOTAGE STOK` di layar dan credit sumber
+pada outro/deskripsi. Foto/arsip faktual memerlukan credit per-file sesuai
+lisensinya; bila foto tidak dapat dibersihkan, beat itu memakai footage ilustrasi
+baru yang diberi label, bukan salinan/palsuan foto arsip.
 
 ## Matriks hak menurut episode
 
@@ -77,8 +89,8 @@ Semua syarat berikut wajib dipenuhi per episode, bukan sekali untuk batch:
 - VO final, caption timing, dan persetujuan naskah tetap merupakan gerbang
   sendiri setelah hak aset.
 
-Sampai kondisi itu terpenuhi, tidak boleh ada aset pihak ketiga, thumbnail,
-Drive verification, metadata unggah, atau request queue Batch 04. Pengecualian
-pemilik hanya mengizinkan komposisi/render **internal master candidate**
-original-only untuk B04-S02/S06/S07/S15/S16. Semua 16 slot tetap
+Sampai kondisi itu terpenuhi, tidak boleh ada aset pihak ketiga di master
+rilis, thumbnail final, metadata unggah, atau request queue Batch 04. Pass
+original-only terdahulu hanya menjadi artefak QC internal dan tidak boleh
+mewakili bentuk visual rilis yang diminta pemilik sekarang. Semua 16 slot tetap
 `DO_NOT_QUEUE`; sebelas slot tanpa skrip tetap tidak boleh dirender.

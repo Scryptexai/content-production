@@ -8,16 +8,16 @@
   "approval": {
     "ownerDecision": "source_then_script_then_production_then_schedule",
     "status": "NOT_APPROVED_FOR_UPLOAD",
-    "reason": "B04-S02/S06/S07/S15/S16 have owner-authorized original-only visualisation-v2 internal master candidates, passed technical QC, and were verified in the dedicated Drive review folder. They still require final editorial review, final caption approval, and explicit public upload authorization. The existing GitHub Actions → Zernio → YouTube route will run a fresh credential preflight only after an approved one-video queue request is pushed. The other eleven rows have no production-eligible script."
+    "reason": "The owner rejected B04-S02/S06/S07/S15/S16 original-only visualisation v2 as release visuals and requested new photo/footage-driven Remotion masters. No third-party Batch 04 asset is cleared yet; the five rows require asset discovery, clearance, a new render/QC/Drive cycle, final captions, editorial review, and explicit upload authorization. The other eleven rows have no production-eligible script."
   },
   "slots": [
     {"slotId":"B04-S01","episodeId":null,"scheduledFor":"2026-11-28T07:00:00+07:00","scheduledForUtc":"2026-11-28T00:00:00Z","workingTopic":"Great Moon Hoax (1835)","researchStatus":"RESEARCH_CONTINUES","queueStatus":"DO_NOT_QUEUE"},
-    {"slotId":"B04-S02","episodeId":null,"scheduledFor":"2026-11-28T12:00:00+07:00","scheduledForUtc":"2026-11-28T05:00:00Z","workingTopic":"Cottingley Fairies","researchStatus":"VISUALISATION_V2_QC_DRIVE_VERIFIED_REVIEW_PENDING","queueStatus":"DO_NOT_QUEUE"},
+    {"slotId":"B04-S02","episodeId":null,"scheduledFor":"2026-11-28T12:00:00+07:00","scheduledForUtc":"2026-11-28T05:00:00Z","workingTopic":"Cottingley Fairies","researchStatus":"EXTERNAL_ASSET_DISCOVERY_AND_CLEARANCE_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
     {"slotId":"B04-S03","episodeId":null,"scheduledFor":"2026-11-28T18:00:00+07:00","scheduledForUtc":"2026-11-28T11:00:00Z","workingTopic":"Cardiff Giant","researchStatus":"RESEARCH_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
     {"slotId":"B04-S04","episodeId":null,"scheduledFor":"2026-11-28T21:00:00+07:00","scheduledForUtc":"2026-11-28T14:00:00Z","workingTopic":"Loch Ness Surgeon’s Photograph","researchStatus":"RESEARCH_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
     {"slotId":"B04-S05","episodeId":null,"scheduledFor":"2026-11-29T07:00:00+07:00","scheduledForUtc":"2026-11-29T00:00:00Z","workingTopic":"Mary Toft","researchStatus":"ETHICS_REVIEW_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
-    {"slotId":"B04-S06","episodeId":null,"scheduledFor":"2026-11-29T12:00:00+07:00","scheduledForUtc":"2026-11-29T05:00:00Z","workingTopic":"Clever Hans","researchStatus":"VISUALISATION_V2_QC_DRIVE_VERIFIED_REVIEW_PENDING","queueStatus":"DO_NOT_QUEUE"},
-    {"slotId":"B04-S07","episodeId":null,"scheduledFor":"2026-11-29T18:00:00+07:00","scheduledForUtc":"2026-11-29T11:00:00Z","workingTopic":"Piltdown Man","researchStatus":"VISUALISATION_V2_QC_DRIVE_VERIFIED_REVIEW_PENDING","queueStatus":"DO_NOT_QUEUE"},
+    {"slotId":"B04-S06","episodeId":null,"scheduledFor":"2026-11-29T12:00:00+07:00","scheduledForUtc":"2026-11-29T05:00:00Z","workingTopic":"Clever Hans","researchStatus":"EXTERNAL_ASSET_DISCOVERY_AND_CLEARANCE_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
+    {"slotId":"B04-S07","episodeId":null,"scheduledFor":"2026-11-29T18:00:00+07:00","scheduledForUtc":"2026-11-29T11:00:00Z","workingTopic":"Piltdown Man","researchStatus":"EXTERNAL_ASSET_DISCOVERY_AND_CLEARANCE_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
     {"slotId":"B04-S08","episodeId":null,"scheduledFor":"2026-11-29T21:00:00+07:00","scheduledForUtc":"2026-11-29T14:00:00Z","workingTopic":"Mechanical Turk","researchStatus":"RESEARCH_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
     {"slotId":"B04-S09","episodeId":null,"scheduledFor":"2026-11-30T07:00:00+07:00","scheduledForUtc":"2026-11-30T00:00:00Z","workingTopic":"Fox Sisters","researchStatus":"ETHICS_REVIEW_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
     {"slotId":"B04-S10","episodeId":null,"scheduledFor":"2026-11-30T12:00:00+07:00","scheduledForUtc":"2026-11-30T05:00:00Z","workingTopic":"Feejee Mermaid","researchStatus":"RESEARCH_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
@@ -25,8 +25,8 @@
     {"slotId":"B04-S12","episodeId":null,"scheduledFor":"2026-11-30T21:00:00+07:00","scheduledForUtc":"2026-11-30T14:00:00Z","workingTopic":"Princess Caraboo","researchStatus":"ETHICS_REVIEW_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
     {"slotId":"B04-S13","episodeId":null,"scheduledFor":"2026-12-01T07:00:00+07:00","scheduledForUtc":"2026-12-01T00:00:00Z","workingTopic":"Tjut Zahara Fonna","researchStatus":"ETHICS_REVIEW_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
     {"slotId":"B04-S14","episodeId":null,"scheduledFor":"2026-12-01T12:00:00+07:00","scheduledForUtc":"2026-12-01T05:00:00Z","workingTopic":"Babi Ngepet Depok","researchStatus":"ETHICS_REVIEW_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
-    {"slotId":"B04-S15","episodeId":null,"scheduledFor":"2026-12-01T18:00:00+07:00","scheduledForUtc":"2026-12-01T11:00:00Z","workingTopic":"Hitler Diaries","researchStatus":"VISUALISATION_V2_QC_DRIVE_VERIFIED_REVIEW_PENDING","queueStatus":"DO_NOT_QUEUE"},
-    {"slotId":"B04-S16","episodeId":null,"scheduledFor":"2026-12-01T21:00:00+07:00","scheduledForUtc":"2026-12-01T14:00:00Z","workingTopic":"Sokal Affair","researchStatus":"VISUALISATION_V2_QC_DRIVE_VERIFIED_REVIEW_PENDING","queueStatus":"DO_NOT_QUEUE"}
+    {"slotId":"B04-S15","episodeId":null,"scheduledFor":"2026-12-01T18:00:00+07:00","scheduledForUtc":"2026-12-01T11:00:00Z","workingTopic":"Hitler Diaries","researchStatus":"EXTERNAL_ASSET_DISCOVERY_AND_CLEARANCE_REQUIRED","queueStatus":"DO_NOT_QUEUE"},
+    {"slotId":"B04-S16","episodeId":null,"scheduledFor":"2026-12-01T21:00:00+07:00","scheduledForUtc":"2026-12-01T14:00:00Z","workingTopic":"Sokal Affair","researchStatus":"EXTERNAL_ASSET_DISCOVERY_AND_CLEARANCE_REQUIRED","queueStatus":"DO_NOT_QUEUE"}
   ],
   "schedulingRule": "Convert a slot to a real upload request only after an individual source packet, approved final script, rights-cleared assets, Remotion provenance, QC report, Drive master verification, and explicit upload authorization. Submit only one approved queue request per push."
 }
