@@ -22,8 +22,9 @@ status hak pakai visual. Rincian keputusan terbaru ada di
    bukan lisensi.
 3. Jika visual sintetis kelak disetujui, ia wajib memakai label `ILUSTRASI AI`,
    tidak menyerupai artefak/screenshot sumber, dan tidak menjadi bukti sejarah.
-4. Stok/footage masih perlu lisensi dan audit reuse lintas episode; belum ada
-   kandidat atau file yang dipilih untuk Batch 04.
+4. Stok/footage masih perlu lisensi dan audit reuse lintas episode. Kandidat
+   discovery yang belum dipilih/diunduh dicatat terpisah pada
+   `BATCH_04_FOOTAGE_CANDIDATE_MANIFEST.md`; tidak satu pun berstatus cleared.
 5. Tidak ada sumber musik, SFX, thumbnail, peta, footage, scan, atau foto yang
    dinilai cleared dalam dokumen ini.
 
