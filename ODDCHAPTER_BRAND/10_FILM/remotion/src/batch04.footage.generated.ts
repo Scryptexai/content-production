@@ -86,10 +86,10 @@ export const BATCH04_FOOTAGE_SHORTS: Batch04FootageShort[] = [
       "Dalam eksperimen, subjek dapat melihat petunjuk yang peneliti tak sadari.",
     ],
     [
-      [cut("b04_s06_white_horse", 0.2), cut("b04_s06_ranch_horse", 0.9)],
+      [cut("b04_s06_ranch_horse", 0.2), cut("b04_s06_ranch_horse", 1.0)],
       [cut("b04_s06_conference_seats", 0.4), cut("b04_s06_audience", 0.7)],
-      [cut("b04_s06_two_horses", 0.2), cut("b04_s06_white_horse", 1.0)],
-      [cut("b04_s06_ranch_horse", 0.3), cut("b04_s06_wooden_horse", 0.9)],
+      [cut("b04_s06_ranch_horse", 0.4), cut("b04_s06_wooden_horse", 0.2)],
+      [cut("b04_s06_wooden_horse", 0.7), cut("b04_s06_ranch_horse", 0.9)],
       [cut("b04_s06_audience", 0.3), cut("b04_s06_conference_seats", 0.9)],
       [cut("b04_s06_wooden_horse", 0.2), cut("b04_s06_ranch_horse", 1.1)],
     ],
