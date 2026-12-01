@@ -1,11 +1,16 @@
 # Batch 04 — brief visual foto/footage per scene
 
-**Status:** `DISCOVERY DAN CLEARANCE DIMULAI · BELUM ADA ASET CLEARED`
+**Status:** `DIHENTIKAN SEBAGAI ARAH KREATIF · DIGANTIKAN SCENE-SPECIFIC ILLUSTRATIVE STANDARD`
 **Episode:** B04-S02, B04-S06, B04-S07, B04-S15, B04-S16
 
-Dokumen ini menerapkan arahan pemilik terbaru: render final harus terasa seperti
-video editorial, bukan rangkaian slide diagram. Setiap scene VO memakai foto atau
-footage nyata dengan cut aktif. Tidak ada aset dari episode/Drive terdahulu yang
+> **Disupersede pada 30 November 2026.** Pemilik menolak b-roll stok bertema
+> karena tidak terhubung tepat dengan kalimat narasi. Tidak ada master baru yang
+> boleh memakai brief ini sebagai arah kreatif. Rujukan berlaku adalah standar
+> scene-specific di `BATCH_04_OWNER_PRODUCTION_EXCEPTION.md` dan proof
+> `B04-S02-SCENE-SPECIFIC-PROOF`.
+
+Dokumen ini mempertahankan jejak discovery footage yang sudah dilakukan; ia bukan
+lagi instruksi untuk render final. Tidak ada aset dari episode/Drive terdahulu
 boleh dipakai ulang.
 
 ## Kontrak Remotion

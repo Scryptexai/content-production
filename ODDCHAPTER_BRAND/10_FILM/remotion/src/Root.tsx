@@ -21,6 +21,7 @@ import { BATCH04_SHORTS } from "./batch04.generated";
 import { BATCH04_FOOTAGE_SHORTS } from "./batch04.footage.generated";
 import { Batch04Short } from "./scenes/Batch04Short";
 import { Batch04FootageShort } from "./scenes/Batch04FootageShort";
+import { Batch04SceneSpecificProof } from "./scenes/Batch04SceneSpecificProof";
 
 const ease = Easing.bezier(...BRAND_BEZIER);
 
@@ -225,6 +226,15 @@ export const RemotionRoot: React.FC = () => (
         height={H}
       />
     ))}
+    {/* Direction proof: three narration-specific illustrative camera shots, not stock b-roll. */}
+    <Composition
+      id="B04-S02-SCENE-SPECIFIC-PROOF"
+      component={Batch04SceneSpecificProof}
+      durationInFrames={360}
+      fps={FPS}
+      width={W}
+      height={H}
+    />
     <Composition
       id="SHORT-OUTRO-9X16"
       component={ShortOutro}

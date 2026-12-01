@@ -20,8 +20,9 @@ status hak pakai visual. Rincian keputusan terbaru ada di
 2. Setiap dokumen/foto arsip harus diperiksa pada halaman hak atau perjanjian
    izin yang berlaku. “Ada di internet”, “edisi tua”, atau “koleksi museum”
    bukan lisensi.
-3. Jika visual sintetis kelak disetujui, ia wajib memakai label `ILUSTRASI AI`,
-   tidak menyerupai artefak/screenshot sumber, dan tidak menjadi bukti sejarah.
+3. Standar produksi sekarang memakai visual ilustratif orisinal/AI yang
+   scene-specific. Ia wajib memakai label `ILUSTRASI AI · BUKAN ARSIP`, tidak
+   menyerupai artefak/screenshot sumber, dan tidak menjadi bukti sejarah.
 4. Stok/footage masih perlu lisensi dan audit reuse lintas episode. Kandidat
    discovery yang belum dipilih/diunduh dicatat terpisah pada
    `BATCH_04_FOOTAGE_CANDIDATE_MANIFEST.md`; tidak satu pun berstatus cleared.
