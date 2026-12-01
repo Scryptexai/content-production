@@ -26,6 +26,7 @@ const targetLufs = -14;
 const jobs = [
   { id: "B04-S02-SCENE-SPECIFIC", audio: "B04-S02_cottingley-fairies_final.mp3", output: "B04-S02_cottingley-fairies_scene-specific_internal-master.mp4", frames: 1695 },
   { id: "B04-S06-SCENE-SPECIFIC", audio: "B04-S06_clever-hans_final.mp3", output: "B04-S06_clever-hans_scene-specific_internal-master.mp4", frames: 1527 },
+  { id: "B04-S07-SCENE-SPECIFIC", audio: "B04-S07_piltdown-man_final.mp3", output: "B04-S07_piltdown-man_scene-specific_internal-master.mp4", frames: 1471 },
 ];
 const requested = process.argv.slice(2);
 const selected = requested.length ? jobs.filter((job) => requested.includes(job.id)) : jobs;

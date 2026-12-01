@@ -33,9 +33,9 @@ const sceneSpecific = (slotId: string, shots: Omit<SceneSpecificShot, keyof Batc
 };
 
 /**
- * Only compositions with fully approved scene maps enter this array. The other
- * three eligible scripts deliberately wait for their own six exact visual shots;
- * no stock b-roll fallback exists in this standard.
+ * Only compositions with fully approved scene maps enter this array. The two
+ * remaining eligible scripts deliberately wait for their own six exact visual
+ * shots; no stock b-roll fallback exists in this standard.
  */
 export const BATCH04_SCENE_SPECIFIC_SHORTS: SceneSpecificShort[] = [
   sceneSpecific("B04-S02", [
@@ -53,6 +53,16 @@ export const BATCH04_SCENE_SPECIFIC_SHORTS: SceneSpecificShort[] = [
     { asset: "assets/batch04-scene-specific/hans_04_posture-cue.png", angle: "MACRO THREE-QUARTER · POSTUR", caption: "Pfungst menelusuri perubahan postur yang sangat kecil saat jawaban mendekat." },
     { asset: "assets/batch04-scene-specific/hans_05_hidden-answer.png", angle: "TOP-DOWN · JAWABAN TERSEMBUNYI", caption: "Pemiliknya tidak harus berbohong untuk mengirim sinyal tanpa sadar." },
     { asset: "assets/batch04-scene-specific/hans_06_method-question.png", angle: "TOP-DOWN · METODE UJI", caption: "Dalam eksperimen, subjek dapat melihat petunjuk yang peneliti sendiri tidak sadar ia kirim." },
+  ]),
+  // Illustrative teaching models only: no historical objects and no hominin
+  // reconstruction are represented as evidence in this Piltdown treatment.
+  sceneSpecific("B04-S07", [
+    { asset: "assets/batch04-scene-specific/piltdown_01_fragments-tray.png", angle: "TOP-DOWN · TIGA TRAY FRAGMEN", caption: "Tahun 1912, fragmen tengkorak dan rahang dari Piltdown diumumkan sebagai petunjuk mata rantai manusia dan kera." },
+    { asset: "assets/batch04-scene-specific/piltdown_02_too-perfect.png", angle: "TOP-DOWN · BENTUK TERPISAH", caption: "Ceritanya terasa cocok: tengkorak mirip manusia, rahang mirip kera, dan lokasi yang tampak sangat tua." },
+    { asset: "assets/batch04-scene-specific/piltdown_03_fluor-test.png", angle: "MACRO THREE-QUARTER · UJI FLUOR", caption: "Teknik penanggalan fluor mengubah pertanyaannya: apakah semua tulang ini benar-benar seumur?" },
+    { asset: "assets/batch04-scene-specific/piltdown_04_two-species.png", angle: "TOP-DOWN · DUA TRAY TERPISAH", caption: "Pemeriksaan berikutnya menemukan tengkorak dan rahang berasal dari spesies berbeda." },
+    { asset: "assets/batch04-scene-specific/piltdown_05_abraded-tooth-dye.png", angle: "EXTREME MACRO · GIGI + PEWARNA", caption: "Giginya digosok agar terlihat lebih manusiawi, dan banyak temuan diwarnai agar serupa kerikil di sekitarnya." },
+    { asset: "assets/batch04-scene-specific/piltdown_06_material-over-story.png", angle: "THREE-QUARTER · NERACA BUKTI", caption: "Piltdown runtuh karena bahan fisik akhirnya boleh membantah cerita yang terlalu pas." },
   ]),
 ];
 
