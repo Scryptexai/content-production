@@ -22,6 +22,8 @@ import { BATCH04_FOOTAGE_SHORTS } from "./batch04.footage.generated";
 import { Batch04Short } from "./scenes/Batch04Short";
 import { Batch04FootageShort } from "./scenes/Batch04FootageShort";
 import { Batch04SceneSpecificProof } from "./scenes/Batch04SceneSpecificProof";
+import { BATCH04_SCENE_SPECIFIC_SHORTS } from "./batch04.scene-specific.generated";
+import { Batch04SceneSpecificShort } from "./scenes/Batch04SceneSpecificShort";
 
 const ease = Easing.bezier(...BRAND_BEZIER);
 
@@ -219,6 +221,19 @@ export const RemotionRoot: React.FC = () => (
         key={entry.id}
         id={entry.id}
         component={Batch04FootageShort}
+        defaultProps={{ shortId: entry.id }}
+        durationInFrames={entry.durationInFrames}
+        fps={FPS}
+        width={W}
+        height={H}
+      />
+    ))}
+    {/* Approved Batch 04 production treatment: exact narrated visual, not stock b-roll. */}
+    {BATCH04_SCENE_SPECIFIC_SHORTS.map((entry) => (
+      <Composition
+        key={entry.id}
+        id={entry.id}
+        component={Batch04SceneSpecificShort}
         defaultProps={{ shortId: entry.id }}
         durationInFrames={entry.durationInFrames}
         fps={FPS}
