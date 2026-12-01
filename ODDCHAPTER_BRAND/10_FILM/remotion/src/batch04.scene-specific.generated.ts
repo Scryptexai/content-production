@@ -33,9 +33,8 @@ const sceneSpecific = (slotId: string, shots: Omit<SceneSpecificShot, keyof Batc
 };
 
 /**
- * Only compositions with fully approved scene maps enter this array. The one
- * remaining eligible script deliberately waits for its own six exact visual
- * shots; no stock b-roll fallback exists in this standard.
+ * Only compositions with a complete six-shot map enter this array. No stock
+ * b-roll fallback exists in this production standard.
  */
 export const BATCH04_SCENE_SPECIFIC_SHORTS: SceneSpecificShort[] = [
   sceneSpecific("B04-S02", [
@@ -73,6 +72,16 @@ export const BATCH04_SCENE_SPECIFIC_SHORTS: SceneSpecificShort[] = [
     { asset: "assets/batch04-scene-specific/diaries_04_repeated-error.png", angle: "TOP-DOWN · POLA KESALAHAN BERULANG", caption: "Teksnya punya jejak aneh: kesalahan dalam buku rujukan Max Domarus ikut muncul kembali di buku harian itu." },
     { asset: "assets/batch04-scene-specific/diaries_05_verdict-evidence.png", angle: "THREE-QUARTER · TIGA BUKTI KE VERDIK", caption: "Pada 6 Mei, Bundesarchiv menyatakan dokumen itu tidak dapat diberi keaslian." },
     { asset: "assets/batch04-scene-specific/diaries_06_three-tests.png", angle: "TOP-DOWN · BAHAN + ASAL-USUL + ISI", caption: "Dokumen harus lolos tiga hal sekaligus: bahannya, asal-usulnya, dan ceritanya sendiri." },
+  ]),
+  // Original conceptual editorial props only: these images never imitate the
+  // Social Text article, Lingua Franca pages, correspondence, or a journal cover.
+  sceneSpecific("B04-S16", [
+    { asset: "assets/batch04-scene-specific/sokal_01_submission-path.png", angle: "TOP-DOWN · JALUR KIRIM KE TERBIT", caption: "Tahun 1996, fisikawan Alan Sokal mengirim artikel penuh jargon ke jurnal Social Text. Artikel itu terbit." },
+    { asset: "assets/batch04-scene-specific/sokal_02_parody-reveal.png", angle: "MACRO THREE-QUARTER · LAPISAN TERBUKA", caption: "Lalu Sokal membuka rahasianya: ia sengaja menulisnya sebagai parodi untuk menguji standar editorial." },
+    { asset: "assets/batch04-scene-specific/sokal_03_three-tensions.png", angle: "TOP-DOWN · TIGA TEGANGAN", caption: "Respons sesudahnya memperlihatkan persoalan yang lebih rumit: jargon, dialog lintas bidang, dan etika hoaks." },
+    { asset: "assets/batch04-scene-specific/sokal_04_one-case-not-all.png", angle: "FRONTAL · SATU KASUS BUKAN SEMUA", caption: "Pelajarannya bukan semua humaniora palsu. Satu kasus tidak boleh menjadi vonis untuk satu bidang." },
+    { asset: "assets/batch04-scene-specific/sokal_05_who-checks.png", angle: "TOP-DOWN · GERBANG PEMERIKSAAN", caption: "Jika sebuah argumen memakai bahasa yang tidak bisa kita cek, kita harus bertanya: siapa yang seharusnya memeriksanya?" },
+    { asset: "assets/batch04-scene-specific/sokal_06_understand-then-decide.png", angle: "THREE-QUARTER · LENSA KEPUTUSAN", caption: "Dan apakah kita sungguh mengerti? Paham dulu, putuskan kemudian." },
   ]),
 ];
 
