@@ -33,8 +33,8 @@ const sceneSpecific = (slotId: string, shots: Omit<SceneSpecificShot, keyof Batc
 };
 
 /**
- * Only compositions with fully approved scene maps enter this array. The two
- * remaining eligible scripts deliberately wait for their own six exact visual
+ * Only compositions with fully approved scene maps enter this array. The one
+ * remaining eligible script deliberately waits for its own six exact visual
  * shots; no stock b-roll fallback exists in this standard.
  */
 export const BATCH04_SCENE_SPECIFIC_SHORTS: SceneSpecificShort[] = [
@@ -63,6 +63,16 @@ export const BATCH04_SCENE_SPECIFIC_SHORTS: SceneSpecificShort[] = [
     { asset: "assets/batch04-scene-specific/piltdown_04_two-species.png", angle: "TOP-DOWN · DUA TRAY TERPISAH", caption: "Pemeriksaan berikutnya menemukan tengkorak dan rahang berasal dari spesies berbeda." },
     { asset: "assets/batch04-scene-specific/piltdown_05_abraded-tooth-dye.png", angle: "EXTREME MACRO · GIGI + PEWARNA", caption: "Giginya digosok agar terlihat lebih manusiawi, dan banyak temuan diwarnai agar serupa kerikil di sekitarnya." },
     { asset: "assets/batch04-scene-specific/piltdown_06_material-over-story.png", angle: "THREE-QUARTER · NERACA BUKTI", caption: "Piltdown runtuh karena bahan fisik akhirnya boleh membantah cerita yang terlalu pas." },
+  ]),
+  // This is a document-verification story, not a portrayal of Nazi figures or
+  // propaganda. Every object below is a non-historical conceptual teaching prop.
+  sceneSpecific("B04-S15", [
+    { asset: "assets/batch04-scene-specific/diaries_01_sensation-volumes.png", angle: "HIGH TOP-DOWN · VOLUME ABSTRAK", caption: "April 1983, majalah Stern mengumumkan puluhan buku yang mereka sebut buku harian Hitler. Sensasinya langsung mendunia." },
+    { asset: "assets/batch04-scene-specific/diaries_02_three-paths.png", angle: "TOP-DOWN · TIGA JALUR UJI", caption: "Saat jilid-jilid itu diperiksa, ada tiga jalur: uji bahan, pemeriksaan kriminalistik, dan pembacaan arsip." },
+    { asset: "assets/batch04-scene-specific/diaries_03_material-triad.png", angle: "EXTREME MACRO · KERTAS + BENANG + TINTA", caption: "Kertas, benang, dan tinta pada banyak bagian tidak mungkin berasal dari masa Perang Dunia Kedua." },
+    { asset: "assets/batch04-scene-specific/diaries_04_repeated-error.png", angle: "TOP-DOWN · POLA KESALAHAN BERULANG", caption: "Teksnya punya jejak aneh: kesalahan dalam buku rujukan Max Domarus ikut muncul kembali di buku harian itu." },
+    { asset: "assets/batch04-scene-specific/diaries_05_verdict-evidence.png", angle: "THREE-QUARTER · TIGA BUKTI KE VERDIK", caption: "Pada 6 Mei, Bundesarchiv menyatakan dokumen itu tidak dapat diberi keaslian." },
+    { asset: "assets/batch04-scene-specific/diaries_06_three-tests.png", angle: "TOP-DOWN · BAHAN + ASAL-USUL + ISI", caption: "Dokumen harus lolos tiga hal sekaligus: bahannya, asal-usulnya, dan ceritanya sendiri." },
   ]),
 ];
 
