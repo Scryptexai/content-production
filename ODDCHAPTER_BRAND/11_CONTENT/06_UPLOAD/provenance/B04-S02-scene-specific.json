@@ -1,0 +1,66 @@
+{
+  "episode": "B04-S02",
+  "classification": "INTERNAL_SCENE_SPECIFIC_REVIEW_CANDIDATE",
+  "engine": "remotion",
+  "engine_version": "4.0.541",
+  "renderer": "@remotion/renderer",
+  "composition": "B04-S02-SCENE-SPECIFIC",
+  "entrypoint": "ODDCHAPTER_BRAND/10_FILM/remotion/src/index.ts",
+  "render_script": "ODDCHAPTER_BRAND/10_FILM/remotion/scripts/render-batch04-scene-specific.mjs",
+  "visual_output": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S02_cottingley-fairies_scene-specific_internal-master_raw.mp4",
+  "master_output": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S02_cottingley-fairies_scene-specific_internal-master.mp4",
+  "master_sha256": "0b7d0d7ad23b425ba8e743b2c278b19999155c7db6c330ed602b64d957463e49",
+  "size_bytes": 57571902,
+  "duration_seconds": 56.5,
+  "source_line": "NSMM · COTTINGLEY RECORDS · 1917–1983",
+  "assets": {
+    "policy": "Original scene-specific AI illustrations permanently labelled ILUSTRASI AI · BUKAN ARSIP; no archival claim.",
+    "paths": [
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/cottingley_01_five-frames.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/cottingley_04_two-frames-stream.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/cottingley_02_camera-plates.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/cottingley_03_cutout-pin.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/cottingley_05_fifth-frame-question.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/cottingley_06_lens-story.png"
+    ]
+  },
+  "post_render": {
+    "tool": "ffmpeg",
+    "allowed_operations": [
+      "audio loudness normalization",
+      "AAC encode",
+      "MP4 faststart",
+      "container remux"
+    ],
+    "video_operation": "stream copy only after Remotion visual render"
+  },
+  "qc": {
+    "result": "pass",
+    "technical": {
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "pixel_format": "yuv420p",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_loudness_lufs": -14.23,
+      "audio_true_peak_db": -1.5
+    }
+  },
+  "drive_verification": {
+    "folder_id": "1s4mWHUApdTUKNqP5JhaGd_IXoqLL-I7I",
+    "video_id": "1DIV_degMrjy7rwKcpuixu2TxYfDSUjQV",
+    "remote_md5": "89c9f7a354784d5ac2451caf66999bbf",
+    "remote_size_bytes": 57571902,
+    "result": "matched local MD5 and size during owner-review preparation",
+    "access": "internal review only; not made public for delivery or publication"
+  },
+  "release_gate": {
+    "owner_review": "approved for release preparation only",
+    "queue_authorization": false,
+    "schedule_authorization": false,
+    "publication_authorization": false
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "episode": "B04-S06",
+  "series": "BATCH 04",
+  "kind": "short",
+  "video": "B04-S06_clever-hans_scene-specific_internal-master.mp4",
+  "thumbnail": "B04-S06_thumbnail_16x9.jpg",
+  "title": "1904: Kuda Ini Menghitung. Ia Membaca Isyarat Kecil.",
+  "title_alt": [
+    "Kuda Ini Tampak Bisa Menghitung. Ujinya Mengubah Jawaban.",
+    "Clever Hans Bukan Telepati. Ini Masalah Metode Uji.",
+    "Saat Penanya Tahu Jawaban, Hans Juga Tahu Kapan Berhenti"
+  ],
+  "hook": "1904: Hans menjawab hitungan lewat ketukan kaki—sampai eksperimen mengubah pertanyaannya.",
+  "description": "1904: Hans menjawab hitungan lewat ketukan kaki—sampai eksperimen mengubah pertanyaannya.\n\nKomisi awal tidak menemukan isyarat yang disengaja. Namun Oskar Pfungst menunjukkan pola penting: Hans konsisten ketika penanya tahu jawabannya dan masih dapat dilihat. Perubahan postur yang sangat kecil dapat menjadi petunjuk tanpa disadari. Pemiliknya tidak harus berbohong untuk mengirim sinyal.\n\nIni bukan kisah telepati. Ini pelajaran metode: subjek eksperimen dapat membaca petunjuk yang peneliti sendiri tidak sadar ia kirim.\n\nSumber fakta: Oskar Pfungst, 1907/1911; J. C. Prinz, 2006. Visual adalah ilustrasi AI orisinal, diberi label ILUSTRASI AI · BUKAN ARSIP; tidak memakai rekaman hewan yang stres atau dipaksa.\n\n#CleverHans #Psikologi #MetodeIlmiah #Eksperimen #Shorts",
+  "tags": [
+    "Clever Hans",
+    "Oskar Pfungst",
+    "psikologi",
+    "metode ilmiah",
+    "eksperimen",
+    "isyarat tak sadar",
+    "animal cognition",
+    "literasi sains",
+    "sejarah sains",
+    "oddchapter"
+  ],
+  "first_comment": "Dalam eksperimen, petunjuk kecil apa yang paling mudah kita kirim tanpa sadar: ekspresi, postur, atau cara mengulang pertanyaan?",
+  "categoryId": "27",
+  "madeForKids": false,
+  "containsSyntheticMedia": true,
+  "visibility": "private",
+  "release_status": "RELEASE_PREP_ONLY_NOT_AUTHORIZED_FOR_QUEUE_OR_PUBLICATION",
+  "owner_review": {
+    "status": "APPROVED_FOR_RELEASE_PREP_ONLY",
+    "scope": "metadata and thumbnail preparation",
+    "excludes": [
+      "Zernio queue",
+      "upload",
+      "scheduling",
+      "publication"
+    ]
+  },
+  "render_provenance": {
+    "engine": "remotion",
+    "engine_version": "4.0.541",
+    "entrypoint": "ODDCHAPTER_BRAND/10_FILM/remotion/src/index.ts",
+    "renderer": "@remotion/renderer",
+    "composition": "B04-S06-SCENE-SPECIFIC",
+    "manifest": "ODDCHAPTER_BRAND/11_CONTENT/06_UPLOAD/provenance/B04-S06-scene-specific.json"
+  },
+  "drive_file_id": "1W6PMWOFWxWeedpEyteHtoRePiQkmrs7F",
+  "drive_ids": {
+    "video": "1W6PMWOFWxWeedpEyteHtoRePiQkmrs7F",
+    "folder": "1s4mWHUApdTUKNqP5JhaGd_IXoqLL-I7I"
+  },
+  "drive_verification": {
+    "status": "MD5_AND_SIZE_MATCHED_LOCAL_MASTER",
+    "remote_md5": "cfa5e4d9be05a3520d5a1a4cbf7b4ac8",
+    "remote_size_bytes": 51062234,
+    "access": "internal_review_only_not_public"
+  },
+  "duration_seconds": 50.9,
+  "size_bytes": 51062234,
+  "sha256": "436c1a1ae5cb77338e833fd7660ed587ccbce8eae14f5d2443947df59b8f38c4",
+  "catatan": "Owner approved release preparation only after reviewing the Drive-verified internal master. This metadata is private by default and is not an upload, queue, scheduling, or publication authorization. A future per-episode queue request still requires explicit owner authorization and an owner-approved future timestamp."
+}

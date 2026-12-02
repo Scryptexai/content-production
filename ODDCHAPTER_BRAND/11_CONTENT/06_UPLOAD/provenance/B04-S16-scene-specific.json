@@ -1,0 +1,66 @@
+{
+  "episode": "B04-S16",
+  "classification": "INTERNAL_SCENE_SPECIFIC_REVIEW_CANDIDATE",
+  "engine": "remotion",
+  "engine_version": "4.0.541",
+  "renderer": "@remotion/renderer",
+  "composition": "B04-S16-SCENE-SPECIFIC",
+  "entrypoint": "ODDCHAPTER_BRAND/10_FILM/remotion/src/index.ts",
+  "render_script": "ODDCHAPTER_BRAND/10_FILM/remotion/scripts/render-batch04-scene-specific.mjs",
+  "visual_output": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S16_sokal-affair_scene-specific_internal-master_raw.mp4",
+  "master_output": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S16_sokal-affair_scene-specific_internal-master.mp4",
+  "master_sha256": "6e3e5e257c1fc57fbc671297019068f595ccc50b28d86b0490a5df1f8d29b4d6",
+  "size_bytes": 44329222,
+  "duration_seconds": 44.466667,
+  "source_line": "SOKAL · SOCIAL TEXT · LINGUA FRANCA · 1996",
+  "assets": {
+    "policy": "Original scene-specific AI illustrations permanently labelled ILUSTRASI AI · BUKAN ARSIP; no archival claim.",
+    "paths": [
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/sokal_01_submission-path.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/sokal_02_parody-reveal.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/sokal_03_three-tensions.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/sokal_04_one-case-not-all.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/sokal_05_who-checks.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/sokal_06_understand-then-decide.png"
+    ]
+  },
+  "post_render": {
+    "tool": "ffmpeg",
+    "allowed_operations": [
+      "audio loudness normalization",
+      "AAC encode",
+      "MP4 faststart",
+      "container remux"
+    ],
+    "video_operation": "stream copy only after Remotion visual render"
+  },
+  "qc": {
+    "result": "pass",
+    "technical": {
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "pixel_format": "yuv420p",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_loudness_lufs": -14.2,
+      "audio_true_peak_db": -1.49
+    }
+  },
+  "drive_verification": {
+    "folder_id": "1s4mWHUApdTUKNqP5JhaGd_IXoqLL-I7I",
+    "video_id": "1W_b_ryYlHey_mD1ov1k-_e-Uwu8rd453",
+    "remote_md5": "7eee753f586bb4befdafbb4dbda997a8",
+    "remote_size_bytes": 44329222,
+    "result": "matched local MD5 and size during owner-review preparation",
+    "access": "internal review only; not made public for delivery or publication"
+  },
+  "release_gate": {
+    "owner_review": "approved for release preparation only",
+    "queue_authorization": false,
+    "schedule_authorization": false,
+    "publication_authorization": false
+  }
+}

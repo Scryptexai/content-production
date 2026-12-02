@@ -1,0 +1,66 @@
+{
+  "episode": "B04-S02",
+  "series": "BATCH 04",
+  "kind": "short",
+  "video": "B04-S02_cottingley-fairies_scene-specific_internal-master.mp4",
+  "thumbnail": "B04-S02_thumbnail_16x9.jpg",
+  "title": "5 Foto Peri Membuat Orang Dewasa Percaya. Ada Peniti.",
+  "title_alt": [
+    "1917: 5 Foto Peri Membuat Kamera Terlihat Meyakinkan",
+    "Kamera Baru Tidak Membuat Foto Peri Menjadi Bukti",
+    "5 Foto Peri, Cutout, dan Peniti di Cottingley"
+  ],
+  "hook": "5 foto peri membuat orang dewasa percaya kamera telah menangkap dunia lain.",
+  "description": "5 foto peri membuat orang dewasa percaya kamera telah menangkap dunia lain.\n\nPada 1917, Frances Griffiths dan Elsie Wright membuat dua foto di Cottingley. Pada 1920, pemeriksa memberi kamera dan pelat bertanda untuk meminta bukti baru. Namun surat Elsie kemudian menjelaskan gambar buatan yang dipasang dengan peniti. Frances tetap mempertahankan foto kelima sampai meninggal.\n\nCerita ini bukan bukti bahwa kamera selalu bohong. Pelajarannya: kamera tidak otomatis lebih jujur daripada orang yang memegangnya.\n\nSumber fakta: National Science and Media Museum; Cottingley records, 1917–1983. Visual adalah ilustrasi AI orisinal, diberi label ILUSTRASI AI · BUKAN ARSIP; bukan foto atau arsip Cottingley.\n\n#CottingleyFairies #LiterasiVisual #Sejarah #KisahNyata #Shorts",
+  "tags": [
+    "Cottingley Fairies",
+    "Cottingley",
+    "Frances Griffiths",
+    "Elsie Wright",
+    "literasi visual",
+    "sejarah fotografi",
+    "hoaks sejarah",
+    "media literacy",
+    "sejarah",
+    "oddchapter"
+  ],
+  "first_comment": "Saat sebuah gambar terasa meyakinkan, pertanyaan pertama yang perlu kita ajukan bukan cuma “asli atau palsu?”—siapa yang membuat konteksnya?",
+  "categoryId": "27",
+  "madeForKids": false,
+  "containsSyntheticMedia": true,
+  "visibility": "private",
+  "release_status": "RELEASE_PREP_ONLY_NOT_AUTHORIZED_FOR_QUEUE_OR_PUBLICATION",
+  "owner_review": {
+    "status": "APPROVED_FOR_RELEASE_PREP_ONLY",
+    "scope": "metadata and thumbnail preparation",
+    "excludes": [
+      "Zernio queue",
+      "upload",
+      "scheduling",
+      "publication"
+    ]
+  },
+  "render_provenance": {
+    "engine": "remotion",
+    "engine_version": "4.0.541",
+    "entrypoint": "ODDCHAPTER_BRAND/10_FILM/remotion/src/index.ts",
+    "renderer": "@remotion/renderer",
+    "composition": "B04-S02-SCENE-SPECIFIC",
+    "manifest": "ODDCHAPTER_BRAND/11_CONTENT/06_UPLOAD/provenance/B04-S02-scene-specific.json"
+  },
+  "drive_file_id": "1DIV_degMrjy7rwKcpuixu2TxYfDSUjQV",
+  "drive_ids": {
+    "video": "1DIV_degMrjy7rwKcpuixu2TxYfDSUjQV",
+    "folder": "1s4mWHUApdTUKNqP5JhaGd_IXoqLL-I7I"
+  },
+  "drive_verification": {
+    "status": "MD5_AND_SIZE_MATCHED_LOCAL_MASTER",
+    "remote_md5": "89c9f7a354784d5ac2451caf66999bbf",
+    "remote_size_bytes": 57571902,
+    "access": "internal_review_only_not_public"
+  },
+  "duration_seconds": 56.5,
+  "size_bytes": 57571902,
+  "sha256": "0b7d0d7ad23b425ba8e743b2c278b19999155c7db6c330ed602b64d957463e49",
+  "catatan": "Owner approved release preparation only after reviewing the Drive-verified internal master. This metadata is private by default and is not an upload, queue, scheduling, or publication authorization. A future per-episode queue request still requires explicit owner authorization and an owner-approved future timestamp."
+}

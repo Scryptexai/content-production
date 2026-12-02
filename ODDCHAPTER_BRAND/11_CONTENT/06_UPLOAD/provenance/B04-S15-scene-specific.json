@@ -1,0 +1,66 @@
+{
+  "episode": "B04-S15",
+  "classification": "INTERNAL_SCENE_SPECIFIC_REVIEW_CANDIDATE",
+  "engine": "remotion",
+  "engine_version": "4.0.541",
+  "renderer": "@remotion/renderer",
+  "composition": "B04-S15-SCENE-SPECIFIC",
+  "entrypoint": "ODDCHAPTER_BRAND/10_FILM/remotion/src/index.ts",
+  "render_script": "ODDCHAPTER_BRAND/10_FILM/remotion/scripts/render-batch04-scene-specific.mjs",
+  "visual_output": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S15_document-verification_scene-specific_internal-master_raw.mp4",
+  "master_output": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S15_document-verification_scene-specific_internal-master.mp4",
+  "master_sha256": "aaa0542f36abf98dcc39759f324d396a2b18826b832cb73a25ed51a675bf1c43",
+  "size_bytes": 57190449,
+  "duration_seconds": 56.9,
+  "source_line": "BUNDESARCHIV · 1983 · VERIFIKASI DOKUMEN",
+  "assets": {
+    "policy": "Original scene-specific AI illustrations permanently labelled ILUSTRASI AI · BUKAN ARSIP; no archival claim.",
+    "paths": [
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/diaries_01_sensation-volumes.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/diaries_02_three-paths.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/diaries_03_material-triad.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/diaries_04_repeated-error.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/diaries_05_verdict-evidence.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/diaries_06_three-tests.png"
+    ]
+  },
+  "post_render": {
+    "tool": "ffmpeg",
+    "allowed_operations": [
+      "audio loudness normalization",
+      "AAC encode",
+      "MP4 faststart",
+      "container remux"
+    ],
+    "video_operation": "stream copy only after Remotion visual render"
+  },
+  "qc": {
+    "result": "pass",
+    "technical": {
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "pixel_format": "yuv420p",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_loudness_lufs": -14.11,
+      "audio_true_peak_db": -1.49
+    }
+  },
+  "drive_verification": {
+    "folder_id": "1s4mWHUApdTUKNqP5JhaGd_IXoqLL-I7I",
+    "video_id": "1F01CfNgtHRHanHbIDZf2tS_aBiLRGO1c",
+    "remote_md5": "29987c7f08ed8e4b70145f56f09b60c1",
+    "remote_size_bytes": 57190449,
+    "result": "matched local MD5 and size during owner-review preparation",
+    "access": "internal review only; not made public for delivery or publication"
+  },
+  "release_gate": {
+    "owner_review": "approved for release preparation only",
+    "queue_authorization": false,
+    "schedule_authorization": false,
+    "publication_authorization": false
+  }
+}

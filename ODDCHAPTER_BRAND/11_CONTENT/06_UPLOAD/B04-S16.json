@@ -1,0 +1,66 @@
+{
+  "episode": "B04-S16",
+  "series": "BATCH 04",
+  "kind": "short",
+  "video": "B04-S16_sokal-affair_scene-specific_internal-master.mp4",
+  "thumbnail": "B04-S16_thumbnail_16x9.jpg",
+  "title": "1996: Artikel Ini Terbit. Lalu Diakui Parodi.",
+  "title_alt": [
+    "Artikel Parodi Ini Terbit. Perdebatannya Baru Dimulai.",
+    "Sokal Affair Bukan Bukti Semua Humaniora Palsu",
+    "Saat Bahasa Sulit Dicek, Siapa yang Memeriksa?"
+  ],
+  "hook": "1996: artikel penuh jargon terbit di Social Text, lalu penulisnya mengaku itu parodi.",
+  "description": "1996: artikel penuh jargon terbit di Social Text, lalu penulisnya mengaku itu parodi.\n\nFisikawan Alan Sokal mengatakan ia sengaja menulis artikel itu untuk menguji standar editorial. Namun respons yang muncul sesudahnya menunjukkan persoalan yang lebih rumit: jargon, dialog lintas bidang, dan etika hoaks.\n\nIni bukan bukti bahwa semua humaniora palsu. Pertanyaan yang lebih berguna adalah: ketika sebuah argumen memakai bahasa yang tidak bisa kita cek, siapa yang seharusnya memeriksanya—dan apakah kita sungguh mengerti?\n\nSumber fakta: Alan Sokal, \"A Physicist Experiments with Cultural Studies\" (Lingua Franca, 1996); respons \"Mystery Science Theater\"; arsip NYU. Visual adalah ilustrasi AI orisinal, diberi label ILUSTRASI AI · BUKAN ARSIP; tidak meniru halaman artikel, cover jurnal, atau korespondensi asli.\n\n#SokalAffair #LiterasiMedia #Akademik #EtikaHoaks #Shorts",
+  "tags": [
+    "Sokal Affair",
+    "Alan Sokal",
+    "Social Text",
+    "Lingua Franca",
+    "literasi media",
+    "etika hoaks",
+    "jargon",
+    "editorial",
+    "sejarah akademik",
+    "oddchapter"
+  ],
+  "first_comment": "Saat sebuah argumen sulit kita cek, langkah yang paling jujur apa: bertanya, mencari pembaca lain, atau menunda kesimpulan?",
+  "categoryId": "27",
+  "madeForKids": false,
+  "containsSyntheticMedia": true,
+  "visibility": "private",
+  "release_status": "RELEASE_PREP_ONLY_NOT_AUTHORIZED_FOR_QUEUE_OR_PUBLICATION",
+  "owner_review": {
+    "status": "APPROVED_FOR_RELEASE_PREP_ONLY",
+    "scope": "metadata and thumbnail preparation",
+    "excludes": [
+      "Zernio queue",
+      "upload",
+      "scheduling",
+      "publication"
+    ]
+  },
+  "render_provenance": {
+    "engine": "remotion",
+    "engine_version": "4.0.541",
+    "entrypoint": "ODDCHAPTER_BRAND/10_FILM/remotion/src/index.ts",
+    "renderer": "@remotion/renderer",
+    "composition": "B04-S16-SCENE-SPECIFIC",
+    "manifest": "ODDCHAPTER_BRAND/11_CONTENT/06_UPLOAD/provenance/B04-S16-scene-specific.json"
+  },
+  "drive_file_id": "1W_b_ryYlHey_mD1ov1k-_e-Uwu8rd453",
+  "drive_ids": {
+    "video": "1W_b_ryYlHey_mD1ov1k-_e-Uwu8rd453",
+    "folder": "1s4mWHUApdTUKNqP5JhaGd_IXoqLL-I7I"
+  },
+  "drive_verification": {
+    "status": "MD5_AND_SIZE_MATCHED_LOCAL_MASTER",
+    "remote_md5": "7eee753f586bb4befdafbb4dbda997a8",
+    "remote_size_bytes": 44329222,
+    "access": "internal_review_only_not_public"
+  },
+  "duration_seconds": 44.466667,
+  "size_bytes": 44329222,
+  "sha256": "6e3e5e257c1fc57fbc671297019068f595ccc50b28d86b0490a5df1f8d29b4d6",
+  "catatan": "Owner approved release preparation only after reviewing the Drive-verified internal master. This metadata is private by default and is not an upload, queue, scheduling, or publication authorization. A future per-episode queue request still requires explicit owner authorization and an owner-approved future timestamp."
+}

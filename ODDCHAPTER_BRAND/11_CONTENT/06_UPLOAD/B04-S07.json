@@ -1,0 +1,66 @@
+{
+  "episode": "B04-S07",
+  "series": "BATCH 04",
+  "kind": "short",
+  "video": "B04-S07_piltdown-man_scene-specific_internal-master.mp4",
+  "thumbnail": "B04-S07_thumbnail_16x9.jpg",
+  "title": "1912: Tulang Ini Terlihat Terlalu Cocok. Itu Masalahnya.",
+  "title_alt": [
+    "Piltdown Terlihat Masuk Akal. Lalu Bahannya Diuji.",
+    "Uji Fluor Mengubah Cerita Piltdown",
+    "Gigi Digosok, Temuan Diwarnai: Mengapa Piltdown Runtuh"
+  ],
+  "hook": "1912: fragmen Piltdown terlihat seperti mata rantai manusia dan kera—sampai bahannya diuji.",
+  "description": "1912: fragmen Piltdown terlihat seperti mata rantai manusia dan kera—sampai bahannya diuji.\n\nCeritanya terasa pas: tengkorak mirip manusia, rahang mirip kera, dan lokasi yang tampak tua. Teknik penanggalan fluor mengubah pertanyaan: apakah semua bahan ini benar-benar seumur? Pemeriksaan berikutnya menemukan tengkorak dan rahang berasal dari spesies berbeda; gigi digosok dan banyak material diwarnai.\n\nPiltdown tidak runtuh karena satu jawaban ajaib. Ia runtuh ketika bahan fisik boleh membantah cerita yang terlalu pas.\n\nSumber fakta: Natural History Museum; Weiner, Oakley, dan Le Gros Clark (1953). Visual adalah ilustrasi AI orisinal, diberi label ILUSTRASI AI · BUKAN ARSIP; tidak ada rekonstruksi hominin atau objek sejarah yang diklaim sebagai bukti.\n\n#PiltdownMan #SejarahSains #LiterasiSains #Paleontologi #Shorts",
+  "tags": [
+    "Piltdown Man",
+    "Piltdown",
+    "sejarah sains",
+    "literasi sains",
+    "paleontologi",
+    "uji fluor",
+    "Natural History Museum",
+    "metode ilmiah",
+    "hoaks sejarah",
+    "oddchapter"
+  ],
+  "first_comment": "Apa yang lebih meyakinkan bagimu: cerita yang rapi, atau bahan yang masih bisa diuji ulang?",
+  "categoryId": "27",
+  "madeForKids": false,
+  "containsSyntheticMedia": true,
+  "visibility": "private",
+  "release_status": "RELEASE_PREP_ONLY_NOT_AUTHORIZED_FOR_QUEUE_OR_PUBLICATION",
+  "owner_review": {
+    "status": "APPROVED_FOR_RELEASE_PREP_ONLY",
+    "scope": "metadata and thumbnail preparation",
+    "excludes": [
+      "Zernio queue",
+      "upload",
+      "scheduling",
+      "publication"
+    ]
+  },
+  "render_provenance": {
+    "engine": "remotion",
+    "engine_version": "4.0.541",
+    "entrypoint": "ODDCHAPTER_BRAND/10_FILM/remotion/src/index.ts",
+    "renderer": "@remotion/renderer",
+    "composition": "B04-S07-SCENE-SPECIFIC",
+    "manifest": "ODDCHAPTER_BRAND/11_CONTENT/06_UPLOAD/provenance/B04-S07-scene-specific.json"
+  },
+  "drive_file_id": "1z0g9BphNrDoPo4h9nfoOydBcOxhrPUsr",
+  "drive_ids": {
+    "video": "1z0g9BphNrDoPo4h9nfoOydBcOxhrPUsr",
+    "folder": "1s4mWHUApdTUKNqP5JhaGd_IXoqLL-I7I"
+  },
+  "drive_verification": {
+    "status": "MD5_AND_SIZE_MATCHED_LOCAL_MASTER",
+    "remote_md5": "441253b54c8ea9d56898dc6955db00ef",
+    "remote_size_bytes": 48235461,
+    "access": "internal_review_only_not_public"
+  },
+  "duration_seconds": 49.033333,
+  "size_bytes": 48235461,
+  "sha256": "eae73f3cc4931200f7514f1bde018a35b747a2f14cffe69f4aaae1d6dcbb44c3",
+  "catatan": "Owner approved release preparation only after reviewing the Drive-verified internal master. This metadata is private by default and is not an upload, queue, scheduling, or publication authorization. A future per-episode queue request still requires explicit owner authorization and an owner-approved future timestamp."
+}

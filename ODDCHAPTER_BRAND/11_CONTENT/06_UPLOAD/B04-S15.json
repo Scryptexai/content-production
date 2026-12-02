@@ -1,0 +1,66 @@
+{
+  "episode": "B04-S15",
+  "series": "BATCH 04",
+  "kind": "short",
+  "video": "B04-S15_document-verification_scene-specific_internal-master.mp4",
+  "thumbnail": "B04-S15_thumbnail_16x9.jpg",
+  "title": "1983: 3 Uji Membongkar Sensasi Dokumen",
+  "title_alt": [
+    "Kertas, Benang, Tinta: 3 Uji untuk Dokumen Sensasional",
+    "Kesalahan Rujukan Ikut Tersalin. Dokumen Itu Gagal Diuji.",
+    "Bahan, Asal-Usul, Isi: Dokumen Harus Lolos Tiga Hal"
+  ],
+  "hook": "April 1983: sensasi puluhan buku diuji lewat kertas, benang, tinta, dan arsip.",
+  "description": "April 1983: sensasi puluhan buku diuji lewat kertas, benang, tinta, dan arsip.\n\nSaat jilid-jilid yang diklaim sebagai buku harian Hitler diperiksa, ada tiga jalur: uji bahan, pemeriksaan kriminalistik, dan pembacaan arsip. Kertas, benang, dan tinta pada banyak bagian tidak mungkin berasal dari masa Perang Dunia Kedua. Kesalahan dalam buku rujukan Max Domarus juga ikut muncul kembali di teks itu.\n\nPada 6 Mei 1983, Bundesarchiv menyatakan dokumen tersebut tidak dapat diberi keaslian. Pelajarannya bukan soal tulisan tangan yang mirip: dokumen harus lolos bahan, asal-usul, dan isinya sekaligus.\n\nSumber fakta: Bundesarchiv, \"Pressekonferenz des Bundesarchivs zu Hitler-Tagebüchern\" dan kronologi berkas dinas. Visual adalah ilustrasi AI orisinal, diberi label ILUSTRASI AI · BUKAN ARSIP; tidak menampilkan simbol, propaganda, potret, atau materi Nazi.\n\n#VerifikasiDokumen #LiterasiMedia #Sejarah #Bundesarchiv #Shorts",
+  "tags": [
+    "verifikasi dokumen",
+    "Bundesarchiv",
+    "literasi media",
+    "forensik dokumen",
+    "sejarah 1983",
+    "arsip",
+    "provenance",
+    "hoaks sejarah",
+    "metode verifikasi",
+    "oddchapter"
+  ],
+  "first_comment": "Sebelum percaya pada sebuah dokumen sensasional, mana yang ingin kamu cek dulu: bahannya, asal-usulnya, atau isi ceritanya?",
+  "categoryId": "27",
+  "madeForKids": false,
+  "containsSyntheticMedia": true,
+  "visibility": "private",
+  "release_status": "RELEASE_PREP_ONLY_NOT_AUTHORIZED_FOR_QUEUE_OR_PUBLICATION",
+  "owner_review": {
+    "status": "APPROVED_FOR_RELEASE_PREP_ONLY",
+    "scope": "metadata and thumbnail preparation",
+    "excludes": [
+      "Zernio queue",
+      "upload",
+      "scheduling",
+      "publication"
+    ]
+  },
+  "render_provenance": {
+    "engine": "remotion",
+    "engine_version": "4.0.541",
+    "entrypoint": "ODDCHAPTER_BRAND/10_FILM/remotion/src/index.ts",
+    "renderer": "@remotion/renderer",
+    "composition": "B04-S15-SCENE-SPECIFIC",
+    "manifest": "ODDCHAPTER_BRAND/11_CONTENT/06_UPLOAD/provenance/B04-S15-scene-specific.json"
+  },
+  "drive_file_id": "1F01CfNgtHRHanHbIDZf2tS_aBiLRGO1c",
+  "drive_ids": {
+    "video": "1F01CfNgtHRHanHbIDZf2tS_aBiLRGO1c",
+    "folder": "1s4mWHUApdTUKNqP5JhaGd_IXoqLL-I7I"
+  },
+  "drive_verification": {
+    "status": "MD5_AND_SIZE_MATCHED_LOCAL_MASTER",
+    "remote_md5": "29987c7f08ed8e4b70145f56f09b60c1",
+    "remote_size_bytes": 57190449,
+    "access": "internal_review_only_not_public"
+  },
+  "duration_seconds": 56.9,
+  "size_bytes": 57190449,
+  "sha256": "aaa0542f36abf98dcc39759f324d396a2b18826b832cb73a25ed51a675bf1c43",
+  "catatan": "Owner approved release preparation only after reviewing the Drive-verified internal master. This metadata is private by default and is not an upload, queue, scheduling, or publication authorization. A future per-episode queue request still requires explicit owner authorization and an owner-approved future timestamp."
+}

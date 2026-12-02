@@ -1,0 +1,66 @@
+{
+  "episode": "B04-S07",
+  "classification": "INTERNAL_SCENE_SPECIFIC_REVIEW_CANDIDATE",
+  "engine": "remotion",
+  "engine_version": "4.0.541",
+  "renderer": "@remotion/renderer",
+  "composition": "B04-S07-SCENE-SPECIFIC",
+  "entrypoint": "ODDCHAPTER_BRAND/10_FILM/remotion/src/index.ts",
+  "render_script": "ODDCHAPTER_BRAND/10_FILM/remotion/scripts/render-batch04-scene-specific.mjs",
+  "visual_output": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S07_piltdown-man_scene-specific_internal-master_raw.mp4",
+  "master_output": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S07_piltdown-man_scene-specific_internal-master.mp4",
+  "master_sha256": "eae73f3cc4931200f7514f1bde018a35b747a2f14cffe69f4aaae1d6dcbb44c3",
+  "size_bytes": 48235461,
+  "duration_seconds": 49.033333,
+  "source_line": "NHM · WEINER · OAKLEY · LE GROS CLARK · 1953",
+  "assets": {
+    "policy": "Original scene-specific AI illustrations permanently labelled ILUSTRASI AI · BUKAN ARSIP; no archival claim.",
+    "paths": [
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/piltdown_01_fragments-tray.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/piltdown_02_too-perfect.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/piltdown_03_fluor-test.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/piltdown_04_two-species.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/piltdown_05_abraded-tooth-dye.png",
+      "ODDCHAPTER_BRAND/10_FILM/remotion/public/assets/batch04-scene-specific/piltdown_06_material-over-story.png"
+    ]
+  },
+  "post_render": {
+    "tool": "ffmpeg",
+    "allowed_operations": [
+      "audio loudness normalization",
+      "AAC encode",
+      "MP4 faststart",
+      "container remux"
+    ],
+    "video_operation": "stream copy only after Remotion visual render"
+  },
+  "qc": {
+    "result": "pass",
+    "technical": {
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "pixel_format": "yuv420p",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_loudness_lufs": -14.14,
+      "audio_true_peak_db": -1.48
+    }
+  },
+  "drive_verification": {
+    "folder_id": "1s4mWHUApdTUKNqP5JhaGd_IXoqLL-I7I",
+    "video_id": "1z0g9BphNrDoPo4h9nfoOydBcOxhrPUsr",
+    "remote_md5": "441253b54c8ea9d56898dc6955db00ef",
+    "remote_size_bytes": 48235461,
+    "result": "matched local MD5 and size during owner-review preparation",
+    "access": "internal review only; not made public for delivery or publication"
+  },
+  "release_gate": {
+    "owner_review": "approved for release preparation only",
+    "queue_authorization": false,
+    "schedule_authorization": false,
+    "publication_authorization": false
+  }
+}
