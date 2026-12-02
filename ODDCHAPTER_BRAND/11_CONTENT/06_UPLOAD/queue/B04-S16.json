@@ -1,0 +1,14 @@
+{
+  "episode": "B04-S16",
+  "slug": "sokal-affair",
+  "status": "requested",
+  "approved": true,
+  "visibility": "public",
+  "scheduledFor": "2026-11-07T20:00:00",
+  "timezone": "Asia/Jakarta",
+  "file": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S16_sokal-affair_scene-specific_internal-master.mp4",
+  "master_sha256": "6e3e5e257c1fc57fbc671297019068f595ccc50b28d86b0490a5df1f8d29b4d6",
+  "drive_video_id": "1W_b_ryYlHey_mD1ov1k-_e-Uwu8rd453",
+  "izin": "Owner explicitly authorized B04-S16 for public YouTube scheduling on 2026-11-07 at 20.00 WIB (Asia/Jakarta).",
+  "catatan": "Night slot in the owner-approved three-post daily plan. One approved request in this push. The workflow must download and verify the public-link Drive master before it creates the scheduled Zernio post."
+}
