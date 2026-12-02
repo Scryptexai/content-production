@@ -1,12 +1,14 @@
 {
   "episode": "B04-S02",
   "slug": "cottingley-fairies",
-  "status": "requested",
+  "status": "published",
   "approved": true,
   "visibility": "public",
   "file": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S02_cottingley-fairies_scene-specific_internal-master.mp4",
   "master_sha256": "0b7d0d7ad23b425ba8e743b2c278b19999155c7db6c330ed602b64d957463e49",
   "drive_video_id": "1DIV_degMrjy7rwKcpuixu2TxYfDSUjQV",
   "izin": "Owner explicitly authorized B04-S02 for immediate public YouTube delivery in this Arena session. This queue applies to B04-S02 only; all other Batch 04 masters remain unqueued pending their own owner-approved future timestamps.",
-  "catatan": "One approved request in this push. No scheduledFor field: upload_zernio.py will set publishNow=true. Master Drive access is anyone-with-link reader so the workflow can download and verify size/SHA-256 before Zernio sends it."
+  "catatan": "Published through the approved GitHub Actions → Zernio route after Drive download plus size/SHA-256 verification. The entry is closed; changing status from requested to published must not trigger a second upload. Other Batch 04 masters remain unqueued pending their own owner-approved future timestamps.",
+  "post_id": "6b0fe39d0aebd6e6734358ea",
+  "youtube_url": "https://www.youtube.com/watch?v=ss5xlsly3mY"
 }
