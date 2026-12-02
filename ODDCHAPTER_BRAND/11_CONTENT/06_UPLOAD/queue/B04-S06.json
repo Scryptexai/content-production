@@ -1,0 +1,12 @@
+{
+  "episode": "B04-S06",
+  "slug": "clever-hans",
+  "status": "requested",
+  "approved": true,
+  "visibility": "public",
+  "file": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S06_clever-hans_scene-specific_internal-master.mp4",
+  "master_sha256": "436c1a1ae5cb77338e833fd7660ed587ccbce8eae14f5d2443947df59b8f38c4",
+  "drive_video_id": "1W6PMWOFWxWeedpEyteHtoRePiQkmrs7F",
+  "izin": "Owner explicitly authorized B04-S06 for immediate public YouTube delivery in this Arena session. This queue applies to B04-S06 only; B04-S07, B04-S15, and B04-S16 remain unqueued pending their own owner-approved future timestamps.",
+  "catatan": "One approved request in this push. No scheduledFor field: upload_zernio.py will set publishNow=true. Master Drive access is anyone-with-link reader so the workflow can download and verify size/SHA-256 before Zernio sends it."
+}
