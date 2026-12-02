@@ -35,6 +35,7 @@ import pathlib
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -301,17 +302,18 @@ def load_request(path):
 
 
 def lookup(limit=50):
-    """Daftar post terbaru dari Zernio. Tidak mengunggah atau mengubah post apa pun.
+    """Daftar post terbaru dari Zernio tanpa mengubah post apa pun.
 
-    Lima puluh entri melampaui satu hari jadwal dan memungkinkan inspeksi post
-    yang tanggal tayangnya lebih lama tanpa perlu meminta endpoint mutasi.
+    Zernio mengurutkan daftar ini berdasarkan jadwal. Karena itu post dengan
+    jadwal lampau dapat berada pada halaman berikutnya walaupun baru dibuat.
+    Ikuti ``nextCursor`` agar pemeriksaan read-only tidak salah menyimpulkan
+    post tersebut hilang dari halaman pertama.
     """
     key = (os.environ.get("ZERNIO_API_KEY", "").strip()
            or os.environ.get("ZERNIO_KEY", "").strip())
     if not key:
         fail("ZERNIO_API_KEY kosong.")
-    dump = {"fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-            "raw": None, "posts": []}
+
     try:
         data = api_get(f"/posts?limit={limit}", key)
     except SystemExit:
@@ -319,29 +321,54 @@ def lookup(limit=50):
             data = api_get(f"/v1/posts?limit={limit}", key)
         except SystemExit as e:
             fail(f"tidak bisa membaca daftar post: {e}")
-    dump["raw"] = data
-    raw = data.get("posts") or data.get("data") or []
-    if isinstance(raw, dict):
-        raw = raw.get("posts") or []
-    for post in raw if isinstance(raw, list) else []:
-        if not isinstance(post, dict):
-            continue
-        yt = next((p for p in post.get("platforms", [])
-                   if isinstance(p, dict) and (p.get("platform") or "").lower() == "youtube"), {})
-        dump["posts"].append({
-            "id": post.get("_id") or post.get("id"),
-            "status": post.get("status"),
-            "createdAt": post.get("createdAt") or post.get("publishedAt"),
-            "title": post.get("title") or (post.get("platformSpecificData") or {}).get("title"),
-            "url": yt.get("platformPostUrl"),
-            "platform_status": yt.get("status"),
-            "platforms": [{"platform": x.get("platform"), "status": x.get("status"),
-                           "url": x.get("platformPostUrl")}
-                          for x in post.get("platforms", []) if isinstance(x, dict)],
-        })
+
+    # Cursor adalah kontrak pagination yang dikembalikan API. Batas 20 halaman
+    # menjaga lookup sebagai inspeksi, bukan ekspor tanpa batas.
+    pages = [data]
+    seen_cursors = set()
+    cursor = (data.get("pagination") or {}).get("nextCursor")
+    while cursor and cursor not in seen_cursors and len(pages) < 20:
+        seen_cursors.add(cursor)
+        encoded = urllib.parse.quote(str(cursor), safe="")
+        next_page = api_get(f"/posts?limit={limit}&cursor={encoded}", key)
+        pages.append(next_page)
+        cursor = (next_page.get("pagination") or {}).get("nextCursor")
+
+    dump = {"fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "raw": data, "posts": []}
+    if len(pages) > 1:
+        # Pertahankan halaman pertama di `raw` agar snapshot terdahulu tetap
+        # mudah dibandingkan; halaman lanjutan dicatat lengkap untuk audit.
+        dump["additional_pages"] = pages[1:]
+
+    for page in pages:
+        raw = page.get("posts") or page.get("data") or []
+        if isinstance(raw, dict):
+            raw = raw.get("posts") or []
+        for post in raw if isinstance(raw, list) else []:
+            if not isinstance(post, dict):
+                continue
+            yt = next((p for p in post.get("platforms", [])
+                       if isinstance(p, dict) and (p.get("platform") or "").lower() == "youtube"), {})
+            psd = yt.get("platformSpecificData") or post.get("platformSpecificData") or {}
+            dump["posts"].append({
+                "id": post.get("_id") or post.get("id"),
+                "status": post.get("status"),
+                "createdAt": post.get("createdAt") or post.get("publishedAt"),
+                "updatedAt": post.get("updatedAt"),
+                "scheduled_for": yt.get("scheduledFor") or post.get("scheduledFor"),
+                "timezone": post.get("timezone"),
+                "title": post.get("title") or psd.get("title"),
+                "url": yt.get("platformPostUrl"),
+                "platform_status": yt.get("status"),
+                "platforms": [{"platform": x.get("platform"), "status": x.get("status"),
+                               "scheduled_for": x.get("scheduledFor"),
+                               "url": x.get("platformPostUrl")}
+                              for x in post.get("platforms", []) if isinstance(x, dict)],
+            })
     out = ROOT / "11_CONTENT" / "06_UPLOAD" / "zernio-posts.json"
     out.write_text(json.dumps(dump, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"  {len(dump['posts'])} post terakhir → {out.relative_to(ROOT)}")
+    print(f"  {len(dump['posts'])} post terbaca dari {len(pages)} halaman → {out.relative_to(ROOT)}")
 
     # Platform apa saja yang tersambung ke API key ini. Dipakai untuk menjawab
     # "bisa posting TikTok lewat Zernio?" dengan data, bukan tebakan.

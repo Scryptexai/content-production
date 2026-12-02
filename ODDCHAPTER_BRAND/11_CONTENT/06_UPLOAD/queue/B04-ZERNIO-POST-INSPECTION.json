@@ -10,5 +10,6 @@
     "6b0ff5a7b3fc990295a5af9e",
     "6b0ff607a9e28be3724eea8b"
   ],
-  "catatan": "The established GitHub Actions → Zernio route must only read post state. A 50-post lookup window is used so the three target IDs are included even when Zernio sorts by scheduled time."
+  "catatan": "The initial 50-post window reached page 1 of 2; the read-only lookup now follows Zernio’s returned pagination cursor before any cancellation, rescheduling, or publication claim.",
+  "inspection_attempt": 2
 }
