@@ -1,0 +1,14 @@
+{
+  "episode": "B04-S07",
+  "slug": "piltdown-man",
+  "status": "requested",
+  "approved": true,
+  "visibility": "public",
+  "scheduledFor": "2026-11-07T07:00:00",
+  "timezone": "Asia/Jakarta",
+  "file": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S07_piltdown-man_scene-specific_internal-master.mp4",
+  "master_sha256": "eae73f3cc4931200f7514f1bde018a35b747a2f14cffe69f4aaae1d6dcbb44c3",
+  "drive_video_id": "1z0g9BphNrDoPo4h9nfoOydBcOxhrPUsr",
+  "izin": "Owner explicitly authorized B04-S07 for public YouTube scheduling on 2026-11-07 at 07.00 WIB (Asia/Jakarta). This one queue request does not authorize B04-S15 or B04-S16.",
+  "catatan": "Morning slot in the owner-approved three-post daily plan. One approved request in this push. The workflow must download and verify the public-link Drive master before it creates the scheduled Zernio post."
+}
