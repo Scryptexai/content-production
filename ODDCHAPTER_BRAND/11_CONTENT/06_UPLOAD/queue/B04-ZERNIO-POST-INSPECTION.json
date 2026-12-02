@@ -1,0 +1,14 @@
+{
+  "episode": "B04-ZERNIO-POST-INSPECTION",
+  "status": "requested",
+  "approved": true,
+  "lookup": true,
+  "visibility": "none",
+  "izin": "Owner-directed, read-only inspection of the three Batch 04 Zernio posts before any cancellation, rescheduling, or publication claim. This is not an upload, scheduling, cancellation, or publication request.",
+  "post_ids": [
+    "6b0ff5015906dc43f89e2a2f",
+    "6b0ff5a7b3fc990295a5af9e",
+    "6b0ff607a9e28be3724eea8b"
+  ],
+  "catatan": "The established GitHub Actions → Zernio route must only read post state. A 50-post lookup window is used so the three target IDs are included even when Zernio sorts by scheduled time."
+}

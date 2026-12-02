@@ -300,8 +300,12 @@ def load_request(path):
     return ep, req
 
 
-def lookup(limit=12):
-    """Daftar post terakhir dari Zernio. Tidak mengunggah, tidak mengubah apa pun."""
+def lookup(limit=50):
+    """Daftar post terbaru dari Zernio. Tidak mengunggah atau mengubah post apa pun.
+
+    Lima puluh entri melampaui satu hari jadwal dan memungkinkan inspeksi post
+    yang tanggal tayangnya lebih lama tanpa perlu meminta endpoint mutasi.
+    """
     key = (os.environ.get("ZERNIO_API_KEY", "").strip()
            or os.environ.get("ZERNIO_KEY", "").strip())
     if not key:
