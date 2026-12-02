@@ -29,7 +29,7 @@
   "madeForKids": false,
   "containsSyntheticMedia": true,
   "visibility": "private",
-  "release_status": "RELEASE_PREP_ONLY_NOT_AUTHORIZED_FOR_QUEUE_OR_PUBLICATION",
+  "release_status": "AUTHORIZED_FOR_B04_S02_IMMEDIATE_PUBLIC_DELIVERY_ONLY",
   "owner_review": {
     "status": "APPROVED_FOR_RELEASE_PREP_ONLY",
     "scope": "metadata and thumbnail preparation",
@@ -57,10 +57,22 @@
     "status": "MD5_AND_SIZE_MATCHED_LOCAL_MASTER",
     "remote_md5": "89c9f7a354784d5ac2451caf66999bbf",
     "remote_size_bytes": 57571902,
-    "access": "internal_review_only_not_public"
+    "access": "anyone_with_link_reader_for_authorized_youtube_delivery"
   },
   "duration_seconds": 56.5,
   "size_bytes": 57571902,
   "sha256": "0b7d0d7ad23b425ba8e743b2c278b19999155c7db6c330ed602b64d957463e49",
-  "catatan": "Owner approved release preparation only after reviewing the Drive-verified internal master. This metadata is private by default and is not an upload, queue, scheduling, or publication authorization. A future per-episode queue request still requires explicit owner authorization and an owner-approved future timestamp."
+  "catatan": "Owner explicitly authorized B04-S02 only for immediate public YouTube delivery through the approved GitHub Actions → Zernio queue. The master is anyone-with-link reader solely so the authorized workflow can download and hash-verify it. This does not authorize a queue, schedule, or publication for the other four Batch 04 masters.",
+  "delivery_authorization": {
+    "scope": "B04-S02 only",
+    "destination": "YouTube via the approved GitHub Actions → Zernio route",
+    "visibility": "public",
+    "timing": "publish now (owner-selected)",
+    "excludes": [
+      "B04-S06",
+      "B04-S07",
+      "B04-S15",
+      "B04-S16"
+    ]
+  }
 }
