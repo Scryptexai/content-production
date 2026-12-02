@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T10:45:52Z",
+  "fetched_at": "2026-12-02T10:49:01Z",
   "raw": {
     "posts": [
       {
@@ -4218,13 +4218,17 @@
       "id": "6b0ff387dc38913bc677e9a6",
       "status": "published",
       "createdAt": "2026-12-02T10:31:37.522Z",
-      "title": null,
+      "updatedAt": "2026-12-02T10:31:47.619Z",
+      "scheduled_for": "2026-12-02T10:31:35.355Z",
+      "timezone": "UTC",
+      "title": "1904: Kuda Ini Menghitung. Ia Membaca Isyarat Kecil.",
       "url": "https://www.youtube.com/watch?v=_bZu05lhW34",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-12-02T10:31:35.355Z",
           "url": "https://www.youtube.com/watch?v=_bZu05lhW34"
         }
       ]
@@ -4233,13 +4237,17 @@
       "id": "6b0fe39d0aebd6e6734358ea",
       "status": "published",
       "createdAt": "2026-12-02T09:23:44.124Z",
-      "title": null,
+      "updatedAt": "2026-12-02T09:23:53.830Z",
+      "scheduled_for": "2026-12-02T09:23:41.504Z",
+      "timezone": "UTC",
+      "title": "5 Foto Peri Membuat Orang Dewasa Percaya. Ada Peniti.",
       "url": "https://www.youtube.com/watch?v=ss5xlsly3mY",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-12-02T09:23:41.504Z",
           "url": "https://www.youtube.com/watch?v=ss5xlsly3mY"
         }
       ]
@@ -4248,13 +4256,17 @@
       "id": "6b07ae6d70fdeada4079f055",
       "status": "published",
       "createdAt": "2026-11-26T03:58:44.346Z",
-      "title": null,
+      "updatedAt": "2026-11-27T11:16:49.294Z",
+      "scheduled_for": "2026-11-27T11:30:00.000Z",
+      "timezone": "UTC",
+      "title": "5 Alasan Kenapa Semua Tertunda di Negeri Penampungan — Episode 3",
       "url": "https://www.youtube.com/watch?v=oL3_eLsjCrE",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-27T11:30:00.000Z",
           "url": "https://www.youtube.com/watch?v=oL3_eLsjCrE"
         }
       ]
@@ -4263,13 +4275,17 @@
       "id": "6b07ae6b5708c9071c720063",
       "status": "published",
       "createdAt": "2026-11-26T03:58:36.264Z",
-      "title": null,
+      "updatedAt": "2026-11-28T17:21:45.003Z",
+      "scheduled_for": "2026-11-27T09:00:00.000Z",
+      "timezone": "UTC",
+      "title": "Kalkulator Warga — Ditambah Terus, Hasilnya Tetap Nol",
       "url": "https://www.youtube.com/watch?v=Cw4NsHH_jPY",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-27T09:00:00.000Z",
           "url": "https://www.youtube.com/watch?v=Cw4NsHH_jPY"
         }
       ]
@@ -4278,13 +4294,17 @@
       "id": "6b07ae68446f24a1a74644b8",
       "status": "published",
       "createdAt": "2026-11-26T03:58:33.530Z",
-      "title": null,
+      "updatedAt": "2026-11-28T17:21:45.003Z",
+      "scheduled_for": "2026-11-27T02:00:00.000Z",
+      "timezone": "UTC",
+      "title": "Buku Tamu yang Tidak Pernah Dibaca — Ditulis Rapi, Disimpan Rapi",
       "url": "https://www.youtube.com/watch?v=U8lMjzRIOPk",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-27T02:00:00.000Z",
           "url": "https://www.youtube.com/watch?v=U8lMjzRIOPk"
         }
       ]
@@ -4293,13 +4313,17 @@
       "id": "6b080f681d4fbb800dee9d12",
       "status": "published",
       "createdAt": "2026-11-26T10:52:28.222Z",
-      "title": null,
+      "updatedAt": "2026-11-26T10:52:41.289Z",
+      "scheduled_for": "2026-11-26T10:52:24.085Z",
+      "timezone": "UTC",
+      "title": "Tambora 1815: Lima Lapisan Abu dan Tahun Tanpa Musim Panas",
       "url": "https://www.youtube.com/watch?v=Thqdp0QMW54",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-26T10:52:24.085Z",
           "url": "https://www.youtube.com/watch?v=Thqdp0QMW54"
         }
       ]
@@ -4308,13 +4332,17 @@
       "id": "6b080ecdbf2b19e503aa3425",
       "status": "published",
       "createdAt": "2026-11-26T10:49:51.009Z",
-      "title": null,
+      "updatedAt": "2026-11-26T10:50:00.197Z",
+      "scheduled_for": "2026-11-26T10:49:49.909Z",
+      "timezone": "UTC",
+      "title": "188 Orang Baru Dihitung Setelah Kapal Tenggelam",
       "url": "https://www.youtube.com/watch?v=uUfbcbxa1pI",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-26T10:49:49.909Z",
           "url": "https://www.youtube.com/watch?v=uUfbcbxa1pI"
         }
       ]
@@ -4323,13 +4351,17 @@
       "id": "6b071e9ada60ff393fb26031",
       "status": "published",
       "createdAt": "2026-11-25T17:45:00.171Z",
-      "title": null,
+      "updatedAt": "2026-11-26T01:16:06.647Z",
+      "scheduled_for": "2026-11-25T17:44:59.019Z",
+      "timezone": "UTC",
+      "title": "Kalender Datang Lagi — Janji yang Lebih Rajin Mampir daripada Hasilnya",
       "url": "https://www.youtube.com/watch?v=Axu8sQ2Aijw",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-25T17:44:59.019Z",
           "url": "https://www.youtube.com/watch?v=Axu8sQ2Aijw"
         }
       ]
@@ -4338,13 +4370,17 @@
       "id": "6b06577d7280dae9a7642ecd",
       "status": "published",
       "createdAt": "2026-11-25T03:35:29.970Z",
-      "title": null,
+      "updatedAt": "2026-11-26T01:16:06.647Z",
+      "scheduled_for": "2026-11-25T11:30:00.000Z",
+      "timezone": "UTC",
+      "title": "Negeri Penampungan — 4 Cerita Warga yang Suaranya Cuma Ditampung",
       "url": "https://www.youtube.com/watch?v=snDS43Spi74",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-25T11:30:00.000Z",
           "url": "https://www.youtube.com/watch?v=snDS43Spi74"
         }
       ]
@@ -4353,13 +4389,17 @@
       "id": "6b0640cca5a6ef67d9a75cff",
       "status": "published",
       "createdAt": "2026-11-25T01:58:37.718Z",
-      "title": null,
+      "updatedAt": "2026-11-26T01:16:06.647Z",
+      "scheduled_for": "2026-11-25T09:00:00.000Z",
+      "timezone": "UTC",
+      "title": "Supir Angkot, Sponsor Seminar Paling Setia — Rapatnya di Hotel, Tagihannya di Jalanan",
       "url": "https://www.youtube.com/watch?v=PpjYPIQcG2E",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-25T09:00:00.000Z",
           "url": "https://www.youtube.com/watch?v=PpjYPIQcG2E"
         }
       ]
@@ -4368,13 +4408,17 @@
       "id": "6b0640bca5a6ef67d9a75cb4",
       "status": "published",
       "createdAt": "2026-11-25T01:58:21.831Z",
-      "title": null,
+      "updatedAt": "2026-11-26T01:16:06.647Z",
+      "scheduled_for": "2026-11-25T01:58:20.720Z",
+      "timezone": "UTC",
+      "title": "Kotak Saran yang Kuncinya Hilang — “Sudah Kami Tampung” Versi YouTube",
       "url": "https://www.youtube.com/watch?v=jk_MeOOR7Fw",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-25T01:58:20.720Z",
           "url": "https://www.youtube.com/watch?v=jk_MeOOR7Fw"
         }
       ]
@@ -4383,6 +4427,9 @@
       "id": "6b05828b77027752a7669b92",
       "status": "published",
       "createdAt": "2026-11-24T12:26:52.225Z",
+      "updatedAt": "2026-11-24T13:18:42.619Z",
+      "scheduled_for": "2026-11-24T12:34:00.000Z",
+      "timezone": "UTC",
       "title": null,
       "url": null,
       "platform_status": null,
@@ -4390,6 +4437,7 @@
         {
           "platform": "facebook",
           "status": "published",
+          "scheduled_for": "2026-11-24T12:34:00.000Z",
           "url": "https://www.facebook.com/110797357019308_1173347905042195"
         }
       ]
@@ -4398,13 +4446,17 @@
       "id": "6b05120de76f86724f82c020",
       "status": "published",
       "createdAt": "2026-11-24T04:26:54.628Z",
-      "title": null,
+      "updatedAt": "2026-11-25T14:00:19.608Z",
+      "scheduled_for": "2026-11-24T04:26:53.678Z",
+      "timezone": "UTC",
+      "title": "2004: Laut Surut di Simeulue, Warga Langsung ke Bukit",
       "url": "https://www.youtube.com/watch?v=49JZU3Iu0ws",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-24T04:26:53.678Z",
           "url": "https://www.youtube.com/watch?v=49JZU3Iu0ws"
         }
       ]
@@ -4413,13 +4465,17 @@
       "id": "6b041789ba5094d98ce0d5bb",
       "status": "published",
       "createdAt": "2026-11-23T10:38:03.170Z",
-      "title": null,
+      "updatedAt": "2026-11-23T15:36:39.974Z",
+      "scheduled_for": "2026-11-23T15:34:08.000Z",
+      "timezone": "UTC",
+      "title": "1938: Baterai Baghdad Bisa Menyala. Fungsi Aslinya Belum Terbukti",
       "url": "https://www.youtube.com/watch?v=UEvg7E-wetg",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-23T15:34:08.000Z",
           "url": "https://www.youtube.com/watch?v=UEvg7E-wetg"
         }
       ]
@@ -4428,13 +4484,17 @@
       "id": "6b041733fab67d8356d1abd0",
       "status": "published",
       "createdAt": "2026-11-23T10:36:37.374Z",
-      "title": null,
+      "updatedAt": "2026-11-23T12:36:39.159Z",
+      "scheduled_for": "2026-11-23T12:34:08.000Z",
+      "timezone": "UTC",
+      "title": "Peta 1513 Ini Bukan Bukti Antartika. Baca Catatan Pinggirnya",
       "url": "https://www.youtube.com/watch?v=nPLOvu4bvQs",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-23T12:34:08.000Z",
           "url": "https://www.youtube.com/watch?v=nPLOvu4bvQs"
         }
       ]
@@ -4443,13 +4503,17 @@
       "id": "6b0408840095d39bf58ff51d",
       "status": "published",
       "createdAt": "2026-11-23T09:33:58.259Z",
-      "title": null,
+      "updatedAt": "2026-11-26T01:16:06.647Z",
+      "scheduled_for": "2026-11-23T09:33:56.233Z",
+      "timezone": "UTC",
+      "title": "1 Kematian Dijual Jadi Kutukan Firaun",
       "url": "https://www.youtube.com/watch?v=B3TCfpTt5QA",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-23T09:33:56.233Z",
           "url": "https://www.youtube.com/watch?v=B3TCfpTt5QA"
         }
       ]
@@ -4458,13 +4522,17 @@
       "id": "6b037ec8170f97b7ea5f9f10",
       "status": "published",
       "createdAt": "2026-11-22T23:46:19.726Z",
-      "title": null,
+      "updatedAt": "2026-11-23T00:01:07.388Z",
+      "scheduled_for": "2026-11-23T00:00:00.000Z",
+      "timezone": "UTC",
+      "title": "Penjelasan Seneca Guns: Gempa Charleston 1886 (Part 2/2)",
       "url": "https://www.youtube.com/watch?v=9MLwHspRGWU",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-23T00:00:00.000Z",
           "url": "https://www.youtube.com/watch?v=9MLwHspRGWU"
         }
       ]
@@ -4473,13 +4541,17 @@
       "id": "6b037e815b7cb3d46f884ac2",
       "status": "published",
       "createdAt": "2026-11-22T23:45:07.115Z",
-      "title": null,
+      "updatedAt": "2026-11-22T23:45:16.089Z",
+      "scheduled_for": "2026-11-22T23:45:05.434Z",
+      "timezone": "UTC",
+      "title": "Suara Trompet dari Langit: Misteri Seneca Guns (Part 1/2)",
       "url": "https://www.youtube.com/watch?v=qqSi2gNEjoo",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-22T23:45:05.434Z",
           "url": "https://www.youtube.com/watch?v=qqSi2gNEjoo"
         }
       ]
@@ -4488,13 +4560,17 @@
       "id": "6b02ede17066e84d137a767c",
       "status": "published",
       "createdAt": "2026-11-22T13:28:05.697Z",
-      "title": null,
+      "updatedAt": "2026-11-22T13:42:39.160Z",
+      "scheduled_for": "2026-11-22T13:41:27.000Z",
+      "timezone": "UTC",
+      "title": "Hujan Ikan di Drumherg (Part 2/2): Waterspout & Jarak3 Km",
       "url": "https://www.youtube.com/watch?v=NXWjoz38Hz4",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-22T13:41:27.000Z",
           "url": "https://www.youtube.com/watch?v=NXWjoz38Hz4"
         }
       ]
@@ -4503,13 +4579,17 @@
       "id": "6b02ed75760df69f0c524ed4",
       "status": "published",
       "createdAt": "2026-11-22T13:26:16.528Z",
-      "title": null,
+      "updatedAt": "2026-11-22T13:26:27.831Z",
+      "scheduled_for": "2026-11-22T13:26:13.947Z",
+      "timezone": "UTC",
+      "title": "Hujan Ikan di Drumherg 1928 (Part 1/2): Ikan Jatuh dari Langit",
       "url": "https://www.youtube.com/watch?v=5vAbm3me58A",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-22T13:26:13.947Z",
           "url": "https://www.youtube.com/watch?v=5vAbm3me58A"
         }
       ]
@@ -4518,13 +4598,17 @@
       "id": "6b02a4a81b7397c0cb093d4b",
       "status": "published",
       "createdAt": "2026-11-22T08:15:38.435Z",
-      "title": null,
+      "updatedAt": "2026-11-25T14:00:19.608Z",
+      "scheduled_for": "2026-11-22T08:15:36.921Z",
+      "timezone": "UTC",
+      "title": "Kugelblitz 1963: Bola Cahaya Masuk Restoran di Pegunungan Alpen",
       "url": "https://www.youtube.com/watch?v=iY29XEnp48w",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-22T08:15:36.921Z",
           "url": "https://www.youtube.com/watch?v=iY29XEnp48w"
         }
       ]
@@ -4533,13 +4617,17 @@
       "id": "6b021a39193f2baf722a46a1",
       "status": "published",
       "createdAt": "2026-11-21T22:24:58.810Z",
-      "title": null,
+      "updatedAt": "2026-11-21T22:25:08.328Z",
+      "scheduled_for": "2026-11-21T22:24:57.493Z",
+      "timezone": "UTC",
+      "title": "Wowon 2023: Janji Uang Berlipat, 9 Orang Kehilangan Nyawa",
       "url": "https://www.youtube.com/watch?v=wOw7V3L4GOE",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-21T22:24:57.493Z",
           "url": "https://www.youtube.com/watch?v=wOw7V3L4GOE"
         }
       ]
@@ -4548,13 +4636,17 @@
       "id": "6b0177301fe7602f25cf7e8e",
       "status": "published",
       "createdAt": "2026-11-21T10:49:21.525Z",
-      "title": null,
+      "updatedAt": "2026-11-21T10:49:30.084Z",
+      "scheduled_for": "2026-11-21T10:49:20.265Z",
+      "timezone": "UTC",
+      "title": "11 Juni 1983: Siang Mendadak Malam, Semua Masuk Rumah",
       "url": "https://www.youtube.com/watch?v=oivojM-w_P8",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-21T10:49:20.265Z",
           "url": "https://www.youtube.com/watch?v=oivojM-w_P8"
         }
       ]
@@ -4563,13 +4655,17 @@
       "id": "6b014dc18e32fcb188cb0e91",
       "status": "published",
       "createdAt": "2026-11-21T07:52:34.208Z",
-      "title": null,
+      "updatedAt": "2026-11-21T07:52:44.163Z",
+      "scheduled_for": "2026-11-21T07:52:33.138Z",
+      "timezone": "UTC",
+      "title": "Ponari 2009: Antrean Tak Berhenti Setelah Polisi Menutup",
       "url": "https://www.youtube.com/watch?v=-1wAWtd3sA0",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-21T07:52:33.138Z",
           "url": "https://www.youtube.com/watch?v=-1wAWtd3sA0"
         }
       ]
@@ -4578,13 +4674,17 @@
       "id": "6b012b0348307d41191a01cc",
       "status": "published",
       "createdAt": "2026-11-21T05:24:20.598Z",
-      "title": null,
+      "updatedAt": "2026-11-21T05:24:30.357Z",
+      "scheduled_for": "2026-11-21T05:24:19.628Z",
+      "timezone": "UTC",
+      "title": "Michael Rockefeller 1961: Dua Jeriken, Satu Kepala di Laut",
       "url": "https://www.youtube.com/watch?v=-NhbL7pE1VA",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-21T05:24:19.628Z",
           "url": "https://www.youtube.com/watch?v=-NhbL7pE1VA"
         }
       ]
@@ -4593,13 +4693,17 @@
       "id": "6b00ff8e7c03faf7bc0dc3cb",
       "status": "published",
       "createdAt": "2026-11-21T02:18:55.526Z",
-      "title": null,
+      "updatedAt": "2026-11-21T02:19:04.081Z",
+      "scheduled_for": "2026-11-21T02:18:54.472Z",
+      "timezone": "UTC",
+      "title": "918 Orang Minum Lalu Menunggu: White Night di Jonestown",
       "url": "https://www.youtube.com/watch?v=QaWtUOKBz64",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-21T02:18:54.472Z",
           "url": "https://www.youtube.com/watch?v=QaWtUOKBz64"
         }
       ]
@@ -4608,13 +4712,17 @@
       "id": "6b00d747507fae6d5f4ed7c8",
       "status": "published",
       "createdAt": "2026-11-20T23:27:04.880Z",
-      "title": null,
+      "updatedAt": "2026-11-20T23:27:13.865Z",
+      "scheduled_for": "2026-11-20T23:27:03.587Z",
+      "timezone": "UTC",
+      "title": "72 Hari di Andes: 45 Orang Terjebak, 16 Selamat oleh Satu Keputusan",
       "url": "https://www.youtube.com/watch?v=rM8mzOrW47g",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-20T23:27:03.587Z",
           "url": "https://www.youtube.com/watch?v=rM8mzOrW47g"
         }
       ]
@@ -4623,13 +4731,17 @@
       "id": "6b00093e4f1a4b87dbcf9d8c",
       "status": "published",
       "createdAt": "2026-11-20T08:48:01.009Z",
-      "title": null,
+      "updatedAt": "2026-11-20T08:48:11.942Z",
+      "scheduled_for": "2026-11-20T08:47:58.745Z",
+      "timezone": "UTC",
+      "title": "140 Orang Ditarik dari Laut Malam Itu. Tak Ada yang Tahu Siapa Mereka.",
       "url": "https://www.youtube.com/watch?v=sv_PEpSINFI",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-20T08:47:58.745Z",
           "url": "https://www.youtube.com/watch?v=sv_PEpSINFI"
         }
       ]
@@ -4638,13 +4750,17 @@
       "id": "6affb4cd74dda2dac17f7b4f",
       "status": "published",
       "createdAt": "2026-11-20T02:47:43.497Z",
-      "title": null,
+      "updatedAt": "2026-11-20T02:47:53.214Z",
+      "scheduled_for": "2026-11-20T02:47:41.829Z",
+      "timezone": "UTC",
+      "title": "Orang Pertama yang Menemukan Tenda Dyatlov Pass #Shorts",
       "url": "https://www.youtube.com/watch?v=FqrbSUUX3bw",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-20T02:47:41.829Z",
           "url": "https://www.youtube.com/watch?v=FqrbSUUX3bw"
         }
       ]
@@ -4653,13 +4769,17 @@
       "id": "6aff72793155f3b1c4277529",
       "status": "published",
       "createdAt": "2026-11-19T22:04:42.880Z",
-      "title": null,
+      "updatedAt": "2026-11-19T22:04:52.829Z",
+      "scheduled_for": "2026-11-19T22:04:41.260Z",
+      "timezone": "UTC",
+      "title": "Tsunami Krakatau Datang. Kapten Ini Malah Membelokkan Kapalnya ke Arahnya.",
       "url": "https://www.youtube.com/watch?v=2HvypocTnTE",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-19T22:04:41.260Z",
           "url": "https://www.youtube.com/watch?v=2HvypocTnTE"
         }
       ]
@@ -4668,13 +4788,17 @@
       "id": "6aff03a6858a651f34f13abc",
       "status": "published",
       "createdAt": "2026-11-19T14:11:53.169Z",
-      "title": null,
+      "updatedAt": "2026-11-19T14:12:06.218Z",
+      "scheduled_for": "2026-11-19T14:11:50.856Z",
+      "timezone": "UTC",
+      "title": "12 Tahun Dipenjara untuk Pembunuhan yang Tak Pernah Mereka Lakukan.",
       "url": "https://www.youtube.com/watch?v=_n8noXxix3k",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-19T14:11:50.856Z",
           "url": "https://www.youtube.com/watch?v=_n8noXxix3k"
         }
       ]
@@ -4683,13 +4807,17 @@
       "id": "6afcf1cf645f4153fbf6f910",
       "status": "published",
       "createdAt": "2026-11-18T00:31:11.775Z",
-      "title": null,
+      "updatedAt": "2026-11-19T09:11:51.116Z",
+      "scheduled_for": "2026-11-18T00:31:11.095Z",
+      "timezone": "UTC",
+      "title": "1785: Dokumen yang Sama, Dua Kesimpulan yang Berlawanan",
       "url": "https://www.youtube.com/watch?v=6uDxJ4GucSs",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-18T00:31:11.095Z",
           "url": "https://www.youtube.com/watch?v=6uDxJ4GucSs"
         }
       ]
@@ -4698,13 +4826,17 @@
       "id": "6afcf196b1f1e62b6d8a3845",
       "status": "published",
       "createdAt": "2026-11-18T00:30:15.669Z",
-      "title": null,
+      "updatedAt": "2026-11-19T09:11:51.116Z",
+      "scheduled_for": "2026-11-18T00:30:14.727Z",
+      "timezone": "UTC",
+      "title": "1776: Mata Satu dan Piramida Sudah Ada Sebelum Illuminati",
       "url": "https://www.youtube.com/watch?v=djmx9PIyvFs",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-18T00:30:14.727Z",
           "url": "https://www.youtube.com/watch?v=djmx9PIyvFs"
         }
       ]
@@ -4713,13 +4845,17 @@
       "id": "6afcf1442c0327f866247040",
       "status": "published",
       "createdAt": "2026-11-18T00:28:52.646Z",
-      "title": null,
+      "updatedAt": "2026-11-19T09:11:51.116Z",
+      "scheduled_for": "2026-11-18T00:28:52.122Z",
+      "timezone": "UTC",
+      "title": "1797: Teori Illuminati Lahir dari Buku, Bukan dari Bukti",
       "url": "https://www.youtube.com/watch?v=6WRlQ9baV_Y",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-18T00:28:52.122Z",
           "url": "https://www.youtube.com/watch?v=6WRlQ9baV_Y"
         }
       ]
@@ -4728,13 +4864,17 @@
       "id": "6afc51f72d1215796ffa1d8c",
       "status": "published",
       "createdAt": "2026-11-17T13:09:19.531Z",
-      "title": null,
+      "updatedAt": "2026-11-17T13:09:43.464Z",
+      "scheduled_for": "2026-11-17T13:09:11.664Z",
+      "timezone": "UTC",
+      "title": "Illuminati Benar-Benar Ada pada 1776. Buktinya Berhenti di 1785.",
       "url": "https://www.youtube.com/watch?v=mhI-Q3uVy1g",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-17T13:09:11.664Z",
           "url": "https://www.youtube.com/watch?v=mhI-Q3uVy1g"
         }
       ]
@@ -4743,6 +4883,9 @@
       "id": "6af9c5a14cb7b88c916124d8",
       "status": "published",
       "createdAt": "2026-11-15T14:46:00.265Z",
+      "updatedAt": "2026-11-15T14:51:06.973Z",
+      "scheduled_for": "2026-11-15T14:45:53.923Z",
+      "timezone": "UTC",
       "title": null,
       "url": null,
       "platform_status": null,
@@ -4750,6 +4893,7 @@
         {
           "platform": "tiktok",
           "status": "published",
+          "scheduled_for": "2026-11-15T14:45:53.923Z",
           "url": "https://www.tiktok.com/@oddchapter7/video/7708409619067997441"
         }
       ]
@@ -4758,13 +4902,17 @@
       "id": "6af9c511615d6b707b81a203",
       "status": "published",
       "createdAt": "2026-11-15T14:43:34.817Z",
-      "title": null,
+      "updatedAt": "2026-11-15T14:43:45.322Z",
+      "scheduled_for": "2026-11-15T14:43:29.958Z",
+      "timezone": "UTC",
+      "title": "Dua Kardus di Trotoar Sudirman. Isinya Tubuh Tanpa Nama.",
       "url": "https://www.youtube.com/watch?v=KQR0s52rbCE",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-15T14:43:29.958Z",
           "url": "https://www.youtube.com/watch?v=KQR0s52rbCE"
         }
       ]
@@ -4773,6 +4921,9 @@
       "id": "6af9af0d1ce3b59aa97bc8da",
       "status": "published",
       "createdAt": "2026-11-15T13:09:39.027Z",
+      "updatedAt": "2026-11-15T13:16:15.177Z",
+      "scheduled_for": "2026-11-15T13:09:35.746Z",
+      "timezone": "UTC",
       "title": null,
       "url": null,
       "platform_status": null,
@@ -4780,6 +4931,7 @@
         {
           "platform": "tiktok",
           "status": "published",
+          "scheduled_for": "2026-11-15T13:09:35.746Z",
           "url": "https://www.tiktok.com/@oddchapter7/video/7708384803367734546"
         }
       ]
@@ -4788,13 +4940,17 @@
       "id": "6af9ad63febdc55cc7b5e9bc",
       "status": "published",
       "createdAt": "2026-11-15T13:02:33.418Z",
-      "title": null,
+      "updatedAt": "2026-11-15T13:02:50.614Z",
+      "scheduled_for": "2026-11-15T13:02:27.294Z",
+      "timezone": "UTC",
+      "title": "Tas Berisi Batu di Punggungnya. Mahasiswa Itu Ditemukan di Danau Kampus.",
       "url": "https://www.youtube.com/watch?v=xyK0qZFEAtE",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-15T13:02:27.294Z",
           "url": "https://www.youtube.com/watch?v=xyK0qZFEAtE"
         }
       ]
@@ -4803,13 +4959,17 @@
       "id": "6af8ebde26409c28f9b3285f",
       "status": "published",
       "createdAt": "2026-11-14T23:16:48.288Z",
-      "title": null,
+      "updatedAt": "2026-11-15T00:30:50.095Z",
+      "scheduled_for": "2026-11-15T00:30:00.000Z",
+      "timezone": "Asia/Jakarta",
+      "title": "Label di Bajunya Dipotong. 1970: Dia Hilang Tanpa Nama.",
       "url": "https://www.youtube.com/watch?v=heyMdxZPVgA",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-15T00:30:00.000Z",
           "url": "https://www.youtube.com/watch?v=heyMdxZPVgA"
         }
       ]
@@ -4818,13 +4978,17 @@
       "id": "6af880002c9f6025a255dbf8",
       "status": "published",
       "createdAt": "2026-11-14T15:36:34.800Z",
-      "title": null,
+      "updatedAt": "2026-11-14T15:36:41.824Z",
+      "scheduled_for": "2026-11-14T15:36:32.693Z",
+      "timezone": "UTC",
+      "title": "1970: Dia Memotong Semua Label di Pakaiannya, Lalu Menghilang.",
       "url": "https://www.youtube.com/watch?v=3E2ekjMZPkc",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-14T15:36:32.693Z",
           "url": "https://www.youtube.com/watch?v=3E2ekjMZPkc"
         }
       ]
@@ -4833,13 +4997,17 @@
       "id": "6af869870e77952e44d8fe64",
       "status": "published",
       "createdAt": "2026-11-14T14:00:42.065Z",
-      "title": null,
+      "updatedAt": "2026-11-14T14:00:52.125Z",
+      "scheduled_for": "2026-11-14T14:00:39.693Z",
+      "timezone": "UTC",
+      "title": "1970: Dia Memotong Semua Label di Pakaiannya, Lalu Menghilang.",
       "url": "https://www.youtube.com/watch?v=F6BGrQhYmaA",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-14T14:00:39.693Z",
           "url": "https://www.youtube.com/watch?v=F6BGrQhYmaA"
         }
       ]
@@ -4848,13 +5016,17 @@
       "id": "6af83b0fb4c091a0ee790fc1",
       "status": "published",
       "createdAt": "2026-11-14T10:42:25.666Z",
-      "title": null,
+      "updatedAt": "2026-11-14T10:42:32.989Z",
+      "scheduled_for": "2026-11-14T10:42:23.747Z",
+      "timezone": "UTC",
+      "title": "1922: Semua Jejak di Salju Itu Masuk. Tidak Ada Satu pun yang Keluar.",
       "url": "https://www.youtube.com/watch?v=bU__lL-K6Kc",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-14T10:42:23.747Z",
           "url": "https://www.youtube.com/watch?v=bU__lL-K6Kc"
         }
       ]
@@ -4863,13 +5035,17 @@
       "id": "6af7f006208448cdcf245de2",
       "status": "published",
       "createdAt": "2026-11-14T05:22:16.361Z",
-      "title": null,
+      "updatedAt": "2026-11-14T05:22:23.346Z",
+      "scheduled_for": "2026-11-14T05:22:15.029Z",
+      "timezone": "UTC",
+      "title": "Mereka Membakar Sampah di Atas Tambang Tahun 1962. Api Itu Masih Menyala.",
       "url": "https://www.youtube.com/watch?v=_HB37ngpGg0",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-14T05:22:15.029Z",
           "url": "https://www.youtube.com/watch?v=_HB37ngpGg0"
         }
       ]
@@ -4878,13 +5054,17 @@
       "id": "6af794b6325c9d8126ba9279",
       "status": "published",
       "createdAt": "2026-11-13T22:52:40.433Z",
-      "title": null,
+      "updatedAt": "2026-11-13T22:52:46.906Z",
+      "scheduled_for": "2026-11-13T22:52:38.510Z",
+      "timezone": "UTC",
+      "title": "Mereka Membakar Sampah di Atas Tambang Tahun 1962. Api Itu Masih Menyala.",
       "url": "https://www.youtube.com/watch?v=zFxJeWguVgg",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-13T22:52:38.510Z",
           "url": "https://www.youtube.com/watch?v=zFxJeWguVgg"
         }
       ]
@@ -4893,13 +5073,17 @@
       "id": "6af725e0b82ff83cf1ebabf2",
       "status": "published",
       "createdAt": "2026-11-13T14:59:47.586Z",
-      "title": null,
+      "updatedAt": "2026-11-13T14:59:54.506Z",
+      "scheduled_for": "2026-11-13T14:59:44.249Z",
+      "timezone": "UTC",
+      "title": "115 Orang Menghilang dari Roanoke. Rumahnya Dibongkar Rapi, Tanpa Satu Mayat.",
       "url": "https://www.youtube.com/watch?v=6b4fNdsEvho",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-13T14:59:44.249Z",
           "url": "https://www.youtube.com/watch?v=6b4fNdsEvho"
         }
       ]
@@ -4908,13 +5092,17 @@
       "id": "6af472b35f14f7aaf5d65b9b",
       "status": "published",
       "createdAt": "2026-11-11T13:50:45.723Z",
-      "title": null,
+      "updatedAt": "2026-11-11T13:50:53.930Z",
+      "scheduled_for": "2026-11-11T13:50:43.574Z",
+      "timezone": "UTC",
+      "title": "5 Pria Berjalan ke Atas, Meninggalkan Mobil Berkunci Kontak. 1 Tak Pernah Kembali.",
       "url": "https://www.youtube.com/watch?v=bQ_uJgtBSGc",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-11T13:50:43.574Z",
           "url": "https://www.youtube.com/watch?v=bQ_uJgtBSGc"
         }
       ]
@@ -4923,13 +5111,17 @@
       "id": "6af095b6555aa26995ce8239",
       "status": "published",
       "createdAt": "2026-11-08T15:31:06.413Z",
-      "title": null,
+      "updatedAt": "2026-11-08T15:31:13.961Z",
+      "scheduled_for": "2026-11-08T15:31:02.438Z",
+      "timezone": "UTC",
+      "title": "10 Awak Naik Sekoci dari Kapal yang Masih Utuh. Tak Satu Pun Kembali.",
       "url": "https://www.youtube.com/watch?v=C3Bc7HSwyXY",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-08T15:31:02.438Z",
           "url": "https://www.youtube.com/watch?v=C3Bc7HSwyXY"
         }
       ]
@@ -4938,13 +5130,17 @@
       "id": "6af0957ddcf9c5b7d0a2d835",
       "status": "published",
       "createdAt": "2026-11-08T15:30:08.309Z",
-      "title": null,
+      "updatedAt": "2026-11-08T15:30:15.343Z",
+      "scheduled_for": "2026-11-08T15:30:05.876Z",
+      "timezone": "UTC",
+      "title": "9 Pendaki Merobek Tenda dari Dalam, Lalu Lari ke Salju Tanpa Sepatu.",
       "url": "https://www.youtube.com/watch?v=X-OyOWaac_M",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-08T15:30:05.876Z",
           "url": "https://www.youtube.com/watch?v=X-OyOWaac_M"
         }
       ]
@@ -4953,16 +5149,345 @@
       "id": "6af0954333e414fd437af3ca",
       "status": "published",
       "createdAt": "2026-11-08T15:29:08.875Z",
-      "title": null,
+      "updatedAt": "2026-11-08T15:29:15.466Z",
+      "scheduled_for": "2026-11-08T15:29:07.379Z",
+      "timezone": "UTC",
+      "title": "3 Penjaga Masuk Menara di Pulau Flannan. Lampunya Mati, Tak Seorang Pun Keluar.",
       "url": "https://www.youtube.com/watch?v=l-_uCXDQo0g",
       "platform_status": "published",
       "platforms": [
         {
           "platform": "youtube",
           "status": "published",
+          "scheduled_for": "2026-11-08T15:29:07.379Z",
           "url": "https://www.youtube.com/watch?v=l-_uCXDQo0g"
         }
       ]
+    },
+    {
+      "id": "6b0ff607a9e28be3724eea8b",
+      "status": "published",
+      "createdAt": "2026-12-02T10:42:19.667Z",
+      "updatedAt": "2026-12-02T10:42:29.555Z",
+      "scheduled_for": "2026-11-07T13:00:00.000Z",
+      "timezone": "Asia/Jakarta",
+      "title": "1996: Artikel Ini Terbit. Lalu Diakui Parodi.",
+      "url": "https://www.youtube.com/watch?v=S_B8snVHJ9s",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "scheduled_for": "2026-11-07T13:00:00.000Z",
+          "url": "https://www.youtube.com/watch?v=S_B8snVHJ9s"
+        }
+      ]
+    },
+    {
+      "id": "6b0ff5a7b3fc990295a5af9e",
+      "status": "published",
+      "createdAt": "2026-12-02T10:40:48.101Z",
+      "updatedAt": "2026-12-02T10:40:57.801Z",
+      "scheduled_for": "2026-11-07T05:00:00.000Z",
+      "timezone": "Asia/Jakarta",
+      "title": "1983: 3 Uji Membongkar Sensasi Dokumen",
+      "url": "https://www.youtube.com/watch?v=mS35pVdYkRs",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "scheduled_for": "2026-11-07T05:00:00.000Z",
+          "url": "https://www.youtube.com/watch?v=mS35pVdYkRs"
+        }
+      ]
+    },
+    {
+      "id": "6b0ff5015906dc43f89e2a2f",
+      "status": "published",
+      "createdAt": "2026-12-02T10:37:55.363Z",
+      "updatedAt": "2026-12-02T10:38:06.614Z",
+      "scheduled_for": "2026-11-07T00:00:00.000Z",
+      "timezone": "Asia/Jakarta",
+      "title": "1912: Tulang Ini Terlihat Terlalu Cocok. Itu Masalahnya.",
+      "url": "https://www.youtube.com/watch?v=VGviuXiT84Y",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "scheduled_for": "2026-11-07T00:00:00.000Z",
+          "url": "https://www.youtube.com/watch?v=VGviuXiT84Y"
+        }
+      ]
+    }
+  ],
+  "additional_pages": [
+    {
+      "posts": [
+        {
+          "_id": "6b0ff607a9e28be3724eea8b",
+          "userId": {
+            "_id": "6aedd4b7c678af6f05c6c0e4",
+            "name": "Jamadi",
+            "email": "jamadianur@gmail.com",
+            "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+          },
+          "workspaceId": "6b005030db5770c0e8033bd3",
+          "title": "",
+          "content": "1996: artikel penuh jargon terbit di Social Text, lalu penulisnya mengaku itu parodi.\n\nFisikawan Alan Sokal mengatakan ia sengaja menulis artikel itu untuk menguji standar editorial. Namun respons yang muncul sesudahnya menunjukkan persoalan yang lebih rumit: jargon, dialog lintas bidang, dan etika hoaks.\n\nIni bukan bukti bahwa semua humaniora palsu. Pertanyaan yang lebih berguna adalah: ketika sebuah argumen memakai bahasa yang tidak bisa kita cek, siapa yang seharusnya memeriksanya—dan apakah kita sungguh mengerti?\n\nSumber fakta: Alan Sokal, \"A Physicist Experiments with Cultural Studies\" (Lingua Franca, 1996); respons \"Mystery Science Theater\"; arsip NYU. Visual adalah ilustrasi AI orisinal, diberi label ILUSTRASI AI · BUKAN ARSIP; tidak meniru halaman artikel, cover jurnal, atau korespondensi asli.\n\n#SokalAffair #LiterasiMedia #Akademik #EtikaHoaks #Shorts",
+          "mediaItems": [
+            {
+              "_id": "6b0ff60ba9e28be3724eeaab",
+              "url": "https://media.zernio.com/media/1796208131944_089f1c58dd4ef5aa_B04-S16_sokal-affair_scene-specific_internal-master.mp4",
+              "type": "video",
+              "thumbnail": "https://media.zernio.com/media/1796208134151_5c59cc77f58e32d8_B04-S16_thumbnail_16x9.jpg"
+            }
+          ],
+          "scheduledFor": "2026-11-07T13:00:00.000Z",
+          "timezone": "Asia/Jakarta",
+          "status": "published",
+          "tags": [
+            "Sokal Affair",
+            "Alan Sokal",
+            "Social Text",
+            "Lingua Franca",
+            "literasi media",
+            "etika hoaks",
+            "jargon",
+            "editorial",
+            "sejarah akademik",
+            "oddchapter"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-02T10:42:19.754Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-02T10:42:19.667Z",
+          "updatedAt": "2026-12-02T10:42:29.555Z",
+          "platforms": [
+            {
+              "_id": "6b0ff60ba9e28be3724eeaa9",
+              "platform": "youtube",
+              "accountId": {
+                "_id": "6aedd61c503bf8b0c2751429",
+                "platform": "youtube",
+                "username": "oddchapter7",
+                "displayName": "ODDCHAPTER",
+                "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+                "isActive": true,
+                "profileId": "6aedd4b7c678af6f05c6c0e6"
+              },
+              "profileId": "6aedd4b7c678af6f05c6c0e6",
+              "customMedia": [],
+              "scheduledFor": "2026-11-07T13:00:00.000Z",
+              "platformSpecificData": {
+                "title": "1996: Artikel Ini Terbit. Lalu Diakui Parodi.",
+                "categoryId": "27",
+                "visibility": "public",
+                "madeForKids": false,
+                "firstComment": "Saat sebuah argumen sulit kita cek, langkah yang paling jujur apa: bertanya, mencari pembaca lain, atau menunda kesimpulan?",
+                "containsSyntheticMedia": true
+              },
+              "status": "published",
+              "publishedAt": "2026-12-02T10:42:29.510Z",
+              "platformPostId": "S_B8snVHJ9s",
+              "platformPostUrl": "https://www.youtube.com/watch?v=S_B8snVHJ9s",
+              "publishAttempts": 1,
+              "contentHash": "63fa4d50a44a1f1276da69fee6abd030"
+            }
+          ],
+          "origin": "zernio"
+        },
+        {
+          "_id": "6b0ff5a7b3fc990295a5af9e",
+          "userId": {
+            "_id": "6aedd4b7c678af6f05c6c0e4",
+            "name": "Jamadi",
+            "email": "jamadianur@gmail.com",
+            "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+          },
+          "workspaceId": "6b005030db5770c0e8033bd3",
+          "title": "",
+          "content": "April 1983: sensasi puluhan buku diuji lewat kertas, benang, tinta, dan arsip.\n\nSaat jilid-jilid yang diklaim sebagai buku harian Hitler diperiksa, ada tiga jalur: uji bahan, pemeriksaan kriminalistik, dan pembacaan arsip. Kertas, benang, dan tinta pada banyak bagian tidak mungkin berasal dari masa Perang Dunia Kedua. Kesalahan dalam buku rujukan Max Domarus juga ikut muncul kembali di teks itu.\n\nPada 6 Mei 1983, Bundesarchiv menyatakan dokumen tersebut tidak dapat diberi keaslian. Pelajarannya bukan soal tulisan tangan yang mirip: dokumen harus lolos bahan, asal-usul, dan isinya sekaligus.\n\nSumber fakta: Bundesarchiv, \"Pressekonferenz des Bundesarchivs zu Hitler-Tagebüchern\" dan kronologi berkas dinas. Visual adalah ilustrasi AI orisinal, diberi label ILUSTRASI AI · BUKAN ARSIP; tidak menampilkan simbol, propaganda, potret, atau materi Nazi.\n\n#VerifikasiDokumen #LiterasiMedia #Sejarah #Bundesarchiv #Shorts",
+          "mediaItems": [
+            {
+              "_id": "6b0ff5b0b3fc990295a5afda",
+              "url": "https://media.zernio.com/media/1796208034754_a53b1a6f8916073a_B04-S15_document-verification_scene-specific_internal-master.mp4",
+              "type": "video",
+              "thumbnail": "https://media.zernio.com/media/1796208038652_47330d29bf06056d_B04-S15_thumbnail_16x9.jpg"
+            }
+          ],
+          "scheduledFor": "2026-11-07T05:00:00.000Z",
+          "timezone": "Asia/Jakarta",
+          "status": "published",
+          "tags": [
+            "verifikasi dokumen",
+            "Bundesarchiv",
+            "literasi media",
+            "forensik dokumen",
+            "sejarah 1983",
+            "arsip",
+            "provenance",
+            "hoaks sejarah",
+            "metode verifikasi",
+            "oddchapter"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-02T10:40:48.144Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-02T10:40:48.101Z",
+          "updatedAt": "2026-12-02T10:40:57.801Z",
+          "platforms": [
+            {
+              "_id": "6b0ff5b0b3fc990295a5afd8",
+              "platform": "youtube",
+              "accountId": {
+                "_id": "6aedd61c503bf8b0c2751429",
+                "platform": "youtube",
+                "username": "oddchapter7",
+                "displayName": "ODDCHAPTER",
+                "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+                "isActive": true,
+                "profileId": "6aedd4b7c678af6f05c6c0e6"
+              },
+              "profileId": "6aedd4b7c678af6f05c6c0e6",
+              "customMedia": [],
+              "scheduledFor": "2026-11-07T05:00:00.000Z",
+              "platformSpecificData": {
+                "title": "1983: 3 Uji Membongkar Sensasi Dokumen",
+                "categoryId": "27",
+                "visibility": "public",
+                "madeForKids": false,
+                "firstComment": "Sebelum percaya pada sebuah dokumen sensasional, mana yang ingin kamu cek dulu: bahannya, asal-usulnya, atau isi ceritanya?",
+                "containsSyntheticMedia": true
+              },
+              "status": "published",
+              "publishedAt": "2026-12-02T10:40:57.764Z",
+              "platformPostId": "mS35pVdYkRs",
+              "platformPostUrl": "https://www.youtube.com/watch?v=mS35pVdYkRs",
+              "publishAttempts": 1,
+              "contentHash": "c750b1676963cc67be64acd678c85aee"
+            }
+          ],
+          "origin": "zernio"
+        },
+        {
+          "_id": "6b0ff5015906dc43f89e2a2f",
+          "userId": {
+            "_id": "6aedd4b7c678af6f05c6c0e4",
+            "name": "Jamadi",
+            "email": "jamadianur@gmail.com",
+            "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+          },
+          "workspaceId": "6b005030db5770c0e8033bd3",
+          "title": "",
+          "content": "1912: fragmen Piltdown terlihat seperti mata rantai manusia dan kera—sampai bahannya diuji.\n\nCeritanya terasa pas: tengkorak mirip manusia, rahang mirip kera, dan lokasi yang tampak tua. Teknik penanggalan fluor mengubah pertanyaan: apakah semua bahan ini benar-benar seumur? Pemeriksaan berikutnya menemukan tengkorak dan rahang berasal dari spesies berbeda; gigi digosok dan banyak material diwarnai.\n\nPiltdown tidak runtuh karena satu jawaban ajaib. Ia runtuh ketika bahan fisik boleh membantah cerita yang terlalu pas.\n\nSumber fakta: Natural History Museum; Weiner, Oakley, dan Le Gros Clark (1953). Visual adalah ilustrasi AI orisinal, diberi label ILUSTRASI AI · BUKAN ARSIP; tidak ada rekonstruksi hominin atau objek sejarah yang diklaim sebagai bukti.\n\n#PiltdownMan #SejarahSains #LiterasiSains #Paleontologi #Shorts",
+          "mediaItems": [
+            {
+              "_id": "6b0ff5035906dc43f89e2a35",
+              "url": "https://media.zernio.com/media/1796207869574_c513568b7af25cac_B04-S07_piltdown-man_scene-specific_internal-master.mp4",
+              "type": "video",
+              "thumbnail": "https://media.zernio.com/media/1796207872306_a12e9db0cbcdfcf4_B04-S07_thumbnail_16x9.jpg"
+            }
+          ],
+          "scheduledFor": "2026-11-07T00:00:00.000Z",
+          "timezone": "Asia/Jakarta",
+          "status": "published",
+          "tags": [
+            "Piltdown Man",
+            "Piltdown",
+            "sejarah sains",
+            "literasi sains",
+            "paleontologi",
+            "uji fluor",
+            "Natural History Museum",
+            "metode ilmiah",
+            "hoaks sejarah",
+            "oddchapter"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-02T10:37:55.699Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-02T10:37:55.363Z",
+          "updatedAt": "2026-12-02T10:38:06.614Z",
+          "platforms": [
+            {
+              "_id": "6b0ff5035906dc43f89e2a32",
+              "platform": "youtube",
+              "accountId": {
+                "_id": "6aedd61c503bf8b0c2751429",
+                "platform": "youtube",
+                "username": "oddchapter7",
+                "displayName": "ODDCHAPTER",
+                "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+                "isActive": true,
+                "profileId": "6aedd4b7c678af6f05c6c0e6"
+              },
+              "profileId": "6aedd4b7c678af6f05c6c0e6",
+              "customMedia": [],
+              "scheduledFor": "2026-11-07T00:00:00.000Z",
+              "platformSpecificData": {
+                "title": "1912: Tulang Ini Terlihat Terlalu Cocok. Itu Masalahnya.",
+                "categoryId": "27",
+                "visibility": "public",
+                "madeForKids": false,
+                "firstComment": "Apa yang lebih meyakinkan bagimu: cerita yang rapi, atau bahan yang masih bisa diuji ulang?",
+                "containsSyntheticMedia": true
+              },
+              "status": "published",
+              "publishedAt": "2026-12-02T10:38:06.558Z",
+              "platformPostId": "VGviuXiT84Y",
+              "platformPostUrl": "https://www.youtube.com/watch?v=VGviuXiT84Y",
+              "publishAttempts": 1,
+              "contentHash": "b3b7ba33fd7990f43b91af26ffba1787"
+            }
+          ],
+          "origin": "zernio"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 50,
+        "total": 53,
+        "pages": 2,
+        "nextCursor": null
+      }
     }
   ]
 }
