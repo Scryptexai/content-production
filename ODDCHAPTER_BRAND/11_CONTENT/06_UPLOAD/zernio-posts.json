@@ -1,7 +1,1088 @@
 {
-  "fetched_at": "2026-11-24T02:46:55Z",
+  "fetched_at": "2026-12-02T10:45:52Z",
   "raw": {
     "posts": [
+      {
+        "_id": "6b0ff387dc38913bc677e9a6",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "1904: Hans menjawab hitungan lewat ketukan kaki—sampai eksperimen mengubah pertanyaannya.\n\nKomisi awal tidak menemukan isyarat yang disengaja. Namun Oskar Pfungst menunjukkan pola penting: Hans konsisten ketika penanya tahu jawabannya dan masih dapat dilihat. Perubahan postur yang sangat kecil dapat menjadi petunjuk tanpa disadari. Pemiliknya tidak harus berbohong untuk mengirim sinyal.\n\nIni bukan kisah telepati. Ini pelajaran metode: subjek eksperimen dapat membaca petunjuk yang peneliti sendiri tidak sadar ia kirim.\n\nSumber fakta: Oskar Pfungst, 1907/1911; J. C. Prinz, 2006. Visual adalah ilustrasi AI orisinal, diberi label ILUSTRASI AI · BUKAN ARSIP; tidak memakai rekaman hewan yang stres atau dipaksa.\n\n#CleverHans #Psikologi #MetodeIlmiah #Eksperimen #Shorts",
+        "mediaItems": [
+          {
+            "_id": "6b0ff389dc38913bc677e9b5",
+            "url": "https://media.zernio.com/media/1796207491285_3283e2b0e4f7b2f9_B04-S06_clever-hans_scene-specific_internal-master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1796207494242_4911e8457e9ff9c4_B04-S06_thumbnail_16x9.jpg"
+          }
+        ],
+        "scheduledFor": "2026-12-02T10:31:35.355Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "Clever Hans",
+          "Oskar Pfungst",
+          "psikologi",
+          "metode ilmiah",
+          "eksperimen",
+          "isyarat tak sadar",
+          "animal cognition",
+          "literasi sains",
+          "sejarah sains",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-12-02T10:31:37.596Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-12-02T10:31:37.522Z",
+        "updatedAt": "2026-12-02T10:31:47.619Z",
+        "platforms": [
+          {
+            "_id": "6b0ff389dc38913bc677e9b3",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-12-02T10:31:35.355Z",
+            "platformSpecificData": {
+              "title": "1904: Kuda Ini Menghitung. Ia Membaca Isyarat Kecil.",
+              "categoryId": "27",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Dalam eksperimen, petunjuk kecil apa yang paling mudah kita kirim tanpa sadar: ekspresi, postur, atau cara mengulang pertanyaan?",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-12-02T10:31:47.564Z",
+            "platformPostId": "_bZu05lhW34",
+            "platformPostUrl": "https://www.youtube.com/watch?v=_bZu05lhW34",
+            "publishAttempts": 1,
+            "contentHash": "4aaf70a094f8a742687ec6b0956ecbd5"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b0fe39d0aebd6e6734358ea",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "5 foto peri membuat orang dewasa percaya kamera telah menangkap dunia lain.\n\nPada 1917, Frances Griffiths dan Elsie Wright membuat dua foto di Cottingley. Pada 1920, pemeriksa memberi kamera dan pelat bertanda untuk meminta bukti baru. Namun surat Elsie kemudian menjelaskan gambar buatan yang dipasang dengan peniti. Frances tetap mempertahankan foto kelima sampai meninggal.\n\nCerita ini bukan bukti bahwa kamera selalu bohong. Pelajarannya: kamera tidak otomatis lebih jujur daripada orang yang memegangnya.\n\nSumber fakta: National Science and Media Museum; Cottingley records, 1917–1983. Visual adalah ilustrasi AI orisinal, diberi label ILUSTRASI AI · BUKAN ARSIP; bukan foto atau arsip Cottingley.\n\n#CottingleyFairies #LiterasiVisual #Sejarah #KisahNyata #Shorts",
+        "mediaItems": [
+          {
+            "_id": "6b0fe3a00aebd6e673435906",
+            "url": "https://media.zernio.com/media/1796203415337_1909458c2e66eea1_B04-S02_cottingley-fairies_scene-specific_internal-master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1796203420224_d5e570c21df29488_B04-S02_thumbnail_16x9.jpg"
+          }
+        ],
+        "scheduledFor": "2026-12-02T09:23:41.504Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "Cottingley Fairies",
+          "Cottingley",
+          "Frances Griffiths",
+          "Elsie Wright",
+          "literasi visual",
+          "sejarah fotografi",
+          "hoaks sejarah",
+          "media literacy",
+          "sejarah",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-12-02T09:23:44.189Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-12-02T09:23:44.124Z",
+        "updatedAt": "2026-12-02T09:23:53.830Z",
+        "platforms": [
+          {
+            "_id": "6b0fe3a00aebd6e673435904",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-12-02T09:23:41.504Z",
+            "platformSpecificData": {
+              "title": "5 Foto Peri Membuat Orang Dewasa Percaya. Ada Peniti.",
+              "categoryId": "27",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Saat sebuah gambar terasa meyakinkan, pertanyaan pertama yang perlu kita ajukan bukan cuma “asli atau palsu?”—siapa yang membuat konteksnya?",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-12-02T09:23:53.781Z",
+            "platformPostId": "ss5xlsly3mY",
+            "platformPostUrl": "https://www.youtube.com/watch?v=ss5xlsly3mY",
+            "publishAttempts": 1,
+            "contentHash": "d204efb5158993a1992e12451ade5f7b"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b07ae6d70fdeada4079f055",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Ada alasan yang datang seperti musim: tiap kali sesuatu tertunda, selalu ada alasan baru yang siap dipakai — dan alasan itu selalu terdengar masuk akal, sampai kita periksa tanggalnya.\n\nEpisode 3 serial Negeri Penampungan bercerita tentang Pakde Slamet dan jalan yang selalu \"tunggu musim kering\", Bu Ratna dan harga yang selalu \"tunggu panen\", Raka dan lowongan yang selalu \"tunggu pengalaman\", serta Mbak Lilis dan gerobaknya yang selalu \"tunggu penataan\". Di babak akhir, polanya dibedah: kenapa penundaan selalu punya alasan baru.\n\nBabak:\n00:00 Negeri Penampungan Punya Kalender Alasan\n00:58 Pakde Slamet dan Jalan yang Tunggu Kering\n02:37 Bu Ratna dan Harga yang Tunggu Panen\n04:17 Raka dan Lowongan yang Tunggu Pengalaman\n05:53 Mbak Lilis dan Gerobak yang Tunggu Penataan\n06:33 Kenapa Penundaan Selalu Punya Alasan Baru\n07:41 Alasan Apa yang Paling Sering Lo Dengar? Ceritakan di Sini\n\nCerita dalam video ini adalah fiksi ilustratif tentang pola dan mekanisme yang umum terjadi — bukan laporan kejadian tertentu dan bukan tuduhan terhadap individu atau lembaga tertentu. Tokoh, tempat, dan dialog adalah rekaan.\n\nAlasan apa di tempat lo yang paling sering dipakai buat menunda sesuatu? Tulis ceritanya di komentar — cerita warga terpilih akan dibacakan dan dikembangkan di episode berikutnya.\n\nMusik: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\n\n#NegeriPenampungan #CeritaWarga #SatirPolitik #Storytelling",
+        "mediaItems": [
+          {
+            "_id": "6b07ae7470fdeada4079f074",
+            "url": "https://media.zernio.com/media/1795665434263_73a0862ecfb4132e_yt-long-penampungan-ep3.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795665499812_cec1fae05f690907_yt-long-penampungan-ep3-poster.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-27T11:30:00.000Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "lastEnqueuedAt": "2026-11-27T11:16:18.559Z",
+        "createdAt": "2026-11-26T03:58:44.346Z",
+        "updatedAt": "2026-11-27T11:16:49.294Z",
+        "platforms": [
+          {
+            "_id": "6b07ae7470fdeada4079f072",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-27T11:30:00.000Z",
+            "platformSpecificData": {
+              "tags": [
+                "negeri penampungan episode 3",
+                "alasan penundaan",
+                "cerita warga",
+                "storytelling indonesia",
+                "satir politik",
+                "pelayanan publik",
+                "harga naik",
+                "lowongan kerja",
+                "suara rakyat"
+              ],
+              "title": "5 Alasan Kenapa Semua Tertunda di Negeri Penampungan — Episode 3",
+              "visibility": "public",
+              "youtubeUploadSessionId": "6b09669a419b3b37446b2cd8"
+            },
+            "status": "published",
+            "publishedAt": "2026-11-27T11:30:00.000Z",
+            "platformPostId": "oL3_eLsjCrE",
+            "platformPostUrl": "https://www.youtube.com/watch?v=oL3_eLsjCrE",
+            "publishAttempts": 1,
+            "contentHash": "dcb04bf62a6ced4476cc6b050186b310"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b07ae6b5708c9071c720063",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Di warung kopi dekat rumah gue ada kalkulator aneh: tombolnya cuma dua, tambah janji dan kurang hasil. Janjinya ditambah terus, hasilnya tetap nol — tapi pengumumannya tetap dibacakan dengan bangga.\n\nCerita dalam video ini adalah fiksi ilustratif tentang pola dan mekanisme yang umum terjadi — bukan laporan kejadian tertentu dan bukan tuduhan terhadap individu atau lembaga tertentu. Tokoh dan dialog adalah rekaan.\n\nKalau tempat lo punya kalkulator kayak gini, angkanya berapa sekarang? Cerita di komentar.\n\nMusik: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\n\n#Shorts #SatirPolitik #CeritaWarga #KalkulatorWarga",
+        "mediaItems": [
+          {
+            "_id": "6b07ae6c5708c9071c720067",
+            "url": "https://media.zernio.com/media/1795665427785_9b69ed9c3f6c916b_yt-short-kalkulator.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795665432989_7af9adfdec43e243_yt-short-kalkulator-poster.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-27T09:00:00.000Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "lastEnqueuedAt": "2026-11-27T08:47:35.622Z",
+        "createdAt": "2026-11-26T03:58:36.264Z",
+        "updatedAt": "2026-11-28T17:21:45.003Z",
+        "platforms": [
+          {
+            "_id": "6b07ae6c5708c9071c720065",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-27T09:00:00.000Z",
+            "platformSpecificData": {
+              "tags": [
+                "kalkulator warga",
+                "janji politik",
+                "satir politik",
+                "cerita warga",
+                "shorts indonesia",
+                "pelayanan publik",
+                "harga naik",
+                "suara rakyat",
+                "satir indonesia"
+              ],
+              "title": "Kalkulator Warga — Ditambah Terus, Hasilnya Tetap Nol",
+              "isShort": true,
+              "visibility": "public",
+              "youtubeUploadSessionId": "6b0943ab9c9546679d81ad80"
+            },
+            "status": "published",
+            "publishedAt": "2026-11-27T09:00:00.000Z",
+            "platformPostId": "Cw4NsHH_jPY",
+            "platformPostUrl": "https://www.youtube.com/watch?v=Cw4NsHH_jPY",
+            "removedFromPlatformAt": "2026-11-28T17:21:44.869Z",
+            "publishAttempts": 1,
+            "contentHash": "00efe283e674442c954cecbb66a4cd35"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b07ae68446f24a1a74644b8",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Di satu gedung pelayanan, ada buku paling tebal di seluruh ruangan: buku tamu. Isinya keluhan warga yang ditulis rapi — lalu ditutup, disimpan, dan tidak pernah ke mana-mana.\n\nIni versi YouTube yang original dari tema laporan warga: tokoh, setting, metafora, susunan adegan, dan kalimatnya berbeda dari versi Facebook.\n\nCerita dalam video ini adalah fiksi ilustratif tentang pola dan mekanisme yang umum terjadi — bukan laporan kejadian tertentu dan bukan tuduhan terhadap individu atau lembaga tertentu. Tokoh dan dialog adalah rekaan.\n\nLo pernah nulis keluhan di buku tamu atau kotak saran? Terus gimana kelanjutannya? Tulis ceritanya di komentar.\n\nMusik: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\n\n#Shorts #SatirPolitik #CeritaWarga #BukuTamu",
+        "mediaItems": [
+          {
+            "_id": "6b07ae69446f24a1a74644c6",
+            "url": "https://media.zernio.com/media/1795665420175_e0f2d5d08a3b586d_yt-short-bukutamu.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795665426353_da8993b11d669814_yt-short-bukutamu-poster.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-27T02:00:00.000Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "lastEnqueuedAt": "2026-11-27T01:47:35.862Z",
+        "createdAt": "2026-11-26T03:58:33.530Z",
+        "updatedAt": "2026-11-28T17:21:45.003Z",
+        "platforms": [
+          {
+            "_id": "6b07ae69446f24a1a74644c4",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-27T02:00:00.000Z",
+            "platformSpecificData": {
+              "tags": [
+                "buku tamu",
+                "keluhan warga",
+                "satir politik",
+                "cerita warga",
+                "shorts indonesia",
+                "pelayanan publik",
+                "kotak saran",
+                "suara rakyat",
+                "satir indonesia"
+              ],
+              "title": "Buku Tamu yang Tidak Pernah Dibaca — Ditulis Rapi, Disimpan Rapi",
+              "isShort": true,
+              "visibility": "public",
+              "youtubeUploadSessionId": "6b08e13d47ec998cadd18c91"
+            },
+            "status": "published",
+            "publishedAt": "2026-11-27T02:00:00.000Z",
+            "platformPostId": "U8lMjzRIOPk",
+            "platformPostUrl": "https://www.youtube.com/watch?v=U8lMjzRIOPk",
+            "removedFromPlatformAt": "2026-11-28T17:21:44.869Z",
+            "publishAttempts": 1,
+            "contentHash": "220bc50d2ff825ac3a624857c0b2057a"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b080f681d4fbb800dee9d12",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Di Doro Bente, lima lapisan piroklastik 1815 memberi titik awal untuk membaca Tambora tanpa mengisi kekosongan dengan dugaan.\n\nVideo ini mengikuti rantai bukti: stratigrafi dan artefak di Semenanjung Tambora; berita 1815 yang bergerak melalui kapal, surat, dan koran; mekanisme SO2 serta aerosol sulfat di stratosfer; lalu studi atribusi iklim tentang anomali Eropa 1816.\n\nKesimpulannya dibatasi sumber. Satu kotak ekskavasi bukan seluruh Sumbawa. Tidak ada angka korban tunggal atau rekonstruksi pengalaman korban. “Tahun Tanpa Musim Panas” adalah konteks anomali regional, bukan label cuaca seragam untuk seluruh planet. Tambora mengubah peluang dalam sistem iklim yang juga dipengaruhi sirkulasi.\n\nSumber utama: Smithsonian Global Volcanism Program, Haribuana et al. (BRIN, 2024), Sutawidjaja, Sigurdsson & Abrams (2006), Badan Geologi (2020), dan Schurer et al. (2019), Environmental Research Letters. Daftar klaim dan tautan sumber tersedia di SOURCES.md produksi.\n\nVisualnya adalah diagram SVG original dan narasi sintetis; tidak ada foto korban, footage bencana, atau rekonstruksi fotorealistik yang dipakai sebagai bukti.\n\n#Tambora #SejarahIndonesia #Vulkanologi #Iklim #ODDCHAPTER",
+        "mediaItems": [
+          {
+            "_id": "6b080f6c1d4fbb800dee9d1d",
+            "url": "https://media.zernio.com/media/1795690340249_3bc6644ee7214474_LF04_Tambora-1815_1920x1080_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795690343235_e8863ffc75c16292_LF04_Tambora-1815_thumbnail_16x9.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-26T10:52:24.085Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "Tambora 1815",
+          "Gunung Tambora",
+          "Sumbawa",
+          "Doro Bente",
+          "stratigrafi",
+          "letusan gunung api",
+          "vulkanologi",
+          "tahun tanpa musim panas",
+          "sejarah iklim",
+          "sejarah Indonesia",
+          "ODDCHAPTER"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-26T10:52:28.269Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-26T10:52:28.222Z",
+        "updatedAt": "2026-11-26T10:52:41.289Z",
+        "platforms": [
+          {
+            "_id": "6b080f6c1d4fbb800dee9d1b",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-26T10:52:24.085Z",
+            "platformSpecificData": {
+              "title": "Tambora 1815: Lima Lapisan Abu dan Tahun Tanpa Musim Panas",
+              "categoryId": "27",
+              "visibility": "unlisted",
+              "madeForKids": false,
+              "firstComment": "Saat satu klaim sejarah terdengar terlalu rapi, bukti mana yang kamu periksa lebih dulu: tanah, arsip, atau model?",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-26T10:52:41.227Z",
+            "platformPostId": "Thqdp0QMW54",
+            "platformPostUrl": "https://www.youtube.com/watch?v=Thqdp0QMW54",
+            "publishAttempts": 1,
+            "contentHash": "f8edac6a371a750518d4993cb8ac334d"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b080ecdbf2b19e503aa3425",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Angka 188 muncul sembilan hari sesudah kapal tenggelam.\n\nDalam laporan KNKT, 188 adalah hasil verifikasi posko pada hari kesembilan: 21 selamat, 3 meninggal, dan 164 hilang. Ini bukan angka manifest keberangkatan.\n\nVideo ini mengikuti perbedaan antara angka di dokumen dan angka yang perlu diverifikasi setelah kapal tenggelam. Rekomendasi KNKT yang dibahas adalah pentingnya manifest sebelum berangkat. Tidak ada klaim tentang izin/SPB, nama individu, atau angka kematian pasti.\n\nSumber: laporan KNKT tentang KM Sinar Bangun; pemetaan fakta dan batas editorial ada dalam produksi ODDCHAPTER. Visual adalah diagram informasi original; tidak ada visual korban atau rekonstruksi kejadian yang disajikan sebagai arsip.\n\n#DanauToba #KNKT #KeselamatanPelayaran #KisahNyata #Shorts",
+        "mediaItems": [
+          {
+            "_id": "6b080ecfbf2b19e503aa342d",
+            "url": "https://media.zernio.com/media/1795690187673_5d69b3e57c5c5102_AK-EP12_Sinar-Bangun_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795690188916_e60f887e7661f25e_AK-EP12_Sinar-Bangun_thumbnail_16x9.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-26T10:49:49.909Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "Sinar Bangun",
+          "Danau Toba",
+          "KNKT",
+          "keselamatan pelayaran",
+          "manifest kapal",
+          "data posko",
+          "kapal tenggelam",
+          "Kisah Nyata",
+          "ODDCHAPTER"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-26T10:49:51.085Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-26T10:49:51.009Z",
+        "updatedAt": "2026-11-26T10:50:00.197Z",
+        "platforms": [
+          {
+            "_id": "6b080ecfbf2b19e503aa342b",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-26T10:49:49.909Z",
+            "platformSpecificData": {
+              "title": "188 Orang Baru Dihitung Setelah Kapal Tenggelam",
+              "categoryId": "27",
+              "visibility": "unlisted",
+              "madeForKids": false,
+              "firstComment": "Sebelum kapal berangkat, jumlah orang harus dihitung atau baru dicari sesudahnya?",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-26T10:50:00.147Z",
+            "platformPostId": "uUfbcbxa1pI",
+            "platformPostUrl": "https://www.youtube.com/watch?v=uUfbcbxa1pI",
+            "publishAttempts": 1,
+            "contentHash": "a0cae832f475e60ee3ed741559fe0672"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b071e9ada60ff393fb26031",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Di desa tempat sepupu gue tinggal, ada “Kalender Datang Lagi”: isinya bukan tanggal merah, tapi jadwal janji mampir. Air bersih dekat, lapangan kerja dekat, masa depan dekat — semuanya dekat, asal masih di omongan.\n\nIni versi YouTube yang original dari tema janji berkala: tokoh, setting, metafora, susunan adegan, dan kalimatnya berbeda dari versi Facebook.\n\nCerita dalam video ini adalah fiksi ilustratif tentang pola dan mekanisme yang umum terjadi — bukan laporan kejadian tertentu dan bukan tuduhan terhadap individu atau lembaga tertentu. Tokoh dan dialog adalah rekaan.\n\nDi tempat lo, janji apa yang datangnya lebih rajin daripada hasilnya? Tulis ceritanya di komentar.\n\nMusik: “Sneaky Snitch” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\n\n#Shorts #SatirPolitik #MusimJanji #CeritaWarga",
+        "mediaItems": [
+          {
+            "_id": "6b071e9cda60ff393fb26034",
+            "url": "https://media.zernio.com/media/1795628577887_a2b607abbb980196_yt-short-kalender.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795628565863_e1186f34eb760538_yt-short-kalender-poster.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-25T17:44:59.019Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-25T17:45:00.324Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-25T17:45:00.171Z",
+        "updatedAt": "2026-11-26T01:16:06.647Z",
+        "platforms": [
+          {
+            "_id": "6b071e9cda60ff393fb26032",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-25T17:44:59.019Z",
+            "platformSpecificData": {
+              "tags": [
+                "musim janji",
+                "janji politik",
+                "satir politik",
+                "cerita warga",
+                "shorts indonesia",
+                "satir indonesia",
+                "pelayanan publik",
+                "janji berkala",
+                "pos ronda",
+                "suara rakyat"
+              ],
+              "title": "Kalender Datang Lagi — Janji yang Lebih Rajin Mampir daripada Hasilnya",
+              "isShort": true,
+              "visibility": "public"
+            },
+            "status": "published",
+            "publishedAt": "2026-11-25T17:45:12.263Z",
+            "platformPostId": "Axu8sQ2Aijw",
+            "platformPostUrl": "https://www.youtube.com/watch?v=Axu8sQ2Aijw",
+            "removedFromPlatformAt": "2026-11-26T01:16:06.536Z",
+            "publishAttempts": 1,
+            "contentHash": "5c03ab6bf603a026ce38b8ce5ae02d3c"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b06577d7280dae9a7642ecd",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Ada satu kalimat yang bisa mengakhiri semua keluhan warga dalam lima detik: “Sudah kami tampung.”\n\nVideo ini mengembangkan tema penampungan aspirasi jadi cerita panjang berbabak: Pak Darto dan jalan gang yang menua, Mbak Sari dan got yang mampet, Dika dan lampu jalan yang status laporannya “selesai” tapi gelapnya belum, dan Bu Tini dan forum dialog yang berakhir foto bersama. Di babak akhir, mekanismenya dibedah: kenapa “menampung” selalu menang — karena yang dinilai cuma pintu masuknya.\n\nBabak:\n00:00 Negeri Penampungan\n01:13 Jalan yang Menua Bersama Kami\n03:19 Mbak Sari dan Got yang Mampet\n04:47 Jalan Gelap Dika\n05:59 Bu Tini dan Harga-Harga\n07:21 Kenapa “Menampung” Selalu Menang\n\nCerita dalam video ini adalah fiksi ilustratif tentang pola dan mekanisme yang umum terjadi — bukan laporan kejadian tertentu dan bukan tuduhan terhadap individu atau lembaga tertentu. Tokoh dan dialog adalah rekaan.\n\nAspirasi apa di tempat lo yang paling lama ditampung? Tulis ceritanya di komentar — cerita terbaik dibacakan di episode berikutnya.\n\nMusik: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\n\n#CeritaWarga #SatirPolitik #PelayananPublik #Storytelling #SuaraRakyat",
+        "mediaItems": [
+          {
+            "_id": "6b0657817280dae9a7642ee2",
+            "url": "https://media.zernio.com/media/1795577709821_3403935446a2a643_yt-long-tampung-v3.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795577710653_97f250c2a87e94b7_yt-long-tampung-v3-poster.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-25T11:30:00.000Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "lastEnqueuedAt": "2026-11-25T11:16:16.667Z",
+        "createdAt": "2026-11-25T03:35:29.970Z",
+        "updatedAt": "2026-11-26T01:16:06.647Z",
+        "platforms": [
+          {
+            "_id": "6b0657817280dae9a7642ee0",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-25T11:30:00.000Z",
+            "platformSpecificData": {
+              "tags": [
+                "sudah kami tampung",
+                "negeri penampungan",
+                "cerita warga",
+                "aspirasi rakyat",
+                "pelayanan publik",
+                "storytelling indonesia",
+                "satir politik",
+                "birokrasi indonesia",
+                "jalan rusak",
+                "laporan warga",
+                "faceless indonesia",
+                "cerita naratif"
+              ],
+              "title": "Negeri Penampungan — 4 Cerita Warga yang Suaranya Cuma Ditampung",
+              "visibility": "public",
+              "youtubeUploadSessionId": "6b06c3a6144925b47c3907bf"
+            },
+            "status": "published",
+            "publishedAt": "2026-11-25T11:30:00.000Z",
+            "platformPostId": "snDS43Spi74",
+            "platformPostUrl": "https://www.youtube.com/watch?v=snDS43Spi74",
+            "removedFromPlatformAt": "2026-11-26T01:16:06.536Z",
+            "publishAttempts": 1,
+            "contentHash": "a5bae7202600035fca0aa856dcbe5618"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b0640cca5a6ef67d9a75cff",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Bang Jali seumur-umur nggak pernah ikut seminar. Anehnya, tiap ada seminar gede di hotel, dompet Bang Jali selalu ikut jadi sponsornya. Versi YouTube dari tema “Rapatnya di Hotel, Tagihannya di Warung” — ditulis ulang total: tokoh, setting, metafora (anggaran = hujan), dan kalimat semuanya baru.\n\nCerita dalam video ini adalah fiksi ilustratif tentang pola dan mekanisme yang umum terjadi — bukan laporan kejadian tertentu dan bukan tuduhan terhadap individu atau lembaga tertentu. Tokoh dan dialog adalah rekaan.\n\nTerakhir lo “nyponsor” keputusan siapa pas bayar apa? Cerita di komentar.\n\nMusik: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\n\n#Shorts #SatirPolitik #Anggaran #CeritaWarga #SatirIndonesia",
+        "mediaItems": [
+          {
+            "_id": "6b0640cda5a6ef67d9a75d08",
+            "url": "https://media.zernio.com/media/1795565541884_8555fc8dc70c0cab_yt-short-rapat-v2.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795565542485_aa7b4c0cd62c7813_yt-short-rapat-v2-poster.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-25T09:00:00.000Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "lastEnqueuedAt": "2026-11-25T08:46:12.779Z",
+        "createdAt": "2026-11-25T01:58:37.718Z",
+        "updatedAt": "2026-11-26T01:16:06.647Z",
+        "platforms": [
+          {
+            "_id": "6b0640cda5a6ef67d9a75d06",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-25T09:00:00.000Z",
+            "platformSpecificData": {
+              "tags": [
+                "rapat di hotel",
+                "satir politik",
+                "anggaran",
+                "supir angkot",
+                "seminar",
+                "shorts indonesia",
+                "satir indonesia",
+                "uang rakyat",
+                "cerita warga",
+                "beban rakyat"
+              ],
+              "title": "Supir Angkot, Sponsor Seminar Paling Setia — Rapatnya di Hotel, Tagihannya di Jalanan",
+              "isShort": true,
+              "visibility": "public",
+              "youtubeUploadSessionId": "6b06a088f44c6accb0297e71"
+            },
+            "status": "published",
+            "publishedAt": "2026-11-25T09:00:00.000Z",
+            "platformPostId": "PpjYPIQcG2E",
+            "platformPostUrl": "https://www.youtube.com/watch?v=PpjYPIQcG2E",
+            "removedFromPlatformAt": "2026-11-26T01:16:06.536Z",
+            "publishAttempts": 1,
+            "contentHash": "957b00ec9742a9586f5cfb86554c41f5"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b0640bca5a6ef67d9a75cb4",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Di kampung gue ada kotak saran legendaris: isinya penuh sesak sama aspirasi warga, tapi kuncinya hilang — dan nggak ada yang nyari. Ini versi YouTube dari tema “Sudah Kami Tampung”: cerita original dengan tokoh dan metafora baru (Mbak Sari, got yang mampet, dan kotak yang jadi garis finis).\n\nCerita dalam video ini adalah fiksi ilustratif tentang pola dan mekanisme yang umum terjadi — bukan laporan kejadian tertentu dan bukan tuduhan terhadap individu atau lembaga tertentu. Tokoh dan dialog adalah rekaan.\n\nAspirasi apa di tempat lo yang paling lama “ditampung”? Tulis di komentar.\n\nMusik: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\n\n#Shorts #SatirPolitik #SuaraRakyat #CeritaWarga",
+        "mediaItems": [
+          {
+            "_id": "6b0640bda5a6ef67d9a75cc4",
+            "url": "https://media.zernio.com/media/1795565540384_42656c079f29ec2e_yt-short-tampung-v2.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795565540975_928e6600ee02e556_yt-short-tampung-v2-poster.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-25T01:58:20.720Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-25T01:58:21.885Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-25T01:58:21.831Z",
+        "updatedAt": "2026-11-26T01:16:06.647Z",
+        "platforms": [
+          {
+            "_id": "6b0640bda5a6ef67d9a75cc2",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-25T01:58:20.720Z",
+            "platformSpecificData": {
+              "tags": [
+                "sudah kami tampung",
+                "satir politik",
+                "aspirasi warga",
+                "kotak saran",
+                "cerita warga",
+                "shorts indonesia",
+                "satir indonesia",
+                "pelayanan publik",
+                "birokrasi",
+                "cerita sehari-hari"
+              ],
+              "title": "Kotak Saran yang Kuncinya Hilang — “Sudah Kami Tampung” Versi YouTube",
+              "isShort": true,
+              "visibility": "public"
+            },
+            "status": "published",
+            "publishedAt": "2026-11-25T01:58:30.819Z",
+            "platformPostId": "jk_MeOOR7Fw",
+            "platformPostUrl": "https://www.youtube.com/watch?v=jk_MeOOR7Fw",
+            "removedFromPlatformAt": "2026-11-26T01:16:06.536Z",
+            "publishAttempts": 1,
+            "contentHash": "6ec88766bc622195ae0ed4031a624204"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b05828b77027752a7669b92",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "\"Sudah kami tampung.\"\n\nDua kata paling menenangkan yang pernah diucapkan ke rakyat — dan paling berbahaya kalau lo pikir-pikir lagi.\n\nDitampung itu kedengerannya aman. Kayak air hujan di waduk: kesimpen, terjaga, suatu hari dialirkan. Masalahnya bestie, penampungan aspirasi di negeri ini kapasitasnya unlimited... tapi saluran keluarnya nggak pernah dibangun.\n\nJalan rusak? Sudah kami tampung.\nHarga naik? Sudah kami tampung.\nLapor sekali lagi tahun depan? Tenang, masih muat. Penampungannya luas banget — muat aspirasi satu kampung, satu kota, bahkan aspirasi yang udah ditampung dari zaman lo masih SD.\n\nYang masuk ke penampungan itu jarang banget keluar sebagai kebijakan. Biasanya keluar sebagai satu hal aja: jawaban yang sama, diucapkan lagi, dengan senyum yang sama.\n\nJadi sekarang gue mau nanya serius: aspirasi apa di tempat lo yang udah \"ditampung\" paling lama? Tulis di komentar — siapa tau di sini, untuk pertama kalinya, beneran didenger.\n\n[Konten satir — cerita ilustratif tentang pola, bukan laporan kejadian tertentu.]\n\n#SatirPolitik #SuaraRakyat",
+        "mediaItems": [
+          {
+            "_id": "6b05828c77027752a7669b95",
+            "url": "https://media.zernio.com/media/1795523106871_1842f6a6310fce4a_contoh-post-foto-tampung.jpg",
+            "type": "image"
+          }
+        ],
+        "scheduledFor": "2026-11-24T12:34:00.000Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-24T12:34:21.379Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "lastEnqueuedAt": "2026-11-24T12:34:36.636Z",
+        "createdAt": "2026-11-24T12:26:52.225Z",
+        "updatedAt": "2026-11-24T13:18:42.619Z",
+        "platforms": [
+          {
+            "_id": "6b05828c77027752a7669b93",
+            "platform": "facebook",
+            "accountId": {
+              "_id": "6b056a5c2ac83028a98e4f64",
+              "platform": "facebook",
+              "username": "jamadianur",
+              "displayName": "Maharani beauty",
+              "profilePicture": "https://scontent-mrs2-2.xx.fbcdn.net/v/t39.30808-1/896599441_1160128826364103_1540142754814951003_n.avif?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_eui2=AeHpIdPqr5723PHmgns826lmlfDUvZCcNQqV8NS9kJw1ClwEZO9HVtqbfxQiHynb4kF-mbBGtyGU9hcqfsvP8J49&_nc_ohc=2YEHDTGaKD8Q7kNvwF6Ij4x&_nc_oc=AdpMLpMkzJrafufi35ckAvvCx2gFBk76KJWVamBPfy7KvMMRqtOhFYiG3li2aD2tf-4&_nc_zt=24&_nc_ht=scontent-mrs2-2.xx&edm=AJdBtusEAAAA&_nc_gid=iNmKWw_Phop4PHA-tOpJ8w&_nc_tpa=Q5bMBQIO6QqZ6wRs_cvaWsRJSQM2CCo9ozZ-McwkdXiXJCYb_aNZdlvj7ZbY1KTTGQAllvKBTrOf6k8W&oh=00_AQT7p5F-fFkYusK9hYndLcAA_r3rus4BYFo007BJZSziwQ&oe=6B0E0C22",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-24T12:34:00.000Z",
+            "status": "published",
+            "publishedAt": "2026-11-24T12:34:43.980Z",
+            "platformPostId": "110797357019308_1173347905042195",
+            "platformPostUrl": "https://www.facebook.com/110797357019308_1173347905042195",
+            "publishAttempts": 1,
+            "contentHash": "febddc4b4ec6a89e0495bfbe80fda7eb"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b05120de76f86724f82c020",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "2004: gelombang mencapai Langi kurang dari 10 menit setelah guncangan berhenti.\n\nDi Simeulue, warga mewarisi Smong: pengetahuan lintas generasi bahwa setelah gempa kuat dan laut surut, orang harus segera menuju tempat tinggi.\n\nDi Langi, desa hancur saat tsunami 26 Desember 2004 datang. Namun, studi McAdoo, Dengler, Prasetya, dan Titov mencatat sekitar 800 warga selamat. Ini bukan kisah lagu ajaib dan bukan pengganti teknologi: ini ingatan bersama yang berubah menjadi tindakan ketika waktunya sangat singkat.\n\nSumber fakta: McAdoo dkk., Earthquake Spectra (2006), abstrak NOAA PMEL; UNESCO; BMKG.\nPeta Simeulue: Sadalmelik, CC BY-SA 3.0. Simulasi gelombang regional: NOAA Center for Tsunami Research, Public Domain. Semua visual lain adalah desain informasi ODDCHAPTER; tidak ada footage generik yang dipresentasikan sebagai Langi.\n\nDi rumahmu, siapa yang mengajarkan tanda bahaya?\n\n#Simeulue #Smong #MitigasiBencana #KisahIndonesia #Shorts",
+        "mediaItems": [
+          {
+            "_id": "6b05120ee76f86724f82c025",
+            "url": "https://media.zernio.com/media/1795494411904_8387a72753baeaef_AK-EP11_smong-simeulue_feed.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795494412859_91198e8f6c660c9c_AK-EP11_thumbnail_16x9.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-24T04:26:53.678Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "Simeulue",
+          "Smong",
+          "Langi",
+          "tsunami Aceh 2004",
+          "mitigasi tsunami",
+          "kearifan lokal Indonesia",
+          "edukasi bencana",
+          "Aceh",
+          "kisah nyata Indonesia",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-24T04:26:54.718Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-24T04:26:54.628Z",
+        "updatedAt": "2026-11-25T14:00:19.608Z",
+        "platforms": [
+          {
+            "_id": "6b05120ee76f86724f82c023",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-24T04:26:53.678Z",
+            "platformSpecificData": {
+              "title": "2004: Laut Surut di Simeulue, Warga Langsung ke Bukit",
+              "categoryId": "27",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Smong mengajarkan satu urutan: gempa kuat, laut surut, lalu ke tempat tinggi. Di tempatmu, siapa yang mengajarkan tanda bahaya?",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-24T04:27:02.889Z",
+            "platformPostId": "49JZU3Iu0ws",
+            "platformPostUrl": "https://www.youtube.com/watch?v=49JZU3Iu0ws",
+            "removedFromPlatformAt": "2026-11-25T14:00:19.488Z",
+            "publishAttempts": 1,
+            "contentHash": "dba38d55f1a173f48c04d09760ff7d5d"
+          }
+        ],
+        "origin": "zernio"
+      },
       {
         "_id": "6b041789ba5094d98ce0d5bb",
         "userId": {
@@ -226,7 +1307,7 @@
           "contentVariationIndex": 0
         },
         "createdAt": "2026-11-23T09:33:58.259Z",
-        "updatedAt": "2026-11-23T09:34:08.125Z",
+        "updatedAt": "2026-11-26T01:16:06.647Z",
         "platforms": [
           {
             "_id": "6b0408850095d39bf58ff52a",
@@ -255,6 +1336,7 @@
             "publishedAt": "2026-11-23T09:34:08.058Z",
             "platformPostId": "B3TCfpTt5QA",
             "platformPostUrl": "https://www.youtube.com/watch?v=B3TCfpTt5QA",
+            "removedFromPlatformAt": "2026-11-26T01:16:06.536Z",
             "publishAttempts": 1,
             "contentHash": "8163f78e246b8d1d5e1b9d0378e837dd"
           }
@@ -655,7 +1737,7 @@
           "contentVariationIndex": 0
         },
         "createdAt": "2026-11-22T08:15:38.435Z",
-        "updatedAt": "2026-11-22T08:15:52.703Z",
+        "updatedAt": "2026-11-25T14:00:19.608Z",
         "platforms": [
           {
             "_id": "6b02a4aa1b7397c0cb093d51",
@@ -684,6 +1766,7 @@
             "publishedAt": "2026-11-22T08:15:52.320Z",
             "platformPostId": "iY29XEnp48w",
             "platformPostUrl": "https://www.youtube.com/watch?v=iY29XEnp48w",
+            "removedFromPlatformAt": "2026-11-25T14:00:19.488Z",
             "publishAttempts": 1,
             "contentHash": "188ed99a574fc7c986b21de9f61e2e0b"
           }
@@ -1029,17 +2112,2303 @@
           }
         ],
         "origin": "zernio"
+      },
+      {
+        "_id": "6b00ff8e7c03faf7bc0dc3cb",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Sebelum 918 orang meninggal di Guyana, mereka sudah pernah disuruh minum racun — dan semuanya meminumnya. Namanya Jonestown: komune di hutan Guyana yang dipimpin pendeta Jim Jones. Hampir seribu orang Amerika pindah ke sana, dijanjikan surga tropis jauh dari dunia luar.\n\nDi komune itu ada latihan yang mereka sebut \"White Night\": menurut mantan anggota, hampir setiap minggu sirene meraung tengah malam, seluruh warga dibangunkan, dan pada satu malam mereka disuruh antre menerima segelas kecil cairan merah — katanya racun, dan mereka akan mati dalam 45 menit. Mereka meminumnya, lalu menunggu. Empat puluh lima menit berlalu, tak seorang pun jatuh. Jones berkata itu bukan racun, itu tes kesetiaan.\n\nKisah ini tertulis dalam pernyataan di bawah sumpah Deborah Leighton, mantan anggota yang kabur, pada Juni 1978. Lima bulan kemudian, 18 November 1978, tidak ada lagi latihan: 918 orang meninggal hari itu, 909 di antaranya di Jonestown. Latihan itu tidak menguji racunnya — tapi menguji sampai di mana mereka patuh.\n\nKalau kamu ada di sana, dan sirene berbunyi tengah malam — kamu ikut antre, atau berhenti di mana? Tulis di komentar.\n\nFootage stok: Coverr (Free License; label \"FOOTAGE STOK · COVERR\" di layar, kredit di kartu akhir). Tanpa materi gore, tanpa foto jenazah/TKP.\nSumber: Wikipedia (Peoples Temple / Jonestown) · Jonestown Institute · Deborah Layton, \"Seductive Poison\" (1998). @oddchapter7",
+        "mediaItems": [
+          {
+            "_id": "6b00ff8f7c03faf7bc0dc3d1",
+            "url": "https://media.zernio.com/media/1795227529049_d72edc8972c88f16_AK-EP06_jonestown-whitenight_short.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795227533284_a07542f0e209c006_AK-EP06_thumbnail_16x9.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-21T02:18:54.472Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "Jonestown",
+          "Peoples Temple",
+          "White Night",
+          "Jim Jones",
+          "Guyana 1978",
+          "sejarah kelam",
+          "kisah nyata",
+          "dokumenter",
+          "918 korban",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-21T02:18:55.614Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-21T02:18:55.526Z",
+        "updatedAt": "2026-11-21T02:19:04.081Z",
+        "platforms": [
+          {
+            "_id": "6b00ff8f7c03faf7bc0dc3cf",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-21T02:18:54.472Z",
+            "platformSpecificData": {
+              "title": "918 Orang Minum Lalu Menunggu: White Night di Jonestown",
+              "categoryId": "27",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Kalau kamu ada di sana, sirene tengah malam, gelas merah sudah di tangan — kamu ikut antre, atau berhenti? Tulis di komentar.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-21T02:19:04.037Z",
+            "platformPostId": "QaWtUOKBz64",
+            "platformPostUrl": "https://www.youtube.com/watch?v=QaWtUOKBz64",
+            "publishAttempts": 1,
+            "contentHash": "66c07a5cc65acb6fa3e5e017a2fc846c"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b00d747507fae6d5f4ed7c8",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Berapa hari kamu sanggup menahan lapar sebelum melanggar prinsip moral terbesarmu?\n\n13 Oktober 1972. Pesawat yang membawa 45 orang — tim rugbi Old Christians Club dari Uruguay — menabrak sisi Pegunungan Andes dalam perjalanan menuju Santiago. Dua belas orang tewas seketika. Tiga puluh tiga yang selamat bersembunyi di badan pesawat putih yang menyatu dengan salju, sehingga pencarian dari udara tidak melihatnya.\n\nBekal habis dalam satu minggu. SOS ditulis dengan lipstik. Hari kesebelas, radio transistor menyiarkan bahwa pencarian resmi dihentikan. Pada 29 Oktober, longsor salju menewaskan delapan orang lagi. Di kabin yang membeku terjadilah perdebatan paling sunyi — lalu sebuah janji: jika tubuhku mati malam ini, pakailah ragaku agar kalian bisa pulang. Tidak satu pun dibunuh untuk dimakan.\n\nSetelah 72 hari menembus dinding es Andes, 16 dari 45 orang pulang hidup-hidup. Sumber menyebut detail berbeda — ada yang menulis 13 orang tewas dalam tabrakan, dan evakuasi pada 20 atau 22 Desember. Angka yang berbeda itu tetap kami sebut sebagai perdebatan.\n\nKalau kamu berada di kabin beku itu pada hari kesebelas — ikut makan demi pulang, atau memilih mati mempertahankan prinsip? Tulis pilihan jujurmu di kolom komentar.\n\nSumber: Britannica; Wikipedia (Uruguayan Air Force Flight 571); Piers Paul Read, Alive (1974); Nando Parrado, Miracle in the Andes (2006); Pablo Vierci, La Sociedad de la Nieve (2008).\nFootage stok: Coverr. Kasus nyata · arsip asli. @oddchapter7",
+        "mediaItems": [
+          {
+            "_id": "6b00d748507fae6d5f4ed7d2",
+            "url": "https://media.zernio.com/media/1795217221348_851d04798845df23_AK-EP05_andes-1972_short.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795217222714_2fa194fff99623c9_AK-EP05_thumbnail_16x9.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-20T23:27:03.587Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "andes 1972",
+          "tragedi andes",
+          "penerbangan 571",
+          "uruguayan air force",
+          "old christians club",
+          "kisah nyata",
+          "survival story",
+          "society of the snow",
+          "miracle of the andes",
+          "nando parrado",
+          "sejarah",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-20T23:27:04.940Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-20T23:27:04.880Z",
+        "updatedAt": "2026-11-20T23:27:13.865Z",
+        "platforms": [
+          {
+            "_id": "6b00d748507fae6d5f4ed7d0",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-20T23:27:03.587Z",
+            "platformSpecificData": {
+              "title": "72 Hari di Andes: 45 Orang Terjebak, 16 Selamat oleh Satu Keputusan",
+              "categoryId": "27",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Berapa hari kamu sanggup menahan lapar sebelum melanggar prinsip moral terbesarmu? Tulis angka harimu — lalu bandingkan pilihan 'ikut makan' atau 'mati mempertahankan prinsip' di komentar lain.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-20T23:27:13.778Z",
+            "platformPostId": "rM8mzOrW47g",
+            "platformPostUrl": "https://www.youtube.com/watch?v=rM8mzOrW47g",
+            "publishAttempts": 1,
+            "contentHash": "764f40e98ba4f2c2674c7ecf89e356ef"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6b00093e4f1a4b87dbcf9d8c",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Semua orang kenal kapalnya. Hampir tak ada yang tahu siapa yang menarik 140 orang dari laut malam itu.\n\nDini hari, 20 Oktober 1936. Kapal uap Van der Wijck membawa sekitar 260 orang dari Surabaya menuju Semarang.\n\nMenjelang pukul satu, Surabaya menerima satu sinyal: SOS. Kapal miring parah, tanpa posisi. Menurut kesaksian pertama, kapal tiba-tiba oleng dan tenggelam dalam hitungan menit — hampir semua sekoci tak sempat diturunkan.\n\nPesawat amfibi Dornier baru berangkat saat fajar, menunggu terang. Mereka hanya menemukan satu sekoci.\n\nTapi di pesisir Brondong, Lamongan, para nelayan turun ke laut. Tak ada aturan resmi yang mewajibkan mereka. Dengan perahu kecil, mereka menarik sekitar 140 orang dari air — termasuk sang kapten, yang enam jam terapung dengan pakaian tidur.\n\nSekitar 50 orang tak pernah ditemukan. Jumlah pastinya tak diketahui, karena para buruh pribumi tidak tercatat namanya.\n\nSetahun kemudian, sembilan perahu baru dibagikan kepada para nelayan. Lalu, atas permintaan mereka sendiri, dibangun sebuah mercusuar kecil di Brondong. Di dindingnya ada pelat besi bertuliskan: \"Tanda peringatan kepada penolong-penolong\".\n\nHari ini orang menyebutnya monumen, padahal itu mercusuar. Kapal itu punya novel dan film. Para penolongnya hanya punya sebuah pelat besi.\n\nCatatan angka: narasi ini memakai versi yang dibacakan pemilik (260 di kapal, ±140 ditarik nelayan, ±50 tak ditemukan). Sumber lain menulis 42 hilang (de Telegraaf, 22 Oktober 1936), 55 (merdeka.com), 58 tewas (detikJatim), sampai 75 hilang. Perbedaannya datang dari daftar penumpang, daftar awak, dan buruh yang tidak tercatat — bukan dari satu angka yang disembunyikan.\n\nSumber: Wikipedia bahasa Indonesia (Kapal van der Wijck) · detikJatim (2023) · merdeka.com (plakat M. J. Uytermerk) · validnews (survei BPCB, kedalaman 28 m) · de Telegraaf 22 Oktober 1936 · plakat monumen Brondong.\n\nFootage stok: Coverr dan Mixkit Free License (bukan arsip 1936), dipakai sebagai ilustrasi dan diberi label di layar.\n\nKalau kamu ada di perahu nelayan itu, kamu akan mendayung ke kapal yang sedang miring — atau menunggu kapal besar datang?\n\n#shorts #sejarah #kapal #misteri #sejarahindonesia #brondong #lamongan #1936 #kisahnyata #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6b0009414f1a4b87dbcf9d99",
+            "url": "https://media.zernio.com/media/1795164475020_5822d45dbcd98621_AK-EP04_van-der-wijck-1936_short_v2.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795164477835_5810a65f1862f2cb_AK-EP04_thumbnail_16x9.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-20T08:47:58.745Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "van der wijck",
+          "kapal van der wijck",
+          "tenggelam 1936",
+          "sejarah indonesia",
+          "brondong lamongan",
+          "nelayan brondong",
+          "mercusuar brondong",
+          "monumen van der wijck",
+          "laut jawa",
+          "sejarah maritim",
+          "kisah nyata",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-20T08:48:01.064Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-20T08:48:01.009Z",
+        "updatedAt": "2026-11-20T08:48:11.942Z",
+        "platforms": [
+          {
+            "_id": "6b0009414f1a4b87dbcf9d97",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-20T08:47:58.745Z",
+            "platformSpecificData": {
+              "title": "140 Orang Ditarik dari Laut Malam Itu. Tak Ada yang Tahu Siapa Mereka.",
+              "categoryId": "27",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Pelat besi di mercusuar Brondong bertuliskan \"Tanda peringatan kepada penolong-penolong\". Sampai hari ini, itu satu-satunya tempat nama para nelayan itu diingat.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-20T08:48:11.901Z",
+            "platformPostId": "sv_PEpSINFI",
+            "platformPostUrl": "https://www.youtube.com/watch?v=sv_PEpSINFI",
+            "publishAttempts": 1,
+            "contentHash": "ee3444522972699416e74fe4953b086d"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6affb4cd74dda2dac17f7b4f",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Mereka menemukan tenda itu. Lalu duduk di dalamnya, dan minum untuk 9 orang yang mereka kira masih hidup.\n\nPegunungan Ural, 26 Februari 1959. Setelah keluarga mendesak pencarian, relawan mahasiswa dikirim. Dua di antaranya, Boris Slobtsov dan Mikhail Sharavin, mencari sembilan pendaki dari kampus mereka sendiri.\n\nLewat teropong, kata Slobtsov, Sharavin melihat sesuatu di lereng: tenda yang ambruk. Bagian tengahnya sobek, salju menumpuk di dalam. Tak ada seorang pun. Di pintu tergantung jaket Dyatlov, dan di sakunya masih ada uang. Mereka menggali parit di sekitar tenda dan tak menemukan siapa pun. \"Kami sangat senang,\" kenangnya.\n\nLalu mereka duduk di dalam tenda, membuka botol alkohol yang ditemukan, dan minum untuk kesehatan para pendaki. Orang-orang lokal yang menemani mengusulkan minum untuk arwah. Slobtsov nyaris memukulnya.\n\nSebulan telah lewat. Hari itu mereka melapor lewat radio, dan pencarian berubah dari harapan menjadi sesuatu yang jauh lebih sunyi. Lebih dari enam puluh tahun kemudian, apa yang terjadi pada malam itu masih diperdebatkan.\n\nCatatan akurasi: detail momen penemuan berasal dari satu kesaksian, Boris Slobtsov (majalah EX no. 46, 2007; dimuat ulang dyatlovpass.com). Tanpa deskripsi jenazah; penyebab kematian tidak dinyatakan.\n\nKredit visual: foto tenda 1959 (Unknown author / Soviet investigators, domain publik, Wikimedia Commons); foto memorial & monumen oleh Dmitriy Nikishin (domain publik, Wikimedia Commons); peta Kholat-Sayakhl dan peta lereng oleh Wikimedia Commons, CC BY-SA 4.0 (kredit wajib, share-alike); peta Oblast Sverdlovsk (domain publik). Footage stok: Mixkit Free License (mixkit.co) — ilustrasi suasana, bukan arsip.\n\nSumber: wawancara Boris Slobtsov (EX no. 46, 2007, dimuat ulang dyatlovpass.com), dyatlovpass.com \"The Search in 1959\", Wikipedia \"Dyatlov Pass incident\".\n\n#shorts #oddchapter #dyatlovpass #dyatlov #misteri #kasusnyata #sejarah #unionsoviet #rusia #ural #timpencari #tendadyatlov #fakta #kisahnyata #investigasi #dokumenter #sejarahdunia #horrorstory #misteriterpecahkan #1959",
+        "mediaItems": [
+          {
+            "_id": "6affb4cf74dda2dac17f7b56",
+            "url": "https://media.zernio.com/media/1795142858747_85dece3ced600010_AK-EP03_dyatlov-pass_short_v1.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795142860836_e4f2749d849367c8_AK-EP03_thumbnail_16x9.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-20T02:47:41.829Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "dyatlov pass",
+          "dyatlov",
+          "tenda dyatlov",
+          "boris slobtsov",
+          "mikhail sharavin",
+          "pegunungan ural",
+          "uni soviet",
+          "1959",
+          "kasus nyata",
+          "misteri",
+          "sejarah",
+          "tim pencari",
+          "holat sayakhl",
+          "otorten",
+          "kisah nyata",
+          "investigasi",
+          "oddchapter",
+          "shorts"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-20T02:47:43.546Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-20T02:47:43.497Z",
+        "updatedAt": "2026-11-20T02:47:53.214Z",
+        "platforms": [
+          {
+            "_id": "6affb4cf74dda2dac17f7b54",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-20T02:47:41.829Z",
+            "platformSpecificData": {
+              "title": "Orang Pertama yang Menemukan Tenda Dyatlov Pass #Shorts",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-20T02:47:53.161Z",
+            "platformPostId": "FqrbSUUX3bw",
+            "platformPostUrl": "https://www.youtube.com/watch?v=FqrbSUUX3bw",
+            "publishAttempts": 1,
+            "contentHash": "90e954d94ef49eb1e2c4c77e00d7f3df"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6aff72793155f3b1c4277529",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Kalau semua orang berlari ke darat, kenapa kapten ini justru membawa kapalnya ke tengah gelombang?\n\n26 Agustus 1883, Telok Betong, Lampung. Kapal uap pos dan wisata Gouverneur-Generaal Loudon berlabuh di teluk, dikomandoi Kapten J. T. H. Lindemann. Malam itu laut bergerak aneh, berputar, dan tak satu perahu pun datang dari darat. Sekitar pukul satu pagi, muallim kembali dari pantai: dermaga sudah terendam sebagian.\n\nPagi harinya kapal pemerintah Berouw kandas di dekat dermaga. Lalu sekitar pukul tujuh, laut terangkat jadi dinding yang bergerak masuk teluk. Nakhoda-nakhoda lain membuang sauh dan lari. Lindemann memutar kemudi dan membawa Loudon maju, tepat menghadap gelombang.\n\nKapal terangkat tajam ke puncak, lalu meluncur turun di sisi lain. Di belakangnya, gelombang menyapu Telok Betong; Berouw terlempar ke antara pohon kelapa. Pukul 10.30 gelap total seperti tengah malam, angin sekuat badai. Letusan itu menewaskan lebih dari 36.000 orang (angka resmi Hindia-Belanda 36.417). Satu kapal pulang membawa cerita.\n\nVisual: litograf Royal Society 1888, KITLV, Tropenmuseum, peta Wikimedia (domain publik / CC). Tiga potongan footage = rekonstruksi drama BBC \"Krakatoa: The Last Days\" (2006), diberi label \"REKONSTRUKSI DRAMA\" di layar, bukan arsip.\n\nSumber: laporan Kapten Lindemann (Royal Society, 1888), Wikipedia, Live Science, detik.\n\n#krakatau #sejarahindonesia #oddchapter #shorts",
+        "mediaItems": [
+          {
+            "_id": "6aff727a3155f3b1c4277539",
+            "url": "https://media.zernio.com/media/1795125877799_c0f85f19c9062fe4_AK-EP02_krakatau-1883_short_v1.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795125880071_34cd65f45d8aaa82_AK-EP02_thumbnail_16x9.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-19T22:04:41.260Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "krakatau",
+          "tsunami 1883",
+          "kapten lindemann",
+          "loudon",
+          "telok betong",
+          "sejarah indonesia",
+          "letusan krakatau",
+          "bencana alam",
+          "kasus nyata",
+          "oddchapter",
+          "shorts"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-19T22:04:42.939Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-19T22:04:42.880Z",
+        "updatedAt": "2026-11-19T22:04:52.829Z",
+        "platforms": [
+          {
+            "_id": "6aff727a3155f3b1c4277537",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-19T22:04:41.260Z",
+            "platformSpecificData": {
+              "title": "Tsunami Krakatau Datang. Kapten Ini Malah Membelokkan Kapalnya ke Arahnya.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-19T22:04:52.787Z",
+            "platformPostId": "2HvypocTnTE",
+            "platformPostUrl": "https://www.youtube.com/watch?v=2HvypocTnTE",
+            "publishAttempts": 1,
+            "contentHash": "ed981565a29d9cc77fead4dd6b529654"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6aff03a6858a651f34f13abc",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Kalau Genul tak pernah bicara... siapa yang akan menolong mereka?\n\n1974, Bojongsari, Bekasi. Sulaiman dan istrinya, Siti Haya, dibunuh di rumah sendiri. Polisi menangkap dua petani miskin: Sengkon dan Karta. Mereka menyangkal, lalu menandatangani pengakuan. Oktober 1977: Sengkon 12 tahun, Karta 7 tahun.\n\nDi penjara yang sama, keponakan Sengkon sendiri mengaku sebagai pembunuh sebenarnya. Tapi putusan mereka sudah berkekuatan hukum tetap, dan saat itu tidak ada jalan untuk meninjaunya. Mereka baru keluar 4 November 1980. Dari kasus ini lahir aturan Peninjauan Kembali (PERMA 1/1980).\n\nKisah nyata. Visual: foto arsip Kompas (Kartono Ryadi), Sinar Harapan/Perpusnas RI, Wikimedia Commons (domain publik). Sumber: Kompas, Tempo, Tirto, Detik, Historia.\n\n#Shorts #oddchapter #sengkonkarta #salahtangkap #salahpidana #sejarahindonesia #kasusnyata #hukumindonesia #peninjauankembali #mahkamahagung #cipinang #bekasi #1974 #truecrime #kisahnyata",
+        "mediaItems": [
+          {
+            "_id": "6aff03a9858a651f34f13ac5",
+            "url": "https://media.zernio.com/media/1795097507845_72171894ce9ac67c_AK-EP01_sengkon-karta_short_v1.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1795097509832_c66ecf46950c8b48_AK-EP01_thumbnail_16x9.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-19T14:11:50.856Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "sengkon karta",
+          "salah tangkap",
+          "salah pidana",
+          "sejarah indonesia",
+          "kasus nyata",
+          "peninjauan kembali",
+          "hukum indonesia",
+          "1974",
+          "cipinang",
+          "bekasi",
+          "kisah nyata",
+          "true crime indonesia",
+          "dokumenter sejarah",
+          "oddchapter",
+          "shorts"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-19T14:11:53.222Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-19T14:11:53.169Z",
+        "updatedAt": "2026-11-19T14:12:06.218Z",
+        "platforms": [
+          {
+            "_id": "6aff03a9858a651f34f13ac3",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-19T14:11:50.856Z",
+            "platformSpecificData": {
+              "title": "12 Tahun Dipenjara untuk Pembunuhan yang Tak Pernah Mereka Lakukan.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-19T14:12:06.180Z",
+            "platformPostId": "_n8noXxix3k",
+            "platformPostUrl": "https://www.youtube.com/watch?v=_n8noXxix3k",
+            "publishAttempts": 1,
+            "contentHash": "f6cf06d92d6d1cc65bbcd4550d73543b"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6afcf1cf645f4153fbf6f910",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Dua kesimpulan dari satu dokumen 1785. Mana yang benar?\n\nSatu pihak membaca: organisasi bubar 1785, dan semua yang datang setelahnya hanya meminjam namanya.\n\nPihak lain membaca: tidak adanya dokumen setelah 1800 justru bukti bahwa mereka berhasil menghilang.\n\nDua-duanya bersandar pada ketiadaan yang sama, dan dua-duanya punya celah: yang pertama tidak bisa menjelaskan kenapa ceritanya bertahan, yang kedua tidak punya satu dokumen pun untuk mendukungnya.\n\nEpisode penuh (5:42): https://www.youtube.com/watch?v=mhI-Q3uVy1g\n\nODDCHAPTER — sejarah yang dicek ulang, bukan dikutip ulang.\n#shorts #illuminati #sejarah #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6afcf1cf645f4153fbf6f917",
+            "url": "https://media.zernio.com/media/1794961868172_88c3bbae3932f739_EP01SB_S3.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794961870039_3a957b88f30ee203_EP01SB_S3_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-18T00:31:11.095Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "illuminati",
+          "bukti sejarah",
+          "1785",
+          "edikt bayern",
+          "sejarah",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-18T00:31:11.807Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-18T00:31:11.775Z",
+        "updatedAt": "2026-11-19T09:11:51.116Z",
+        "platforms": [
+          {
+            "_id": "6afcf1cf645f4153fbf6f915",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-18T00:31:11.095Z",
+            "platformSpecificData": {
+              "title": "1785: Dokumen yang Sama, Dua Kesimpulan yang Berlawanan",
+              "categoryId": "27",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Setelah lihat potongan ini, masih yakin simbol sama dengan bukti?",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-18T00:31:22.908Z",
+            "platformPostId": "6uDxJ4GucSs",
+            "platformPostUrl": "https://www.youtube.com/watch?v=6uDxJ4GucSs",
+            "removedFromPlatformAt": "2026-11-19T09:11:51.055Z",
+            "publishAttempts": 1,
+            "contentHash": "5f4adbc4656e35b0ff547e4498f239b0"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6afcf196b1f1e62b6d8a3845",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Kalau mata satu dan piramida sudah ada lebih dulu, siapa yang meminjam?\n\nMata satu di atas piramida bukan ciptaan Illuminati. Lambang itu sudah dipakai ordo dan negara jauh sebelumnya; segel resmi Amerika dicetak 1782.\n\nYang baru adalah maknanya. Setelah teori 1797 menyebar, lambang lama itu ditempeli cerita baru, lalu dianggap bukti kesinambungan.\n\nSimbol bisa dipinjam siapa saja. Simbol bukan bukti.\n\nEpisode penuh (5:42): https://www.youtube.com/watch?v=mhI-Q3uVy1g\n\nODDCHAPTER — sejarah yang dicek ulang, bukan dikutip ulang.\n#shorts #illuminati #sejarah #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6afcf197b1f1e62b6d8a3851",
+            "url": "https://media.zernio.com/media/1794961811933_2f7bf4175d50372b_EP01SB_S2.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794961813613_94f07d04528a0a98_EP01SB_S2_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-18T00:30:14.727Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "illuminati",
+          "simbol",
+          "mata satu",
+          "piramida",
+          "segel dollar",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-18T00:30:15.714Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-18T00:30:15.669Z",
+        "updatedAt": "2026-11-19T09:11:51.116Z",
+        "platforms": [
+          {
+            "_id": "6afcf197b1f1e62b6d8a384f",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-18T00:30:14.727Z",
+            "platformSpecificData": {
+              "title": "1776: Mata Satu dan Piramida Sudah Ada Sebelum Illuminati",
+              "categoryId": "27",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Setelah lihat potongan ini, masih yakin simbol sama dengan bukti?",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-18T00:30:28.575Z",
+            "platformPostId": "djmx9PIyvFs",
+            "platformPostUrl": "https://www.youtube.com/watch?v=djmx9PIyvFs",
+            "removedFromPlatformAt": "2026-11-19T09:11:51.055Z",
+            "publishAttempts": 1,
+            "contentHash": "d27a7226f91f405c51899be82e246466"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6afcf1442c0327f866247040",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Buku 1797 itu yang melahirkan teori, bukan bukti.\n\nPada 1797, Augustin Barruel di Prancis dan John Robison di Skotlandia menerbitkan buku yang menghubungkan Illuminati dengan revolusi dan kekuasaan gelap.\n\nOrganisasinya sendiri sudah dibubarkan pemerintah Bavaria pada 1785. Tapi bukunya dibaca jauh lebih luas daripada dokumen aslinya: diterjemahkan, dikutip, lalu diulang selama dua abad.\n\nItu sebabnya teorinya bertahan lebih lama daripada organisasinya.\n\nEpisode penuh (5:42): https://www.youtube.com/watch?v=mhI-Q3uVy1g\n\nODDCHAPTER — sejarah yang dicek ulang, bukan dikutip ulang.\n#shorts #illuminati #sejarah #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6afcf1442c0327f86624704e",
+            "url": "https://media.zernio.com/media/1794961729062_80f41f4e00d37f92_EP01SB_S1.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794961731032_e96943d78b728a83_EP01SB_S1_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-18T00:28:52.122Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "illuminati",
+          "sejarah",
+          "barruel 1797",
+          "robison 1797",
+          "teori konspirasi",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-18T00:28:52.700Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-18T00:28:52.646Z",
+        "updatedAt": "2026-11-19T09:11:51.116Z",
+        "platforms": [
+          {
+            "_id": "6afcf1442c0327f86624704c",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-18T00:28:52.122Z",
+            "platformSpecificData": {
+              "title": "1797: Teori Illuminati Lahir dari Buku, Bukan dari Bukti",
+              "categoryId": "27",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Setelah lihat potongan ini, masih yakin simbol sama dengan bukti?",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-18T00:29:01.598Z",
+            "platformPostId": "6WRlQ9baV_Y",
+            "platformPostUrl": "https://www.youtube.com/watch?v=6WRlQ9baV_Y",
+            "removedFromPlatformAt": "2026-11-19T09:11:51.055Z",
+            "publishAttempts": 1,
+            "contentHash": "173f7dfce0f500f71f0a27b7de558302"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6afc51f72d1215796ffa1d8c",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Mereka benar-benar ada pada 1776. Lalu kenapa semua buktinya berhenti di 1785?\n\nPada 1776, seorang profesor hukum kanon bernama Adam Weishaupt mendirikan sebuah organisasi di Ingolstadt, Bavaria. Mereka menyebut diri mereka Perfectibilists. Belakangan namanya dikenal sebagai Illuminati.\n\nOrganisasi ini punya struktur yang jelas: pimpinan, dewan, anggota berlapis, aturan tertulis, dan jaringan komunikasi. Itu bukan mitos — itu tercatat.\n\nSembilan tahun kemudian, 1785, pemerintah Bavaria menyatakan mereka ilegal. Dokumen disita. Anggotanya dibubarkan.\n\nDua belas tahun setelah itu, 1797, dua penulis — Augustin Barruel di Prancis dan John Robison di Skotlandia — menerbitkan buku yang menghubungkan Illuminati dengan revolusi dan kekuasaan gelap. Buku itu dibaca luas, diterjemahkan, dan teorinya menyebar jauh lebih cepat daripada fakta aslinya.\n\nSejak itu ada dua cara membaca bukti yang sama:\n• Organisasi itu tidak benar-benar hilang — ia berganti nama dan masuk ke kelompok lain.\n• Organisasi itu memang bubar, dan semua yang datang setelahnya hanya meminjam namanya.\n\nYang tidak pernah ditemukan: satu dokumen pun yang menghubungkan struktur 1776 dengan apa pun setelah 1800. Simbolnya bisa dipinjam siapa saja — mata satu, piramida, segel di uang dollar. Tapi simbol bukan bukti kesinambungan.\n\nSumber: tulisan Adam Weishaupt (1787), edikt Bayern 1785, Barruel “Mémoires pour servir à l’histoire du Jacobinisme” (1797), Robison “Proofs of a Conspiracy” (1797).\n\nJadi pertanyaannya bukan “apakah Illuminati pernah ada”. Pertanyaannya: kenapa ceritanya bertahan jauh lebih lama daripada organisasinya?\n\n#illuminati #sejarah #oddchapter #documentary #teori",
+        "mediaItems": [
+          {
+            "_id": "6afc51ff2d1215796ffa1db4",
+            "url": "https://media.zernio.com/media/1794920947280_b0e971716b1d4675_EP01_ILLUMINATI_1920x1080_master_v3.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794920950292_3fdf6901f05eb773_EP01SB_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-17T13:09:11.664Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "illuminati",
+          "adam weishaupt",
+          "sejarah",
+          "bavaria 1776",
+          "teori konspirasi",
+          "documentary indonesia",
+          "oddchapter",
+          "sejarah dunia",
+          "organisasi rahasia",
+          "bukti sejarah"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-17T13:09:19.569Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-17T13:09:19.531Z",
+        "updatedAt": "2026-11-17T13:09:43.464Z",
+        "platforms": [
+          {
+            "_id": "6afc51ff2d1215796ffa1db2",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-17T13:09:11.664Z",
+            "platformSpecificData": {
+              "title": "Illuminati Benar-Benar Ada pada 1776. Buktinya Berhenti di 1785.",
+              "categoryId": "27",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Menurut kamu, ketiadaan dokumen setelah 1800 itu artinya bubar — atau artinya berhasil menghilang?",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-17T13:09:43.424Z",
+            "platformPostId": "mhI-Q3uVy1g",
+            "platformPostUrl": "https://www.youtube.com/watch?v=mhI-Q3uVy1g",
+            "publishAttempts": 1,
+            "contentHash": "717368530ef70d19bb0a93360c326859"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af9c5a14cb7b88c916124d8",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Dua kardus di trotoar Sudirman, 1981. Isinya tubuh tanpa nama.\n#misteri #truecrime #kasustakterpecahkan #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6af9c5a84cb7b88c91612513",
+            "url": "https://media.zernio.com/media/1794753948989_0381bdb776ff2076_EP10_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794753952841_93c73ba51fb136d5_EP10_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-15T14:45:53.923Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "misteri",
+          "true crime",
+          "kasus tak terpecahkan",
+          "setiabudi",
+          "setia budi 13"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-15T14:46:00.478Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-15T14:46:00.265Z",
+        "updatedAt": "2026-11-15T14:51:06.973Z",
+        "platforms": [
+          {
+            "_id": "6af9c5a84cb7b88c91612510",
+            "platform": "tiktok",
+            "accountId": null,
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-15T14:45:53.923Z",
+            "platformSpecificData": {
+              "title": "Dua kardus di trotoar Sudirman, 1981. Isinya tubuh tanpa nama.\n#misteri #truecrime #kasustakterpecahkan #oddchapter",
+              "privacyLevel": "PUBLIC_TO_EVERYONE",
+              "tiktokBusinessPublishId": "v_pub_url~v2.7708409358442842120",
+              "tiktokBusinessReconciledAt": "2026-11-15T14:50:26.138Z",
+              "tiktokBusinessReconciledReason": "already-resolved"
+            },
+            "status": "published",
+            "publishedAt": "2026-11-15T14:46:19.625Z",
+            "platformPostId": "7708409619067997441",
+            "platformPostUrl": "https://www.tiktok.com/@oddchapter7/video/7708409619067997441",
+            "publishAttempts": 1,
+            "contentHash": "6974499224c514a75a34fddc058845eb"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af9c511615d6b707b81a203",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Dua kardus di Trotoar Sudirman 1981. Isinya potongan tubuh manusia tanpa nama.\n\nPagi 23 November 1981, di trotoar Jalan Jenderal Sudirman, Setiabudi, Jakarta, dua satpam menemukan dua kardus yang berbau anyir dan dikerubungi lalat. Mereka tidak berani membukanya. Dua gelandangan yang akhirnya membuka kardus itu menemukan kepala dan potongan tubuh manusia.\n\nYang membuat kasus ini bertahan lebih dari empat puluh tahun:\n• Identitas korban tidak pernah ditemukan. Pria, perkiraan usia 18–21 tahun.\n• Sidik jari, telapak tangan, telapak kaki, dan wajahnya tidak dihilangkan pelaku.\n• Ratusan orang datang mengaku kehilangan kerabat. Tidak satu pun cocok.\n• 27 November 1981 jasadnya dimakamkan tanpa nama di TPU Tegal Alur, Jakarta Barat.\n\nKasus ini dikenal sebagai Setia Budi 13. Pelakunya belum diketahui, dan nama korbannya masih kosong.\n\nTapi siapa yang mengingat namanya?\n\nSumber: arsip pemberitaan 1981 dan sesudahnya, keterangan autopsi yang dikutip pemberitaan (tim forensik RS Cipto Mangunkusumo), catatan kasus Polda Metro Jaya. Detail mutilasi sengaja tidak dijelaskan di video. Kasus ini tidak pernah terpecahkan; semua yang tidak dikonfirmasi resmi ditulis sebagai dugaan. Beberapa angka berbeda antar pemberitaan dan disebut sebagai perkiraan.\n\n#shorts #misteri #truecrime #kasustakterpecahkan #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6af9c516615d6b707b81a22e",
+            "url": "https://media.zernio.com/media/1794753805615_a32bec6ac37899ba_EP10_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794753808716_5e25bd578939aa5a_EP10_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-15T14:43:29.958Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "misteri",
+          "true crime",
+          "kasus tak terpecahkan",
+          "setiabudi",
+          "setia budi 13",
+          "jakarta 1981",
+          "sudirman",
+          "kardus",
+          "oddchapter",
+          "shorts"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-15T14:43:34.873Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-15T14:43:34.817Z",
+        "updatedAt": "2026-11-15T14:43:45.322Z",
+        "platforms": [
+          {
+            "_id": "6af9c516615d6b707b81a22c",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-15T14:43:29.958Z",
+            "platformSpecificData": {
+              "title": "Dua Kardus di Trotoar Sudirman. Isinya Tubuh Tanpa Nama.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Sidik jarinya masih utuh, wajahnya masih ada, ratusan orang datang mencari. Tetap nol nama.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-15T14:43:45.236Z",
+            "platformPostId": "KQR0s52rbCE",
+            "platformPostUrl": "https://www.youtube.com/watch?v=KQR0s52rbCE",
+            "publishAttempts": 1,
+            "contentHash": "aaa2c14cd6f9d011194c9284235f0082"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af9af0d1ce3b59aa97bc8da",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Tasnya berisi batu, bukan alasan untuk hilang. Mahasiswa itu ditemukan di danau kampus.\n#misteri #truecrime #kasustakterpecahkan #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6af9af131ce3b59aa97bc901",
+            "url": "https://media.zernio.com/media/1794748169839_048dc606a86498e2_EP09_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794748171737_65ec4ea74a6a3f5c_EP09_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-15T13:09:35.746Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "misteri",
+          "true crime",
+          "kasus tak terpecahkan",
+          "danau kenanga",
+          "universitas indonesia"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-15T13:09:39.266Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-15T13:09:39.027Z",
+        "updatedAt": "2026-11-15T13:16:15.177Z",
+        "platforms": [
+          {
+            "_id": "6af9af121ce3b59aa97bc8ff",
+            "platform": "tiktok",
+            "accountId": null,
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-15T13:09:35.746Z",
+            "platformSpecificData": {
+              "title": "Tasnya berisi batu, bukan alasan untuk hilang. Mahasiswa itu ditemukan di danau kampus.\n#misteri #truecrime #kasustakterpecahkan #oddchapter",
+              "privacyLevel": "PUBLIC_TO_EVERYONE",
+              "tiktokUploadTimeoutAt": "2026-11-15T13:09:54.267Z",
+              "tiktokBusinessPublishId": "v_pub_url~v2.7708384446446487573",
+              "tiktokBusinessReconciledAt": "2026-11-15T13:15:26.315Z",
+              "tiktokBusinessReconciledReason": "already-resolved",
+              "tiktokBusinessReconcileAttempts": 1
+            },
+            "status": "published",
+            "publishedAt": "2026-11-15T13:10:06.263Z",
+            "platformPostId": "7708384803367734546",
+            "platformPostUrl": "https://www.tiktok.com/@oddchapter7/video/7708384803367734546",
+            "publishAttempts": 1,
+            "contentHash": "05cce51fd11d557a9d79f46723a537fd"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af9ad63febdc55cc7b5e9bc",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Tas di punggungnya berisi batu konblok, dan dia ditemukan di danau kampus.\n\nMaret 2015, Danau Kenanga, Kampus UI Depok. Seorang mahasiswa biologi berusia 18 tahun ditemukan mengambang dengan pakaian lengkap dan ransel berisi batu konblok.\n\nYang tidak cocok dengan cerita bunuh diri:\n• Di kamar kosnya ada surat: “Jangan cari aku.”\n• Ada memar di tubuhnya, dan air di paru-parunya.\n• Pemeriksa tulisan tangan menyebut surat itu ditulis dua orang berbeda.\n• Ransel itu dipakai di punggung, bukan diikatkan ke kaki.\n\nStatus kasusnya berubah dari bunuh diri menjadi dugaan pembunuhan. Sampai sekarang belum ada tersangka. Ayahnya datang setiap bulan Maret, menuntut satu nama.\n\nMenurut kamu, siapa yang menggendong tas itu ke danau?\n\nSumber: penyelidikan Polres Metro Depok 2015, autopsi RS Polri (via pemberitaan), analisis grafologi, arsip pemberitaan 2015–2024. Kasus ini masih terbuka; semua yang tidak dikonfirmasi resmi ditulis sebagai dugaan.\n\n#shorts #misteri #truecrime #kasustakterpecahkan #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6af9ad69febdc55cc7b5e9ce",
+            "url": "https://media.zernio.com/media/1794747742701_43fbff83a153d125_EP09_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794747745942_4b2b89312801ca05_EP09_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-15T13:02:27.294Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "misteri",
+          "true crime",
+          "kasus tak terpecahkan",
+          "danau kenanga",
+          "universitas indonesia",
+          "depok",
+          "mahasiswa",
+          "2015",
+          "oddchapter",
+          "shorts"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-15T13:02:34.530Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-15T13:02:33.418Z",
+        "updatedAt": "2026-11-15T13:02:50.614Z",
+        "platforms": [
+          {
+            "_id": "6af9ad68febdc55cc7b5e9cc",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-15T13:02:27.294Z",
+            "platformSpecificData": {
+              "title": "Tas Berisi Batu di Punggungnya. Mahasiswa Itu Ditemukan di Danau Kampus.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Dua tulisan di surat, memar di punggung, dan batu di dalam tas. Kalau memang mau menghilang, kenapa batunya harus di punggung?",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-15T13:02:50.419Z",
+            "platformPostId": "xyK0qZFEAtE",
+            "platformPostUrl": "https://www.youtube.com/watch?v=xyK0qZFEAtE",
+            "publishAttempts": 1,
+            "contentHash": "f1014a672cd476b2fbf7df20c0500a35"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af8ebde26409c28f9b3285f",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Semua label di bajunya dipotong. Sebelum dia hilang.\n\nTahun 1970, di lembah Isdalen dekat Bergen, Norwegia, seorang ayah dan dua anaknya menemukan tubuh perempuan yang terbakar dari depan. Punggungnya utuh. Rambutnya hangus.\n\nYang membuat kasus ini tidak pernah selesai bukan kematiannya:\n• Semua label pakaiannya dipotong, bukan disobek.\n• Tanda pada botol di sekitarnya dikerok habis.\n• Dua kopernya ditemukan di stasiun Bergen: wig, kacamata tanpa resep, uang asing, dan catatan berkode.\n• Ada jelaga di paru-parunya. Dia masih hidup waktu api menyala.\n\nPolisi menyebut kemungkinan bunuh diri. Banyak yang tidak percaya: orang yang mau mati tidak menghapus namanya serapi itu. Kasus dibuka lagi tahun 2016; isotop giginya mengarah ke sekitar Jerman selatan. Namanya tetap tidak ada.\n\nMenurut kamu, apa yang sebenarnya terjadi di lembah itu? Tulis di komentar.\n\nSumber: BBC News, NRK \"Death in Ice Valley\", arsip kepolisian Bergen.\n\n#shorts #misteri #truecrime #norwegia #coldcase",
+        "mediaItems": [
+          {
+            "_id": "6af8ebe026409c28f9b3286a",
+            "url": "https://media.zernio.com/media/1794698204698_a207d0dd4cf85a67_EP08_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794698205812_5b7aa322cbc347c9_EP08_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-15T00:30:00.000Z",
+        "timezone": "Asia/Jakarta",
+        "status": "published",
+        "tags": [
+          "misteri",
+          "true crime",
+          "cold case",
+          "isdal woman",
+          "norwegia",
+          "1970",
+          "kasus tak terpecahkan",
+          "sejarah",
+          "oddchapter",
+          "shorts"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "lastEnqueuedAt": "2026-11-15T00:16:17.485Z",
+        "createdAt": "2026-11-14T23:16:48.288Z",
+        "updatedAt": "2026-11-15T00:30:50.095Z",
+        "platforms": [
+          {
+            "_id": "6af8ebe026409c28f9b32868",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-15T00:30:00.000Z",
+            "platformSpecificData": {
+              "title": "Label di Bajunya Dipotong. 1970: Dia Hilang Tanpa Nama.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Delapan nama di kopernya, dan tidak satu pun yang asli. Kalau semua jejak namamu dihapus, kamu masih bisa dicari?",
+              "containsSyntheticMedia": true,
+              "youtubeUploadSessionId": "6af8f9ed22b6bc9976df23e9"
+            },
+            "status": "published",
+            "publishedAt": "2026-11-15T00:30:00.000Z",
+            "platformPostId": "heyMdxZPVgA",
+            "platformPostUrl": "https://www.youtube.com/watch?v=heyMdxZPVgA",
+            "publishAttempts": 1,
+            "contentHash": "7e12d1f230a2b0c2af2eb62b0aff8f35"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af880002c9f6025a255dbf8",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Kenapa semua label di bajunya dipotong, sebelum dia hilang?\n\nIsdalen, lembah berbatu di kaki Gunung Ulriken dekat Bergen, Norwegia. 29 November 1970, seorang ayah bersama dua anaknya menemukan tubuh perempuan yang terbakar hebat. Wajahnya tidak bisa dikenali lagi.\n\nYang membuat kasus ini tidak pernah selesai bukan kematiannya, tapi persiapannya:\n• Semua label di pakaiannya dipotong, bukan disobek.\n• Tanda pada botol di sekitarnya dikerok habis.\n• Dua kopernya ditemukan di stasiun Bergen: wig, kacamata tanpa resep, krim eksim yang nama dokternya dihapus, lima lembar 100 Deutsche Mark di lapisan kain, dan buku catatan berisi kode.\n• Dia memakai beberapa nama berbeda di hotel-hotel di Norwegia.\n\nOtopsi menyimpulkan kematian akibat keracunan karbon monoksida dan fenobarbital. Ada jelaga di paru-parunya, artinya dia masih hidup saat api menyala. Polisi menyebutnya kemungkinan bunuh diri. Banyak yang tidak percaya, karena orang yang mau mati tidak perlu menghapus namanya serapi itu.\n\nKasus dibuka kembali pada 2016. Analisis isotop pada giginya menunjukkan dia tumbuh di sekitar Jerman selatan, dekat Nuremberg, atau di perbatasan Prancis–Jerman. Namanya tetap tidak ada. Dia dimakamkan di Mollendal, di dalam peti seng, di makam tanpa nama.\n\nKalau semua jejak namamu dihapus, kamu masih bisa dicari?\n\nSumber: BBC News (2017), NRK/BBC \"Death in Ice Valley\", arsip kepolisian Bergen (kasus 134/70), Wikipedia.\n\n#shorts #misteri #truecrime #norwegia #coldcase",
+        "mediaItems": [
+          {
+            "_id": "6af880022c9f6025a255dc11",
+            "url": "https://media.zernio.com/media/1794670590113_889aa1957ad68542_EP08_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794670591803_b338084bd6e9c5b0_EP08_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-14T15:36:32.693Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "misteri",
+          "true crime",
+          "cold case",
+          "isdal woman",
+          "norwegia",
+          "1970",
+          "kasus tak terpecahkan",
+          "sejarah",
+          "oddchapter",
+          "shorts"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-14T15:36:34.842Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-14T15:36:34.800Z",
+        "updatedAt": "2026-11-14T15:36:41.824Z",
+        "platforms": [
+          {
+            "_id": "6af880022c9f6025a255dc0f",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-14T15:36:32.693Z",
+            "platformSpecificData": {
+              "title": "1970: Dia Memotong Semua Label di Pakaiannya, Lalu Menghilang.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Label dipotong, tanda botol dikerok, delapan nama. Satu perempuan, tanpa nama sampai sekarang.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-14T15:36:41.787Z",
+            "platformPostId": "3E2ekjMZPkc",
+            "platformPostUrl": "https://www.youtube.com/watch?v=3E2ekjMZPkc",
+            "publishAttempts": 1,
+            "contentHash": "9fd3c2d8c275e191690efea9a0db288d"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af869870e77952e44d8fe64",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Kenapa seseorang memotong semua label dari pakaiannya sendiri, lalu menghilang?\n\nIsdalen, lembah berbatu di kaki Gunung Ulriken dekat Bergen, Norwegia. 29 November 1970, seorang ayah bersama dua anaknya menemukan tubuh perempuan yang terbakar hebat. Wajahnya tidak bisa dikenali lagi.\n\nYang membuat kasus ini tidak pernah selesai bukan kematiannya, tapi persiapannya:\n• Semua label di pakaiannya dipotong, bukan disobek.\n• Tanda pada botol di sekitarnya dikerok habis.\n• Dua kopernya ditemukan di stasiun Bergen: wig, kacamata tanpa resep, krim eksim yang nama dokternya dihapus, lima lembar 100 Deutsche Mark di lapisan kain, dan buku catatan berisi kode.\n• Dia memakai beberapa nama berbeda di hotel-hotel di Norwegia.\n\nOtopsi menyimpulkan kematian akibat keracunan karbon monoksida dan fenobarbital. Ada jelaga di paru-parunya, artinya dia masih hidup saat api menyala. Polisi menyebutnya kemungkinan bunuh diri. Banyak yang tidak percaya, karena orang yang mau mati tidak perlu menghapus namanya serapi itu.\n\nKasus dibuka kembali pada 2016. Analisis isotop pada giginya menunjukkan dia tumbuh di sekitar Jerman selatan, dekat Nuremberg, atau di perbatasan Prancis–Jerman. Namanya tetap tidak ada. Dia dimakamkan di Mollendal, di dalam peti seng, di makam tanpa nama.\n\nKalau semua jejak namamu dihapus, kamu masih bisa dicari?\n\nSumber: BBC News (2017), NRK/BBC \"Death in Ice Valley\", arsip kepolisian Bergen (kasus 134/70), Wikipedia.\n\n#shorts #misteri #truecrime #norwegia #coldcase",
+        "mediaItems": [
+          {
+            "_id": "6af8698a0e77952e44d8fe73",
+            "url": "https://media.zernio.com/media/1794664836787_32f2123c91a5425b_EP08_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794664838499_75700da72fe485a1_EP08_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-14T14:00:39.693Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "misteri",
+          "true crime",
+          "cold case",
+          "isdal woman",
+          "norwegia",
+          "1970",
+          "kasus tak terpecahkan",
+          "sejarah",
+          "oddchapter",
+          "shorts"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-14T14:00:42.310Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-14T14:00:42.065Z",
+        "updatedAt": "2026-11-14T14:00:52.125Z",
+        "platforms": [
+          {
+            "_id": "6af8698a0e77952e44d8fe71",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-14T14:00:39.693Z",
+            "platformSpecificData": {
+              "title": "1970: Dia Memotong Semua Label di Pakaiannya, Lalu Menghilang.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Label dipotong, tanda botol dikerok, delapan nama. Satu perempuan, tanpa nama sampai sekarang.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-14T14:00:51.895Z",
+            "platformPostId": "F6BGrQhYmaA",
+            "platformPostUrl": "https://www.youtube.com/watch?v=F6BGrQhYmaA",
+            "publishAttempts": 1,
+            "contentHash": "d1445cfbd16dc02ba33762536696342f"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af83b0fb4c091a0ee790fc1",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Kalau semua jejak di salju itu mengarah masuk, siapa yang keluar?\n\nHinterkaifeck, pertanian terpencil di Bavaria, sekitar 70 km utara Munich. Malam 31 Maret 1922, enam orang tinggal di sana: Andreas Gruber, istrinya Cäzilia, anak mereka Viktoria, dua cucu berusia 7 tahun dan 2 tahun, dan seorang pembantu yang baru tiba hari itu.\n\nYang sudah terjadi sebelum malam itu:\n• Ada jejak kaki di salju dari tepi hutan menuju rumah, tanpa jejak yang kembali.\n• Kunci rumah hilang.\n• Langkah kaki terdengar di loteng, dan tidak ada siapa pun di sana.\n• Pembantu sebelumnya berhenti karena merasa rumah itu tidak tenang.\n\nEmpat hari kemudian tetangga curiga: tidak ada aktivitas di rumah, tetapi asap masih keluar dari cerobong dan ternak sudah diberi makan. Di dalam rumah, tidak ada satu pun pintu yang dibuka paksa.\n\nPertaniannya dibongkar setahun kemudian. Tengkorak korban dikirim ke Munich dan hilang pada masa Perang Dunia II. Kasus ini tidak pernah selesai — tinjauan akademi polisi Jerman 2007 menyimpulkan bukti yang tersisa tidak cukup.\n\nSumber: ringkasan kasus Hinterkaifeck (True Crime Atlas, Defrosting Cold Cases, Anomalien, Christian Hardinghaus) dan tinjauan 2007. Berkas polisi asli belum dibaca langsung; nama tersangka sengaja tidak disebut karena tidak ada putusan pengadilan.\n\nKalau kamu menemukan jejak kaki menuju rumahmu dan tidak ada yang kembali, kamu akan tinggal?\n\n#shorts #sejarah #hinterkaifeck #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6af83b11b4c091a0ee790fd2",
+            "url": "https://media.zernio.com/media/1794652937910_fb275f5aaea00f4b_EP07_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794652942287_cce28c3cdddabacc_EP07_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-14T10:42:23.747Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "hinterkaifeck",
+          "1922",
+          "bavaria",
+          "kasus terbuka",
+          "sejarah",
+          "kisah nyata",
+          "oddchapter",
+          "jejak kaki"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-14T10:42:25.728Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-14T10:42:25.666Z",
+        "updatedAt": "2026-11-14T10:42:32.989Z",
+        "platforms": [
+          {
+            "_id": "6af83b11b4c091a0ee790fd0",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-14T10:42:23.747Z",
+            "platformSpecificData": {
+              "title": "1922: Semua Jejak di Salju Itu Masuk. Tidak Ada Satu pun yang Keluar.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Kalau kamu menemukan jejak kaki menuju rumahmu dan tidak ada yang kembali, kamu akan tinggal? Episode berikutnya: kota yang hilang dari peta, bukan karena perang.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-14T10:42:32.951Z",
+            "platformPostId": "bU__lL-K6Kc",
+            "platformPostUrl": "https://www.youtube.com/watch?v=bU__lL-K6Kc",
+            "publishAttempts": 1,
+            "contentHash": "e2aa373cd0524bff2fe468d87393fa46"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af7f006208448cdcf245de2",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Pernah membayangkan tinggal di kota yang apinya tidak bisa dimatikan?\n\nMei 1962, dewan kota kecil di Pennsylvania menyuruh lima anggota pemadam sukarela membersihkan tumpukan sampah di lubang bekas tambang terbuka. Api masuk lewat celah di batu dan menyala di lapisan batu bara di bawah kota.\n\nYang terjadi sesudahnya:\n• Tiga bulan kemudian, karbon monoksida terdeteksi di bawah tanah.\n• 1981: seorang anak hampir jatuh ke lubang uap di halaman rumah neneknya — lubangnya sekitar 45 meter.\n• 1984: Kongres menyetujui sekitar 42 juta dolar untuk memindahkan warga.\n• 1992: negara mengambil seluruh properti kota; yang tinggal dianggap bukan pemilik.\n• Sensus 2020: lima orang masih tinggal di sana.\n\nApi itu tidak pernah dipadamkan. Ia masih membara di bawah jalan yang kosong, dan perkiraan resmi menyebut masih bisa menyala ratusan tahun lagi.\n\nSumber: Pennsylvania Center for the Book, centraliapa.org, laporan yang mengutip Pennsylvania DEP, dan ringkasan media (World Atlas, Discovery UK, Boing Boing). Buku David DeKok “Fire Underground” dan laporan resmi DEP belum dibaca langsung, jadi angka perkiraan disebut sebagai perkiraan.\n\nKalau rumahmu berdiri di atas api yang tidak bisa dipadamkan, kamu akan pindah atau bertahan?\n\n#shorts #sejarah #centralia #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6af7f008208448cdcf245deb",
+            "url": "https://media.zernio.com/media/1794633731879_20d8a4b1c409c86f_EP06_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794633733988_c5ca2683f68ad6f6_EP06_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-14T05:22:15.029Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "centralia",
+          "mine fire",
+          "pennsylvania",
+          "1962",
+          "sejarah",
+          "kisah nyata",
+          "oddchapter",
+          "kota hilang"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-14T05:22:16.483Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-14T05:22:16.361Z",
+        "updatedAt": "2026-11-14T05:22:23.346Z",
+        "platforms": [
+          {
+            "_id": "6af7f008208448cdcf245de9",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-14T05:22:15.029Z",
+            "platformSpecificData": {
+              "title": "Mereka Membakar Sampah di Atas Tambang Tahun 1962. Api Itu Masih Menyala.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Kalau rumahmu berdiri di atas api yang tidak bisa dipadamkan, kamu akan pindah atau bertahan? Episode berikutnya: kota yang hilang dari peta, bukan karena perang.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-14T05:22:23.298Z",
+            "platformPostId": "_HB37ngpGg0",
+            "platformPostUrl": "https://www.youtube.com/watch?v=_HB37ngpGg0",
+            "publishAttempts": 1,
+            "contentHash": "3f83ad5f664417e2418c245c3b6e9191"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af794b6325c9d8126ba9279",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "1962. Api ini dinyalakan di bawah sebuah kota. Sekarang lihat rumahnya.\n\nMei 1962, dewan kota kecil di Pennsylvania menyuruh lima anggota pemadam sukarela membersihkan tumpukan sampah di lubang bekas tambang terbuka. Api masuk lewat celah di batu dan menyala di lapisan batu bara di bawah kota.\n\nYang terjadi sesudahnya:\n• Tiga bulan kemudian, karbon monoksida terdeteksi di bawah tanah.\n• 1981: seorang anak hampir jatuh ke lubang uap di halaman rumah neneknya — lubangnya sekitar 45 meter.\n• 1984: Kongres menyetujui sekitar 42 juta dolar untuk memindahkan warga.\n• 1992: negara mengambil seluruh properti kota; yang tinggal dianggap bukan pemilik.\n• Sensus 2020: lima orang masih tinggal di sana.\n\nApi itu tidak pernah dipadamkan. Ia masih membara di bawah jalan yang kosong, dan perkiraan resmi menyebut masih bisa menyala ratusan tahun lagi.\n\nSumber: Pennsylvania Center for the Book, centraliapa.org, laporan yang mengutip Pennsylvania DEP, dan ringkasan media (World Atlas, Discovery UK, Boing Boing). Buku David DeKok “Fire Underground” dan laporan resmi DEP belum dibaca langsung, jadi angka perkiraan disebut sebagai perkiraan.\n\nKalau rumahmu berdiri di atas api yang tidak bisa dipadamkan, kamu akan pindah atau bertahan?\n\n#shorts #sejarah #centralia #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6af794b8325c9d8126ba927e",
+            "url": "https://media.zernio.com/media/1794610355869_0501706f43244190_EP06_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794610357447_19e87323979484f0_EP06_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-13T22:52:38.510Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "centralia",
+          "mine fire",
+          "pennsylvania",
+          "1962",
+          "sejarah",
+          "kisah nyata",
+          "oddchapter",
+          "kota hilang"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-13T22:52:40.474Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-13T22:52:40.433Z",
+        "updatedAt": "2026-11-13T22:52:46.906Z",
+        "platforms": [
+          {
+            "_id": "6af794b8325c9d8126ba927c",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-13T22:52:38.510Z",
+            "platformSpecificData": {
+              "title": "Mereka Membakar Sampah di Atas Tambang Tahun 1962. Api Itu Masih Menyala.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Kalau rumahmu berdiri di atas api yang tidak bisa dipadamkan, kamu akan pindah atau bertahan? Episode berikutnya: kota yang hilang dari peta, bukan karena perang.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-13T22:52:46.855Z",
+            "platformPostId": "zFxJeWguVgg",
+            "platformPostUrl": "https://www.youtube.com/watch?v=zFxJeWguVgg",
+            "publishAttempts": 1,
+            "contentHash": "518f6bd42171950ebf090136e666449d"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af725e0b82ff83cf1ebabf2",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "1590. Seratus lima belas orang hilang dari Roanoke. Rumah mereka dibongkar rapi, bukan dihancurkan.\n\nGubernur John White berlayar ke Inggris mengambil bahan makanan. Perang dengan Spanyol menahan kapal. Dia baru kembali pada 18 Agustus 1590 — tiga tahun kemudian.\n\nYang ia temukan:\n• Rumah-rumah sudah dibongkar rapi, bukan runtuh atau terbakar.\n• Di tiang pagar, terpahat satu kata: CROATOAN.\n• Mereka sudah sepakat: kalau pergi karena terpaksa, ukir salib di atas nama itu. Tidak ada salib.\n• Tidak ada satu pun tulang. Tidak ada kuburan.\n\nCroatoan adalah nama pulau (kini Hatteras) sekitar 50 mil ke selatan, dan nama orang yang tinggal di sana. Itu alamat, bukan peringatan.\n\nSumber: Encyclopedia Virginia, National Park Service, dan ringkasan First Colony Foundation. Laporan asli White belum dibaca langsung; hipotesis asimilasi tidak diucapkan sebagai fakta.\n\nKalau kamu yang menemukan kata itu tanpa salib, kamu akan menyeberang mencarinya?\n\n#shorts #sejarah #roanoke #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6af725e3b82ff83cf1ebac18",
+            "url": "https://media.zernio.com/media/1794581982112_db8db0ee844cf928_EP05_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794581983399_fe5d19957a0cf179_EP05_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-13T14:59:44.249Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "roanoke",
+          "lost colony",
+          "croatoan",
+          "john white",
+          "1587",
+          "sejarah",
+          "kisah nyata",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-13T14:59:47.629Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-13T14:59:47.586Z",
+        "updatedAt": "2026-11-13T14:59:54.506Z",
+        "platforms": [
+          {
+            "_id": "6af725e3b82ff83cf1ebac16",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-13T14:59:44.249Z",
+            "platformSpecificData": {
+              "title": "115 Orang Menghilang dari Roanoke. Rumahnya Dibongkar Rapi, Tanpa Satu Mayat.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Kalau kamu yang menemukan kata itu tanpa salib, kamu akan menyeberang mencarinya? Bukti terbaru soal ke mana mereka pergi saya bahas di episode berikutnya.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-13T14:59:54.447Z",
+            "platformPostId": "6b4fNdsEvho",
+            "platformPostUrl": "https://www.youtube.com/watch?v=6b4fNdsEvho",
+            "publishAttempts": 1,
+            "contentHash": "a905b2751e4627f1b1961ba7a8409339"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af472b35f14f7aaf5d65b9b",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "Februari 1978. Lima pria berjalan ke atas, meninggalkan mobil yang kuncinya masih di kontak.\n\nEmpat hari kemudian mobil mereka ditemukan di jalan salju Plumas National Forest, sekitar 70 mil ke arah yang salah. Tidak ada kerusakan. Kuncinya masih di lubang kontak.\n\nYang ditemukan kemudian:\n• Juni 1978, Ted Weiher ditemukan di dalam trailer penjaga hutan, bertahan berminggu-minggu.\n• Di trailer itu ada makanan, selimut, dan pemanas. Hampir tidak ada yang dipakai.\n• Tiga lainnya ditemukan di luar, di salju.\n• Gary Mathias tidak pernah ditemukan.\n\nSumber: ringkasan kasus Yuba County Five 1978 (anomalydesk.com, morbidology.com, icecoldcases.com). Dokumen primer belum dibaca langsung; tiga klaim di naskah dikoreksi setelah sumber diperiksa.\n\nKalau kamu di mobil itu, kamu akan menunggu sampai terang atau ikut berjalan ke atas?\n\n#shorts #sejarah #misteri #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6af472b55f14f7aaf5d65bb9",
+            "url": "https://media.zernio.com/media/1794405040708_52f485ea4c1a1647_EP04_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794405042312_75858609c47324da_EP04_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-11T13:50:43.574Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "yuba county five",
+          "1978",
+          "plumas national forest",
+          "gary mathias",
+          "ted weiher",
+          "misteri",
+          "sejarah",
+          "kisah nyata",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-11T13:50:45.860Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-11T13:50:45.723Z",
+        "updatedAt": "2026-11-11T13:50:53.930Z",
+        "platforms": [
+          {
+            "_id": "6af472b55f14f7aaf5d65bb7",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-11T13:50:43.574Z",
+            "platformSpecificData": {
+              "title": "5 Pria Berjalan ke Atas, Meninggalkan Mobil Berkunci Kontak. 1 Tak Pernah Kembali.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Kalau kamu di mobil itu, kamu akan menunggu sampai terang atau ikut berjalan ke atas? Yang paling masuk akal akan dibahas di episode berikutnya.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-11T13:50:53.876Z",
+            "platformPostId": "bQ_uJgtBSGc",
+            "platformPostUrl": "https://www.youtube.com/watch?v=bQ_uJgtBSGc",
+            "publishAttempts": 1,
+            "contentHash": "5f3d3652fbf018aba34d37d42cc1d0d6"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af095b6555aa26995ce8239",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "5 Desember 1872. Kapal Mary Celeste ditemukan berlayar tanpa awak. Sekocinya hilang, muatannya masih di palka.\n\nSekoci hilang, kompas hancur, dan jurnal kapal berhenti sembilan hari sebelumnya.\n\nYang ada di kapal itu:\n• 1.701 tong alkohol masih di palka. Sembilan tong bocor karena kayunya ek merah yang berpori.\n• Kapten membawa istri dan anaknya yang berumur dua tahun.\n• Makanan enam bulan masih utuh. Tidak ada tanda kekerasan.\n\nBajak laut tidak menyentuh barang. Badai tidak merusak kapal. Yang mereka tinggalkan bukan kapal yang tenggelam — kapal yang masih bisa berlayar. Dan tidak satu pun dari sepuluh orang itu pernah ditemukan.\n\nSumber: catatan kasus Mary Celeste 1872 (ditemukan Dei Gratia 4–5 Desember 1872); laporan Admiralty Gibraltar; sembilan tong kosong ditemukan saat bongkar di Genoa.\n\nKalau kamu di kapal itu, kamu akan naik sekoci atau menunggu kapal lewat?\n\n#shorts #misteri #sejarah #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6af095ba555aa26995ce8246",
+            "url": "https://media.zernio.com/media/1794151859112_ec2eb2de9ddcd40b_EP03_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794151861240_9e31c131669d838d_EP03_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-08T15:31:02.438Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "mary celeste",
+          "kapal hantu",
+          "misteri",
+          "sejarah",
+          "atlantik",
+          "1872",
+          "kisah nyata",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-08T15:31:06.477Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-08T15:31:06.413Z",
+        "updatedAt": "2026-11-08T15:31:13.961Z",
+        "platforms": [
+          {
+            "_id": "6af095ba555aa26995ce8244",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-08T15:31:02.438Z",
+            "platformSpecificData": {
+              "title": "10 Awak Naik Sekoci dari Kapal yang Masih Utuh. Tak Satu Pun Kembali.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Kalau kamu di kapal itu, kamu akan naik sekoci atau menunggu kapal lewat? Dua-duanya masuk akal, dan itu yang membuat kasus ini tidak selesai.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-08T15:31:13.924Z",
+            "platformPostId": "C3Bc7HSwyXY",
+            "platformPostUrl": "https://www.youtube.com/watch?v=C3Bc7HSwyXY",
+            "publishAttempts": 1,
+            "contentHash": "1a5076587e8a73ff1cd4d22d7ed40312"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af0957ddcf9c5b7d0a2d835",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "1 Februari 1959. 9 pendaki merobek tenda mereka dari dalam, lalu berlari ke salju tanpa sepatu.\n\nTiga minggu kemudian tenda itu ditemukan masih berdiri. Sepatu dan jaket masih di dalam.\n\nYang ditemukan di lereng itu:\n• Satu dari sembilan pulang lebih awal karena sakit punggung. Dia satu-satunya yang selamat.\n• Jejak kaki turun 1,5 kilometer ke hutan, sebagian hanya berkaus kaki.\n• Empat ditemukan di dasar jurang, tulang dada mereka retak.\n\nEnam puluh tahun dugaan: pasukan, monster, senjata rahasia. Dua insinyur memodelkan longsoran lempeng salju, dan hampir semua luka itu cocok. Yang tidak cocok: kenapa mereka tidak kembali ke tenda.\n\nSumber: catatan kasus Dyatlov Pass 1959; Gaume & Puzrin, “Mechanisms of slab avalanche release and impact in the Dyatlov Pass incident in 1959”, Communications Earth & Environment (2021).\n\nDi posisi mereka, kamu akan memotong tenda atau menunggu sampai pagi?\n\n#shorts #misteri #sejarah #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6af09580dcf9c5b7d0a2d842",
+            "url": "https://media.zernio.com/media/1794151802086_3bc221fe63596bc2_EP02_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794151804659_9d700382d763235f_EP02_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-08T15:30:05.876Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "dyatlov pass",
+          "celah dyatlov",
+          "misteri",
+          "sejarah",
+          "ural",
+          "pendaki",
+          "kisah nyata",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-08T15:30:08.406Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-08T15:30:08.309Z",
+        "updatedAt": "2026-11-08T15:30:15.343Z",
+        "platforms": [
+          {
+            "_id": "6af09580dcf9c5b7d0a2d840",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-08T15:30:05.876Z",
+            "platformSpecificData": {
+              "title": "9 Pendaki Merobek Tenda dari Dalam, Lalu Lari ke Salju Tanpa Sepatu.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Di posisi mereka, kamu akan memotong tenda atau menunggu sampai pagi? Saya ingin tahu jawaban yang paling banyak dipilih.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-08T15:30:15.249Z",
+            "platformPostId": "X-OyOWaac_M",
+            "platformPostUrl": "https://www.youtube.com/watch?v=X-OyOWaac_M",
+            "publishAttempts": 1,
+            "contentHash": "20c6a7413bc48cff27031ee4bee3412b"
+          }
+        ],
+        "origin": "zernio"
+      },
+      {
+        "_id": "6af0954333e414fd437af3ca",
+        "userId": {
+          "_id": "6aedd4b7c678af6f05c6c0e4",
+          "name": "Jamadi",
+          "email": "jamadianur@gmail.com",
+          "image": "https://lh3.googleusercontent.com/a/ACg8ocITX20gu5-_6tGs5_hk5biW7uuWQtlekeE10yqCju4tM88bJXA=s96-c"
+        },
+        "workspaceId": "6b005030db5770c0e8033bd3",
+        "title": "",
+        "content": "15 Desember 1900. Lampu menara Flannan Isles tidak dinyalakan, dan 3 penjaganya tidak pernah keluar dari menara itu.\n\nSebelas hari kemudian, lampunya masih mati, dan pintu menara terkunci dari dalam.\n\nYang ditemukan di dalam:\n• Pakaian tahan air mereka masih di gantungan — satu set, tidak diambil siapa pun.\n• Jam di menara berhenti. Kerja pagi itu selesai semua.\n• Tidak satu pun mayat pernah ditemukan.\n\nKalimat “Laut tenang, Tuhan di atas semua” yang dikutip seratus tahun itu tidak ada di arsip. Itu ditambahkan kemudian.\n\nSumber: Northern Lighthouse Board (nlb.org.uk/history/flannan-isles).\n\nKalau kamu di pulau itu, kamu akan naik ke menara atau menunggu kapal?\n\n#shorts #misteri #sejarah #oddchapter",
+        "mediaItems": [
+          {
+            "_id": "6af0954433e414fd437af3ce",
+            "url": "https://media.zernio.com/media/1794151745258_7ebbb6bbfa08d305_EP01_1080x1920_master.mp4",
+            "type": "video",
+            "thumbnail": "https://media.zernio.com/media/1794151746686_21921b60ebc3a786_EP01_thumbnail.jpg"
+          }
+        ],
+        "scheduledFor": "2026-11-08T15:29:07.379Z",
+        "timezone": "UTC",
+        "status": "published",
+        "tags": [
+          "flannan isles",
+          "eilean mor",
+          "misteri",
+          "sejarah",
+          "penjaga mercusuar",
+          "hilang",
+          "kisah nyata",
+          "oddchapter"
+        ],
+        "hashtags": [],
+        "mentions": [],
+        "visibility": "public",
+        "crosspostingEnabled": true,
+        "metadata": {
+          "usageCounted": true
+        },
+        "publishingClaimedAt": "2026-11-08T15:29:09.067Z",
+        "recycling": {
+          "enabled": false,
+          "gapFreq": "month",
+          "recycleCount": 0,
+          "contentVariations": [],
+          "contentVariationIndex": 0
+        },
+        "createdAt": "2026-11-08T15:29:08.875Z",
+        "updatedAt": "2026-11-08T15:29:15.466Z",
+        "platforms": [
+          {
+            "_id": "6af0954433e414fd437af3cc",
+            "platform": "youtube",
+            "accountId": {
+              "_id": "6aedd61c503bf8b0c2751429",
+              "platform": "youtube",
+              "username": "oddchapter7",
+              "displayName": "ODDCHAPTER",
+              "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
+              "isActive": true,
+              "profileId": "6aedd4b7c678af6f05c6c0e6"
+            },
+            "profileId": "6aedd4b7c678af6f05c6c0e6",
+            "customMedia": [],
+            "scheduledFor": "2026-11-08T15:29:07.379Z",
+            "platformSpecificData": {
+              "title": "3 Penjaga Masuk Menara di Pulau Flannan. Lampunya Mati, Tak Seorang Pun Keluar.",
+              "categoryId": "24",
+              "visibility": "public",
+              "madeForKids": false,
+              "firstComment": "Kalau kamu di pulau itu, kamu akan naik ke menara atau menunggu kapal di tender? Jawaban yang paling masuk akal akan saya bahas di episode berikutnya.",
+              "containsSyntheticMedia": true
+            },
+            "status": "published",
+            "publishedAt": "2026-11-08T15:29:15.427Z",
+            "platformPostId": "l-_uCXDQo0g",
+            "platformPostUrl": "https://www.youtube.com/watch?v=l-_uCXDQo0g",
+            "publishAttempts": 1,
+            "contentHash": "de75ef44c277bc1c71422d97401bf3ad"
+          }
+        ],
+        "origin": "zernio"
       }
     ],
     "pagination": {
       "page": 1,
-      "limit": 12,
-      "total": 37,
-      "pages": 4,
-      "nextCursor": "v1.WyJzY2hlZHVsZWQtZGVzYyIsIjIwMjYtMTEtMjFUMDU6MjQ6MTkuNjI4WiIsIjZiMDEyYjAzNDgzMDdkNDExOTFhMDFjYyJd"
+      "limit": 50,
+      "total": 53,
+      "pages": 2,
+      "nextCursor": "v1.WyJzY2hlZHVsZWQtZGVzYyIsIjIwMjYtMTEtMDhUMTU6Mjk6MDcuMzc5WiIsIjZhZjA5NTQzMzNlNDE0ZmQ0MzdhZjNjYSJd"
     }
   },
   "posts": [
+    {
+      "id": "6b0ff387dc38913bc677e9a6",
+      "status": "published",
+      "createdAt": "2026-12-02T10:31:37.522Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=_bZu05lhW34",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=_bZu05lhW34"
+        }
+      ]
+    },
+    {
+      "id": "6b0fe39d0aebd6e6734358ea",
+      "status": "published",
+      "createdAt": "2026-12-02T09:23:44.124Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=ss5xlsly3mY",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=ss5xlsly3mY"
+        }
+      ]
+    },
+    {
+      "id": "6b07ae6d70fdeada4079f055",
+      "status": "published",
+      "createdAt": "2026-11-26T03:58:44.346Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=oL3_eLsjCrE",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=oL3_eLsjCrE"
+        }
+      ]
+    },
+    {
+      "id": "6b07ae6b5708c9071c720063",
+      "status": "published",
+      "createdAt": "2026-11-26T03:58:36.264Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=Cw4NsHH_jPY",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=Cw4NsHH_jPY"
+        }
+      ]
+    },
+    {
+      "id": "6b07ae68446f24a1a74644b8",
+      "status": "published",
+      "createdAt": "2026-11-26T03:58:33.530Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=U8lMjzRIOPk",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=U8lMjzRIOPk"
+        }
+      ]
+    },
+    {
+      "id": "6b080f681d4fbb800dee9d12",
+      "status": "published",
+      "createdAt": "2026-11-26T10:52:28.222Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=Thqdp0QMW54",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=Thqdp0QMW54"
+        }
+      ]
+    },
+    {
+      "id": "6b080ecdbf2b19e503aa3425",
+      "status": "published",
+      "createdAt": "2026-11-26T10:49:51.009Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=uUfbcbxa1pI",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=uUfbcbxa1pI"
+        }
+      ]
+    },
+    {
+      "id": "6b071e9ada60ff393fb26031",
+      "status": "published",
+      "createdAt": "2026-11-25T17:45:00.171Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=Axu8sQ2Aijw",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=Axu8sQ2Aijw"
+        }
+      ]
+    },
+    {
+      "id": "6b06577d7280dae9a7642ecd",
+      "status": "published",
+      "createdAt": "2026-11-25T03:35:29.970Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=snDS43Spi74",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=snDS43Spi74"
+        }
+      ]
+    },
+    {
+      "id": "6b0640cca5a6ef67d9a75cff",
+      "status": "published",
+      "createdAt": "2026-11-25T01:58:37.718Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=PpjYPIQcG2E",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=PpjYPIQcG2E"
+        }
+      ]
+    },
+    {
+      "id": "6b0640bca5a6ef67d9a75cb4",
+      "status": "published",
+      "createdAt": "2026-11-25T01:58:21.831Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=jk_MeOOR7Fw",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=jk_MeOOR7Fw"
+        }
+      ]
+    },
+    {
+      "id": "6b05828b77027752a7669b92",
+      "status": "published",
+      "createdAt": "2026-11-24T12:26:52.225Z",
+      "title": null,
+      "url": null,
+      "platform_status": null,
+      "platforms": [
+        {
+          "platform": "facebook",
+          "status": "published",
+          "url": "https://www.facebook.com/110797357019308_1173347905042195"
+        }
+      ]
+    },
+    {
+      "id": "6b05120de76f86724f82c020",
+      "status": "published",
+      "createdAt": "2026-11-24T04:26:54.628Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=49JZU3Iu0ws",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=49JZU3Iu0ws"
+        }
+      ]
+    },
     {
       "id": "6b041789ba5094d98ce0d5bb",
       "status": "published",
@@ -1217,6 +4586,381 @@
           "platform": "youtube",
           "status": "published",
           "url": "https://www.youtube.com/watch?v=-NhbL7pE1VA"
+        }
+      ]
+    },
+    {
+      "id": "6b00ff8e7c03faf7bc0dc3cb",
+      "status": "published",
+      "createdAt": "2026-11-21T02:18:55.526Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=QaWtUOKBz64",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=QaWtUOKBz64"
+        }
+      ]
+    },
+    {
+      "id": "6b00d747507fae6d5f4ed7c8",
+      "status": "published",
+      "createdAt": "2026-11-20T23:27:04.880Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=rM8mzOrW47g",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=rM8mzOrW47g"
+        }
+      ]
+    },
+    {
+      "id": "6b00093e4f1a4b87dbcf9d8c",
+      "status": "published",
+      "createdAt": "2026-11-20T08:48:01.009Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=sv_PEpSINFI",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=sv_PEpSINFI"
+        }
+      ]
+    },
+    {
+      "id": "6affb4cd74dda2dac17f7b4f",
+      "status": "published",
+      "createdAt": "2026-11-20T02:47:43.497Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=FqrbSUUX3bw",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=FqrbSUUX3bw"
+        }
+      ]
+    },
+    {
+      "id": "6aff72793155f3b1c4277529",
+      "status": "published",
+      "createdAt": "2026-11-19T22:04:42.880Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=2HvypocTnTE",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=2HvypocTnTE"
+        }
+      ]
+    },
+    {
+      "id": "6aff03a6858a651f34f13abc",
+      "status": "published",
+      "createdAt": "2026-11-19T14:11:53.169Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=_n8noXxix3k",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=_n8noXxix3k"
+        }
+      ]
+    },
+    {
+      "id": "6afcf1cf645f4153fbf6f910",
+      "status": "published",
+      "createdAt": "2026-11-18T00:31:11.775Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=6uDxJ4GucSs",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=6uDxJ4GucSs"
+        }
+      ]
+    },
+    {
+      "id": "6afcf196b1f1e62b6d8a3845",
+      "status": "published",
+      "createdAt": "2026-11-18T00:30:15.669Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=djmx9PIyvFs",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=djmx9PIyvFs"
+        }
+      ]
+    },
+    {
+      "id": "6afcf1442c0327f866247040",
+      "status": "published",
+      "createdAt": "2026-11-18T00:28:52.646Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=6WRlQ9baV_Y",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=6WRlQ9baV_Y"
+        }
+      ]
+    },
+    {
+      "id": "6afc51f72d1215796ffa1d8c",
+      "status": "published",
+      "createdAt": "2026-11-17T13:09:19.531Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=mhI-Q3uVy1g",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=mhI-Q3uVy1g"
+        }
+      ]
+    },
+    {
+      "id": "6af9c5a14cb7b88c916124d8",
+      "status": "published",
+      "createdAt": "2026-11-15T14:46:00.265Z",
+      "title": null,
+      "url": null,
+      "platform_status": null,
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "status": "published",
+          "url": "https://www.tiktok.com/@oddchapter7/video/7708409619067997441"
+        }
+      ]
+    },
+    {
+      "id": "6af9c511615d6b707b81a203",
+      "status": "published",
+      "createdAt": "2026-11-15T14:43:34.817Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=KQR0s52rbCE",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=KQR0s52rbCE"
+        }
+      ]
+    },
+    {
+      "id": "6af9af0d1ce3b59aa97bc8da",
+      "status": "published",
+      "createdAt": "2026-11-15T13:09:39.027Z",
+      "title": null,
+      "url": null,
+      "platform_status": null,
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "status": "published",
+          "url": "https://www.tiktok.com/@oddchapter7/video/7708384803367734546"
+        }
+      ]
+    },
+    {
+      "id": "6af9ad63febdc55cc7b5e9bc",
+      "status": "published",
+      "createdAt": "2026-11-15T13:02:33.418Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=xyK0qZFEAtE",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=xyK0qZFEAtE"
+        }
+      ]
+    },
+    {
+      "id": "6af8ebde26409c28f9b3285f",
+      "status": "published",
+      "createdAt": "2026-11-14T23:16:48.288Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=heyMdxZPVgA",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=heyMdxZPVgA"
+        }
+      ]
+    },
+    {
+      "id": "6af880002c9f6025a255dbf8",
+      "status": "published",
+      "createdAt": "2026-11-14T15:36:34.800Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=3E2ekjMZPkc",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=3E2ekjMZPkc"
+        }
+      ]
+    },
+    {
+      "id": "6af869870e77952e44d8fe64",
+      "status": "published",
+      "createdAt": "2026-11-14T14:00:42.065Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=F6BGrQhYmaA",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=F6BGrQhYmaA"
+        }
+      ]
+    },
+    {
+      "id": "6af83b0fb4c091a0ee790fc1",
+      "status": "published",
+      "createdAt": "2026-11-14T10:42:25.666Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=bU__lL-K6Kc",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=bU__lL-K6Kc"
+        }
+      ]
+    },
+    {
+      "id": "6af7f006208448cdcf245de2",
+      "status": "published",
+      "createdAt": "2026-11-14T05:22:16.361Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=_HB37ngpGg0",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=_HB37ngpGg0"
+        }
+      ]
+    },
+    {
+      "id": "6af794b6325c9d8126ba9279",
+      "status": "published",
+      "createdAt": "2026-11-13T22:52:40.433Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=zFxJeWguVgg",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=zFxJeWguVgg"
+        }
+      ]
+    },
+    {
+      "id": "6af725e0b82ff83cf1ebabf2",
+      "status": "published",
+      "createdAt": "2026-11-13T14:59:47.586Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=6b4fNdsEvho",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=6b4fNdsEvho"
+        }
+      ]
+    },
+    {
+      "id": "6af472b35f14f7aaf5d65b9b",
+      "status": "published",
+      "createdAt": "2026-11-11T13:50:45.723Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=bQ_uJgtBSGc",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=bQ_uJgtBSGc"
+        }
+      ]
+    },
+    {
+      "id": "6af095b6555aa26995ce8239",
+      "status": "published",
+      "createdAt": "2026-11-08T15:31:06.413Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=C3Bc7HSwyXY",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=C3Bc7HSwyXY"
+        }
+      ]
+    },
+    {
+      "id": "6af0957ddcf9c5b7d0a2d835",
+      "status": "published",
+      "createdAt": "2026-11-08T15:30:08.309Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=X-OyOWaac_M",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=X-OyOWaac_M"
+        }
+      ]
+    },
+    {
+      "id": "6af0954333e414fd437af3ca",
+      "status": "published",
+      "createdAt": "2026-11-08T15:29:08.875Z",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=l-_uCXDQo0g",
+      "platform_status": "published",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "status": "published",
+          "url": "https://www.youtube.com/watch?v=l-_uCXDQo0g"
         }
       ]
     }

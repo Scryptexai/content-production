@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-11-24T02:46:55Z",
+  "fetched_at": "2026-12-02T10:45:52Z",
   "platforms": [
-    "tiktok",
+    "facebook",
     "youtube"
   ],
   "raw": {
@@ -39,16 +39,16 @@
               "bio": "# ODDCHAPTER\n\n**Real Stories. Unexpected Chapters.**\n\nKisah nyata selalu punya sisi yang tidak pernah kita duga.\n\nODDCHAPTER membawa kamu menyusuri kejadian luar biasa, kisah manusia, fenomena alam, dan peristiwa yang sulit dipercaya — tetapi benar-benar terjadi.\n\nSetiap cerita punya bab yang berbeda. Setiap bab menyimpan sesuatu untuk ditemukan.\n\n**Kisah nyata. Di luar dugaan.**\n",
               "username": "oddchapter7",
               "extraData": {
-                "totalViews": 18994,
-                "videoCount": 29
+                "totalViews": 32899,
+                "videoCount": 32
               },
               "followersCount": 48,
               "displayName": "ODDCHAPTER",
               "profilePicture": "https://yt3.ggpht.com/Wj5d5po1856WdfFJS135gIdnZiLkhGXyDTOOKkTYZ-7REp5ZfLRnk0kzrxdTSVUZ5lsMIudJ7ho=s88-c-k-c0x00ffffff-no-rj",
               "profileUrl": "https://youtube.com/@oddchapter7"
             },
-            "lastTokenRefreshAt": "2026-11-23T15:12:01.227Z",
-            "refreshEnqueuedAt": "2026-11-23T15:11:48.825Z"
+            "lastTokenRefreshAt": "2026-11-27T11:07:13.227Z",
+            "refreshEnqueuedAt": "2026-11-27T11:06:48.432Z"
           },
           "platformStatus": "active",
           "platformStatusReason": null,
@@ -56,28 +56,28 @@
           "oauthAppId": null,
           "scopeAreas": null,
           "followersCount": 48,
-          "followersLastUpdated": "2026-11-23T09:38:17.624Z",
+          "followersLastUpdated": "2026-12-02T10:03:29.612Z",
           "rateLimitedUntil": null,
           "lastRateLimitAt": null,
           "lastRateLimitError": null,
           "rateLimitCount": 0,
           "rateLimitCountResetAt": null,
-          "lastSuccessfulPublishAt": "2026-11-23T09:34:08.076Z",
+          "lastSuccessfulPublishAt": "2026-12-02T10:42:29.535Z",
           "intentionalDisconnectAt": null,
           "needsReconnection": false,
           "enabled": true,
           "notificationOnly": false,
           "workspaceId": "6b005030db5770c0e8033bd3",
           "createdAt": "2026-11-06T13:29:00.755Z",
-          "updatedAt": "2026-11-24T00:47:20.957Z",
-          "tokenExpiresAt": "2026-11-24T01:47:19.929Z",
+          "updatedAt": "2026-12-02T10:42:29.536Z",
+          "tokenExpiresAt": "2026-12-02T11:31:37.146Z",
           "byokCredentials": null,
           "gcpProjectId": "default",
           "youtubeCanUploadThumbnails": null,
           "adsStatus": "not_available"
         },
         {
-          "_id": "6aeddf6a0b5ec69b89139f4e",
+          "_id": "6b056a5c2ac83028a98e4f64",
           "userId": "6aedd4b7c678af6f05c6c0e4",
           "profileId": {
             "_id": "6aedd4b7c678af6f05c6c0e6",
@@ -85,62 +85,65 @@
             "externalId": null
           },
           "connectedBy": "6aedd4b7c678af6f05c6c0e4",
-          "platform": "tiktok",
-          "platformUserId": "-000YInY3vDjcAcRjYNKM-IeO4D2Awhorh4g",
-          "username": "oddchapter7",
-          "displayName": "oddchapter7",
-          "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/66440808f2b7dc1df17071a16f07cf25~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=b661e712&x-expires=1795597200&x-signature=UvHpwDfnG1g8eyz5KMWYsuladwU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
-          "profileUrl": "https://tiktok.com/@oddchapter7",
+          "platform": "facebook",
+          "platformUserId": "1822426565753006:page:110797357019308",
+          "username": "jamadianur",
+          "displayName": "Maharani beauty",
+          "profilePicture": "https://scontent-mrs2-2.xx.fbcdn.net/v/t39.30808-1/896599441_1160128826364103_1540142754814951003_n.avif?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_eui2=AeHpIdPqr5723PHmgns826lmlfDUvZCcNQqV8NS9kJw1ClwEZO9HVtqbfxQiHynb4kF-mbBGtyGU9hcqfsvP8J49&_nc_ohc=2YEHDTGaKD8Q7kNvwF6Ij4x&_nc_oc=AdpMLpMkzJrafufi35ckAvvCx2gFBk76KJWVamBPfy7KvMMRqtOhFYiG3li2aD2tf-4&_nc_zt=24&_nc_ht=scontent-mrs2-2.xx&edm=AJdBtusEAAAA&_nc_gid=iNmKWw_Phop4PHA-tOpJ8w&_nc_tpa=Q5bMBQIO6QqZ6wRs_cvaWsRJSQM2CCo9ozZ-McwkdXiXJCYb_aNZdlvj7ZbY1KTTGQAllvKBTrOf6k8W&oh=00_AQT7p5F-fFkYusK9hYndLcAA_r3rus4BYFo007BJZSziwQ&oe=6B0E0C22",
+          "profileUrl": "https://facebook.com/jamadianur",
           "isActive": true,
           "permissions": [
-            "user.info.profile",
-            "video.upload",
-            "biz.brand.insights",
-            "biz.spark.auth",
-            "discovery.search.words",
-            "message.list.read",
-            "comment.list.manage",
-            "message.list.send",
-            "user.info.username",
-            "video.publish",
-            "comment.list",
-            "video.insights",
-            "user.insights",
-            "video.list",
-            "user.info.basic",
-            "message.list.manage",
-            "user.account.type",
-            "user.info.stats"
+            "read_insights",
+            "pages_show_list",
+            "ads_management",
+            "ads_read",
+            "business_management",
+            "pages_messaging",
+            "instagram_basic",
+            "leads_retrieval",
+            "pages_read_engagement",
+            "pages_manage_metadata",
+            "pages_read_user_content",
+            "pages_manage_ads",
+            "pages_manage_posts",
+            "pages_manage_engagement",
+            "public_profile"
           ],
           "metadata": {
-            "scope": "user.info.profile,video.upload,biz.brand.insights,biz.spark.auth,discovery.search.words,message.list.read,comment.list.manage,message.list.send,user.info.username,video.publish,comment.list,video.insights,user.insights,video.list,user.info.basic,message.list.manage,user.account.type,user.info.stats",
-            "apiFlavor": "business",
-            "expires_in": 86400,
-            "connectedAt": "2026-11-06T14:08:42.501Z",
+            "tokenType": "long-lived",
+            "connectedAt": "2026-11-24T10:43:40.070Z",
             "profileData": {
-              "id": "-000YInY3vDjcAcRjYNKM-IeO4D2Awhorh4g",
-              "username": "oddchapter7",
-              "extraData": {
-                "likesCount": 0,
-                "videoCount": 2,
-                "followingCount": 0,
-                "isBusinessAccount": false
-              },
-              "followersCount": 1,
-              "displayName": "oddchapter7",
-              "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/66440808f2b7dc1df17071a16f07cf25~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=b661e712&x-expires=1795597200&x-signature=UvHpwDfnG1g8eyz5KMWYsuladwU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
-              "profileUrl": "https://tiktok.com/@oddchapter7"
+              "id": "110797357019308",
+              "bio": "Assalamu'alaikum Cantikk �\nSelamat datang di MAHARANI BEAUTY kami produk perawatan dan kecantikan 100% ORI AMAN & HALAL\nSemua produk di toko kami dijamin ASLI 100% ORIGINAL",
+              "username": "jamadianur",
+              "followersCount": 163,
+              "displayName": "Maharani beauty",
+              "profilePicture": "https://scontent-mrs2-2.xx.fbcdn.net/v/t39.30808-1/896599441_1160128826364103_1540142754814951003_n.avif?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_eui2=AeHpIdPqr5723PHmgns826lmlfDUvZCcNQqV8NS9kJw1ClwEZO9HVtqbfxQiHynb4kF-mbBGtyGU9hcqfsvP8J49&_nc_ohc=2YEHDTGaKD8Q7kNvwF6Ij4x&_nc_oc=AdpMLpMkzJrafufi35ckAvvCx2gFBk76KJWVamBPfy7KvMMRqtOhFYiG3li2aD2tf-4&_nc_zt=24&_nc_ht=scontent-mrs2-2.xx&edm=AJdBtusEAAAA&_nc_gid=iNmKWw_Phop4PHA-tOpJ8w&_nc_tpa=Q5bMBQIO6QqZ6wRs_cvaWsRJSQM2CCo9ozZ-McwkdXiXJCYb_aNZdlvj7ZbY1KTTGQAllvKBTrOf6k8W&oh=00_AQT7p5F-fFkYusK9hYndLcAA_r3rus4BYFo007BJZSziwQ&oe=6B0E0C22",
+              "profileUrl": "https://facebook.com/jamadianur"
             },
-            "lastTokenRefreshAt": "2026-11-23T03:42:38.377Z",
-            "refreshEnqueuedAt": "2026-11-23T03:41:48.945Z"
+            "userProfile": {
+              "id": "1822426565753006",
+              "bio": null,
+              "username": "Adie Maharani",
+              "profileUrl": "https://facebook.com/1822426565753006",
+              "displayName": "Adie Maharani",
+              "profilePicture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=1822426565753006&height=50&width=50&ext=1798108955&hash=Afv_FK2jrV6GDeTKdWNbeyxw"
+            },
+            "selectedPageId": "110797357019308",
+            "hasPageUsername": true,
+            "selectedPageName": "Maharani beauty",
+            "leadgenSubscribed": true,
+            "messagingSubscribed": true,
+            "reactionsSubscribed": true,
+            "selectedPageUsername": "jamadianur"
           },
           "platformStatus": "active",
           "platformStatusReason": null,
           "platformStatusAt": null,
           "oauthAppId": null,
           "scopeAreas": null,
-          "followersCount": 1,
-          "followersLastUpdated": "2026-11-23T09:38:26.154Z",
+          "followersCount": 163,
+          "followersLastUpdated": "2026-11-26T13:54:30.870Z",
           "rateLimitedUntil": null,
           "lastRateLimitAt": null,
           "lastRateLimitError": null,
@@ -148,16 +151,23 @@
           "rateLimitCountResetAt": null,
           "lastSuccessfulPublishAt": null,
           "intentionalDisconnectAt": null,
-          "needsReconnection": false,
+          "needsReconnection": true,
           "enabled": true,
           "notificationOnly": false,
           "workspaceId": "6b005030db5770c0e8033bd3",
-          "createdAt": "2026-11-06T14:08:42.546Z",
-          "updatedAt": "2026-11-23T09:38:26.154Z",
-          "tokenExpiresAt": "2026-11-24T03:42:38.377Z",
+          "createdAt": "2026-11-24T10:43:40.120Z",
+          "updatedAt": "2026-11-28T15:05:52.177Z",
+          "tokenExpiresAt": "2027-01-13T10:43:39.459Z",
           "byokCredentials": null,
-          "tiktokAccountType": "personal",
-          "adsStatus": "not_connected"
+          "messagingRestriction": null,
+          "metaAdsSyncEnabled": false,
+          "adsStatus": "connected",
+          "inboundActivity": {
+            "firstMessageAt": null,
+            "lastMessageAt": null,
+            "firstCommentAt": null,
+            "lastCommentAt": null
+          }
         }
       ],
       "hasAnalyticsAccess": true
@@ -180,6 +190,7 @@
           "updatedAt": "2026-11-06T13:23:03.759Z",
           "effectiveContentRetention": "standard",
           "accountUsernames": [
+            "jamadianur",
             "oddchapter7"
           ],
           "accountCount": 2
