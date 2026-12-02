@@ -1,6 +1,6 @@
 {
   "episode": "B04-ZERNIO-POST-INSPECTION",
-  "status": "requested",
+  "status": "completed",
   "approved": true,
   "lookup": true,
   "visibility": "none",
@@ -11,5 +11,7 @@
     "6b0ff607a9e28be3724eea8b"
   ],
   "catatan": "The initial 50-post window reached page 1 of 2; the read-only lookup now follows Zernio’s returned pagination cursor before any cancellation, rescheduling, or publication claim.",
-  "inspection_attempt": 2
+  "inspection_attempt": 2,
+  "completed_at": "2026-12-02T10:49:01Z",
+  "hasil": "Read-only Zernio lookup followed all returned pagination and verified all three target posts as published on YouTube: B04-S07 https://www.youtube.com/watch?v=VGviuXiT84Y; B04-S15 https://www.youtube.com/watch?v=mS35pVdYkRs; B04-S16 https://www.youtube.com/watch?v=S_B8snVHJ9s. No cancellation request was made because all three platform statuses are published."
 }

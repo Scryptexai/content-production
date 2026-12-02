@@ -1,7 +1,7 @@
 {
   "episode": "B04-S15",
   "slug": "document-verification",
-  "status": "scheduled",
+  "status": "published",
   "approved": true,
   "visibility": "public",
   "scheduledFor": "2026-11-07T12:00:00",
@@ -10,6 +10,9 @@
   "master_sha256": "aaa0542f36abf98dcc39759f324d396a2b18826b832cb73a25ed51a675bf1c43",
   "drive_video_id": "1F01CfNgtHRHanHbIDZf2tS_aBiLRGO1c",
   "izin": "Owner explicitly authorized B04-S15 for public YouTube scheduling on 2026-11-07 at 12.00 WIB (Asia/Jakarta). This one queue request does not authorize B04-S16.",
-  "catatan": "Zernio accepted the owner-approved scheduled post for 2026-11-07T12:00:00 Asia/Jakarta after Drive download and size/SHA-256 verification. This request is closed as scheduled; no YouTube URL is expected until the scheduled post goes live. B04-S16 is handled by its own separate queue request.",
-  "post_id": "6b0ff5a7b3fc990295a5af9e"
+  "catatan": "Read-only Zernio inspection at 2026-12-02T10:49:01Z confirms this YouTube post is published, not scheduled: https://www.youtube.com/watch?v=mS35pVdYkRs. The requested slot (2026-11-07T12:00:00 Asia/Jakarta) had already elapsed when the post was created, so the public platform post was released immediately. No cancellation was attempted: Zernio reports the post as published, and the approved cancellation route is only for posts that are still scheduled. This queue is closed; do not enqueue a duplicate without new owner authorization.",
+  "post_id": "6b0ff5a7b3fc990295a5af9e",
+  "youtube_url": "https://www.youtube.com/watch?v=mS35pVdYkRs",
+  "published_at": "2026-12-02T10:40:57.764Z",
+  "status_checked_at": "2026-12-02T10:49:01Z"
 }

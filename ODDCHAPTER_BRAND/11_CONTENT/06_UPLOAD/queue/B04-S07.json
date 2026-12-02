@@ -1,7 +1,7 @@
 {
   "episode": "B04-S07",
   "slug": "piltdown-man",
-  "status": "scheduled",
+  "status": "published",
   "approved": true,
   "visibility": "public",
   "scheduledFor": "2026-11-07T07:00:00",
@@ -10,6 +10,9 @@
   "master_sha256": "eae73f3cc4931200f7514f1bde018a35b747a2f14cffe69f4aaae1d6dcbb44c3",
   "drive_video_id": "1z0g9BphNrDoPo4h9nfoOydBcOxhrPUsr",
   "izin": "Owner explicitly authorized B04-S07 for public YouTube scheduling on 2026-11-07 at 07.00 WIB (Asia/Jakarta). This one queue request does not authorize B04-S15 or B04-S16.",
-  "catatan": "Zernio accepted the owner-approved scheduled post for 2026-11-07T07:00:00 Asia/Jakarta after Drive download and size/SHA-256 verification. This request is closed as scheduled; no YouTube URL is expected until the scheduled post goes live. B04-S15 is handled by its own separate queue request.",
-  "post_id": "6b0ff5015906dc43f89e2a2f"
+  "catatan": "Read-only Zernio inspection at 2026-12-02T10:49:01Z confirms this YouTube post is published, not scheduled: https://www.youtube.com/watch?v=VGviuXiT84Y. The requested slot (2026-11-07T07:00:00 Asia/Jakarta) had already elapsed when the post was created, so the public platform post was released immediately. No cancellation was attempted: Zernio reports the post as published, and the approved cancellation route is only for posts that are still scheduled. This queue is closed; do not enqueue a duplicate without new owner authorization.",
+  "post_id": "6b0ff5015906dc43f89e2a2f",
+  "youtube_url": "https://www.youtube.com/watch?v=VGviuXiT84Y",
+  "published_at": "2026-12-02T10:38:06.558Z",
+  "status_checked_at": "2026-12-02T10:49:01Z"
 }

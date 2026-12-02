@@ -98,28 +98,43 @@
     "youtube_url": "https://www.youtube.com/watch?v=_bZu05lhW34"
   },
   "B04-S07": {
+    "catatan": "Verified via read-only Zernio lookup; platform and YouTube statuses are published. The original requested schedule had elapsed at post creation.",
     "post_id": "6b0ff5015906dc43f89e2a2f",
+    "published_at": "2026-12-02T10:38:06.558Z",
+    "requested_scheduled_for": "2026-11-07T07:00:00 Asia/Jakarta",
     "scheduled_for": "2026-11-07T07:00:00",
     "status": "published",
+    "status_checked_at": "2026-12-02T10:49:01Z",
     "timezone": "Asia/Jakarta",
     "title": "1912: Tulang Ini Terlihat Terlalu Cocok. Itu Masalahnya.",
-    "uploaded_at": "2026-12-02T10:38:06Z"
+    "uploaded_at": "2026-12-02T10:38:06Z",
+    "youtube_url": "https://www.youtube.com/watch?v=VGviuXiT84Y"
   },
   "B04-S15": {
+    "catatan": "Verified via read-only Zernio lookup; platform and YouTube statuses are published. The original requested schedule had elapsed at post creation.",
     "post_id": "6b0ff5a7b3fc990295a5af9e",
+    "published_at": "2026-12-02T10:40:57.764Z",
+    "requested_scheduled_for": "2026-11-07T12:00:00 Asia/Jakarta",
     "scheduled_for": "2026-11-07T12:00:00",
     "status": "published",
+    "status_checked_at": "2026-12-02T10:49:01Z",
     "timezone": "Asia/Jakarta",
     "title": "1983: 3 Uji Membongkar Sensasi Dokumen",
-    "uploaded_at": "2026-12-02T10:40:57Z"
+    "uploaded_at": "2026-12-02T10:40:57Z",
+    "youtube_url": "https://www.youtube.com/watch?v=mS35pVdYkRs"
   },
   "B04-S16": {
+    "catatan": "Verified via read-only Zernio lookup; platform and YouTube statuses are published. The original requested schedule had elapsed at post creation.",
     "post_id": "6b0ff607a9e28be3724eea8b",
+    "published_at": "2026-12-02T10:42:29.510Z",
+    "requested_scheduled_for": "2026-11-07T20:00:00 Asia/Jakarta",
     "scheduled_for": "2026-11-07T20:00:00",
     "status": "published",
+    "status_checked_at": "2026-12-02T10:49:01Z",
     "timezone": "Asia/Jakarta",
     "title": "1996: Artikel Ini Terbit. Lalu Diakui Parodi.",
-    "uploaded_at": "2026-12-02T10:42:29Z"
+    "uploaded_at": "2026-12-02T10:42:29Z",
+    "youtube_url": "https://www.youtube.com/watch?v=S_B8snVHJ9s"
   },
   "EP01": {
     "extra": [

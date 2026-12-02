@@ -29,7 +29,7 @@
   "madeForKids": false,
   "containsSyntheticMedia": true,
   "visibility": "private",
-  "release_status": "AUTHORIZED_FOR_B04-S16_SCHEDULED_PUBLIC_DELIVERY",
+  "release_status": "PUBLISHED_VIA_APPROVED_ZERNIO_ROUTE",
   "owner_review": {
     "status": "APPROVED_FOR_RELEASE_PREP_ONLY",
     "scope": "metadata and thumbnail preparation",
@@ -62,7 +62,7 @@
   "duration_seconds": 44.466667,
   "size_bytes": 44329222,
   "sha256": "6e3e5e257c1fc57fbc671297019068f595ccc50b28d86b0490a5df1f8d29b4d6",
-  "catatan": "Owner explicitly authorized B04-S16 for public YouTube delivery at 2026-11-07T20:00:00 Asia/Jakarta through the approved GitHub Actions → Zernio queue. The master is anyone-with-link reader solely so the authorized workflow can download and hash-verify it. Each scheduled episode receives its own queue push.",
+  "catatan": "The owner authorized this delivery through the approved GitHub Actions → Zernio queue. Zernio lookup at 2026-12-02T10:49:01Z verified YouTube publication at https://www.youtube.com/watch?v=S_B8snVHJ9s (platform published at 2026-12-02T10:42:29.510Z). The requested 2026-11-07T20:00:00 Asia/Jakarta slot had elapsed when the post was created, so this is recorded as an immediate publication, not a future schedule.",
   "delivery_authorization": {
     "scope": "B04-S16 only",
     "destination": "YouTube via the approved GitHub Actions → Zernio route",
@@ -74,5 +74,15 @@
       "B04-S07",
       "B04-S15"
     ]
+  },
+  "delivery_result": {
+    "platform": "YouTube",
+    "zernio_post_id": "6b0ff607a9e28be3724eea8b",
+    "youtube_url": "https://www.youtube.com/watch?v=S_B8snVHJ9s",
+    "platform_status": "published",
+    "platform_published_at": "2026-12-02T10:42:29.510Z",
+    "status_checked_at": "2026-12-02T10:49:01Z",
+    "requested_scheduled_for": "2026-11-07T20:00:00 Asia/Jakarta",
+    "note": "The requested slot had elapsed at post creation; Zernio reported the public YouTube post published rather than scheduled."
   }
 }
