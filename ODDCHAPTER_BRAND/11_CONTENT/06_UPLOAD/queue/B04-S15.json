@@ -1,0 +1,14 @@
+{
+  "episode": "B04-S15",
+  "slug": "document-verification",
+  "status": "requested",
+  "approved": true,
+  "visibility": "public",
+  "scheduledFor": "2026-11-07T12:00:00",
+  "timezone": "Asia/Jakarta",
+  "file": "ODDCHAPTER_BRAND/10_FILM/remotion/output/batch04-scene-specific/masters/B04-S15_document-verification_scene-specific_internal-master.mp4",
+  "master_sha256": "aaa0542f36abf98dcc39759f324d396a2b18826b832cb73a25ed51a675bf1c43",
+  "drive_video_id": "1F01CfNgtHRHanHbIDZf2tS_aBiLRGO1c",
+  "izin": "Owner explicitly authorized B04-S15 for public YouTube scheduling on 2026-11-07 at 12.00 WIB (Asia/Jakarta). This one queue request does not authorize B04-S16.",
+  "catatan": "Afternoon slot in the owner-approved three-post daily plan. One approved request in this push. The workflow must download and verify the public-link Drive master before it creates the scheduled Zernio post."
+}
