@@ -29,7 +29,7 @@
   "madeForKids": false,
   "containsSyntheticMedia": true,
   "visibility": "private",
-  "release_status": "RELEASE_PREP_ONLY_NOT_AUTHORIZED_FOR_QUEUE_OR_PUBLICATION",
+  "release_status": "AUTHORIZED_FOR_B04-S15_SCHEDULED_PUBLIC_DELIVERY",
   "owner_review": {
     "status": "APPROVED_FOR_RELEASE_PREP_ONLY",
     "scope": "metadata and thumbnail preparation",
@@ -57,10 +57,22 @@
     "status": "MD5_AND_SIZE_MATCHED_LOCAL_MASTER",
     "remote_md5": "29987c7f08ed8e4b70145f56f09b60c1",
     "remote_size_bytes": 57190449,
-    "access": "internal_review_only_not_public"
+    "access": "anyone_with_link_reader_for_authorized_youtube_delivery"
   },
   "duration_seconds": 56.9,
   "size_bytes": 57190449,
   "sha256": "aaa0542f36abf98dcc39759f324d396a2b18826b832cb73a25ed51a675bf1c43",
-  "catatan": "Owner approved release preparation only after reviewing the Drive-verified internal master. This metadata is private by default and is not an upload, queue, scheduling, or publication authorization. A future per-episode queue request still requires explicit owner authorization and an owner-approved future timestamp."
+  "catatan": "Owner explicitly authorized B04-S15 for public YouTube delivery at 2026-11-07T12:00:00 Asia/Jakarta through the approved GitHub Actions → Zernio queue. The master is anyone-with-link reader solely so the authorized workflow can download and hash-verify it. Each scheduled episode receives its own queue push.",
+  "delivery_authorization": {
+    "scope": "B04-S15 only",
+    "destination": "YouTube via the approved GitHub Actions → Zernio route",
+    "visibility": "public",
+    "scheduledFor": "2026-11-07T12:00:00",
+    "timezone": "Asia/Jakarta",
+    "timing": "owner-selected siang slot",
+    "excludes": [
+      "B04-S07",
+      "B04-S16"
+    ]
+  }
 }

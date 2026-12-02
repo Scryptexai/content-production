@@ -55,12 +55,15 @@
     "remote_md5": "29987c7f08ed8e4b70145f56f09b60c1",
     "remote_size_bytes": 57190449,
     "result": "matched local MD5 and size during owner-review preparation",
-    "access": "internal review only; not made public for delivery or publication"
+    "access": "anyone with link reader for authorized YouTube delivery"
   },
   "release_gate": {
-    "owner_review": "approved for release preparation only",
-    "queue_authorization": false,
-    "schedule_authorization": false,
-    "publication_authorization": false
+    "owner_review": "approved for release preparation",
+    "queue_authorization": true,
+    "schedule_authorization": true,
+    "publication_authorization": true,
+    "publication_scope": "B04-S15 scheduled public delivery only",
+    "scheduledFor": "2026-11-07T12:00:00",
+    "timezone": "Asia/Jakarta"
   }
 }
