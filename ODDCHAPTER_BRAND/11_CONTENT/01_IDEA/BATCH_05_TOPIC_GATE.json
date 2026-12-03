@@ -1,0 +1,47 @@
+{
+  "catatan": "Kandidat Batch 05 yang sudah melalui audit kebaruan internal dan pembacaan sumber institusional. Skor bukan izin produksi atau unggah; lihat BATCH_05_SOURCE_FIRST.md.",
+  "kandidat": [
+    {
+      "id": "B05-S01",
+      "judul_kerja": "10 Ton di Oregon, Pecahan dari Chile",
+      "topik": "Klaim meteorit Port Orford oleh John Evans, Oregon, 1856–1859; uji material Smithsonian 1993",
+      "tier": "kontroversi",
+      "pov": "Ini bukan cerita tentang batu yang hilang, tetapi tentang satu pecahan asli yang membuat cerita asal-usulnya sendiri gagal diuji.",
+      "satu_pertanyaan": "Saat benda fisik dan cerita penemunya saling bertentangan, mana yang harus diuji lebih dulu?",
+      "dokumen": [
+        "Smithsonian Institution Archives, Record Unit 7198, John Evans Papers (jurnal Port Orford 1855–1856)",
+        "Henderson & Dole, The Port Orford Meteorite, Oregon Department of Geology and Mineral Industries, 1964",
+        "Clarke (ed.), The Port Orford, Oregon, Meteorite Mystery, Smithsonian Contributions to the Earth Sciences, 1993",
+        "Meteoritical Bulletin Database, entri resmi Imilac"
+      ],
+      "sumber_dibaca": [
+        "https://repository.si.edu/handle/10088/818",
+        "https://siarchives.si.edu/collections/siris_arc_217355",
+        "https://pubs.oregon.gov/dogami/og/OBv26n07.pdf",
+        "https://www.lpi.usra.edu/meteor/metbull.php?code=12025"
+      ],
+      "indikator": {
+        "kejanggalan": 2,
+        "dua_pihak": 2,
+        "dokumen_primer": 2,
+        "bukti_visual": 2,
+        "taruhan": 1,
+        "kelangkaan": 2,
+        "celah": 1,
+        "pov_langka": 2,
+        "aktualitas": 0,
+        "etika": 2,
+        "satu_pertanyaan": 2,
+        "bahan_visual": 2
+      },
+      "status": "GO_DRAF_SKRIP_SAJA",
+      "batas": [
+        "Jangan menyatakan 10 ton sebagai fakta; itu adalah klaim Evans.",
+        "Jangan menyatakan jalur perolehan di Panama atau motif keuangan sebagai fakta final.",
+        "Jangan gunakan scan jurnal, surat, atau foto spesimen tanpa audit hak per aset.",
+        "Tidak ada VO, produksi, metadata unggah, Drive, queue, atau jadwal sebelum gerbang berikutnya."
+      ],
+      "catatan_riset": "11_CONTENT/01_IDEA/BATCH_05_SOURCE_FIRST.md"
+    }
+  ]
+}
