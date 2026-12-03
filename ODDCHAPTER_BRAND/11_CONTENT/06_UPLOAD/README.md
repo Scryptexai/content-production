@@ -10,7 +10,7 @@ GitHub Actions (`.github/workflows/youtube-upload.yml`) lewat API Zernio.
 │   EP02.json             categoryId, drive_file_id, size_bytes, sha256, video, thumbnail)
 ├── EP03.json
 ├── thumbs/EP0n_thumbnail.jpg    yang benar-benar dikirim ke YouTube (±0,3 MB, ikut repo)
-├── queue/EP0n.json      antrean: push berkas berstatus "requested" = unggah episode itu
+├── queue/EP0n.json      antrean: satu request berizin final + jadwal masa depan = satu rilis
 ├── published.json       buku besar: episode yang sudah tayang, ditulis balik oleh job
 └── README.md
 ```
@@ -38,20 +38,29 @@ Ketiganya tercatat di `published.json`. Berkas di `queue/` sekarang berstatus
 
 ## Kenapa unggahan ini aman walau otomatis
 
-Unggahan ke kanal orang lain tidak bisa dibatalkan dengan `Ctrl+Z`. Karena itu tiga
+Unggahan ke kanal orang lain tidak bisa dibatalkan dengan `Ctrl+Z`. Karena itu lima
 lapis:
 
-1. **Antrean berkas.** Tidak ada yang diunggah sampai ada berkas di
-   `06_UPLOAD/queue/` berstatus `requested`. Berkas itu yang menjadi izin.
-2. **Buku besar.** Episode yang sudah tayang tercatat di `published.json`;
-   push berikutnya melewatinya. Satu episode, satu unggahan.
-3. **Hash master.** sha256 dan ukuran file dicocokkan dengan metadata sebelum
+1. **Antrean + otorisasi final.** Tidak ada yang diunggah sampai satu berkas
+   di `06_UPLOAD/queue/` berstatus `requested` memuat `approved: true`,
+   `final_release_authorized: true`, dan catatan otorisasi pemilik.
+2. **Waktu yang aman.** Setiap rilis baru wajib mempunyai `scheduledFor` minimal
+   90 menit di masa depan dengan `timezone: "Asia/Jakarta"`. Tidak ada fallback
+   `publishNow`, sehingga timestamp yang kedaluwarsa tidak bisa berubah menjadi
+   tayang langsung.
+3. **Satu per satu.** Workflow hanya menerima satu request `requested` dalam satu
+   push. Dalam `batch_id` yang sama, setiap slot tertunda harus berjarak **3–5
+   jam**; antarbatches pun tidak boleh berjarak kurang dari tiga jam.
+4. **Buku besar.** Episode yang sudah tayang tercatat di `published.json`; push
+   berikutnya melewatinya. Satu episode, satu unggahan.
+5. **Hash master.** sha256 dan ukuran file dicocokkan dengan metadata sebelum
    satu byte pun dikirim. File yang bukan yang disetujui tidak akan diunggah.
 
-Dan sebelum `--send` menyentuh jaringan, `upload_zernio.py` memeriksa: ukuran file
-sama dengan `size_bytes`, sha256 sama dengan `sha256`, judul ≤ 100 karakter, hook
-ada di baris pertama deskripsi, deskripsi ≤ 5.000 karakter, tag ≤ 500 karakter
-gabungan, thumbnail JPEG ≤ 2 MB. Satu saja gagal, unggahan dibatalkan.
+Sebelum `--send` menyentuh Drive atau Zernio, `upload_zernio.py` memeriksa gerbang
+rilis di atas, lalu ukuran file sama dengan `size_bytes`, sha256 sama dengan
+`sha256`, judul ≤ 100 karakter, hook ada di baris pertama deskripsi, deskripsi
+≤ 5.000 karakter, tag ≤ 500 karakter gabungan, dan thumbnail JPEG ≤ 2 MB. Satu
+saja gagal, unggahan dibatalkan.
 
 ---
 
@@ -88,32 +97,54 @@ tetap jalan, tapi tidak ada yang menghentikannya di tengah.
 
 ### 3. Unggah otomatis lewat antrean
 
-Tidak ada tombol yang perlu ditekan. Antreannya adalah berkas JSON di
-`queue/`; menambah satu berkas berstatus `requested` lalu push = episode itu
-diunggah.
+Tidak ada tombol rilis manual. Setelah pemilik secara eksplisit mengizinkan
+**satu** master yang telah lolos semua gate, buat **satu** JSON di `queue/` dan
+push file itu sendiri. Jangan membuat request untuk konten yang masih di tahap
+riset, naskah, aset, VO, render, QC, atau verifikasi master Drive.
 
 ```json
-{ "episode": "EP01", "status": "requested", "visibility": "public" }
+{
+  "episode": "B05-S01",
+  "status": "requested",
+  "approved": true,
+  "final_release_authorized": true,
+  "authorization_note": "Catat instruksi eksplisit pemilik dan waktu persetujuannya di sini.",
+  "visibility": "public",
+  "batch_id": "B05",
+  "cadence_hours": 4,
+  "scheduledFor": "2027-01-15T10:00:00",
+  "timezone": "Asia/Jakarta"
+}
 ```
 
-Push berkas itu memicu `.github/workflows/youtube-upload.yml` (jalur
+`scheduledFor` harus minimum 90 menit di masa depan ketika job berjalan. Untuk
+slot berikutnya dalam `batch_id` yang sama, gunakan jarak 3–5 jam dan lakukan
+**push terpisah** untuk setiap request; jangan pernah membuat unggahan batch
+serentak. `authorization_note` adalah jejak audit, bukan pengganti instruksi
+pemilik. Jangan mengisi `approved` atau `final_release_authorized` tanpa
+instruksi itu.
+
+Push file tersebut memicu `.github/workflows/youtube-upload.yml` (jalur
 `06_UPLOAD/queue/*.json`). Urutan job:
 
-1. **Cek kredensial** — `GET /v1/accounts` + `/v1/profiles`; akun YouTube dicari
+1. **Validasi gerbang rilis** — otorisasi final, timestamp Asia/Jakarta yang
+   benar-benar masih di masa depan, serta jarak 3–5 jam dicek **sebelum** master
+   Drive diunduh.
+2. **Cek kredensial** — `GET /v1/accounts` + `/v1/profiles`; akun YouTube dicari
    otomatis. Kalau secret `ZERNIO_YOUTUBE_ACCOUNT_ID` kosong atau tidak cocok,
    akun pertama yang ditemukan dipakai, jadi unggahan tetap jalan.
-2. **Unduh master dari Drive** memakai `drive_file_id`, lalu **sha256 + ukuran
-   dicocokkan** dengan metadata. Bedanya satu byte → berhenti.
-3. **Presign + PUT + `POST /v1/posts`** dengan `Idempotency-Key` dari sha256 +
+3. **Unduh master dari Drive** memakai `drive_file_id`, lalu **sha256 + ukuran
+   dicocokkan**. Bedanya satu byte → berhenti.
+4. **Presign + PUT + `POST /v1/posts`** dengan `Idempotency-Key` dari sha256 +
    judul (berlaku 24 jam, jadi timeout yang diulang tidak membuat video kedua;
    409/429/5xx diulang otomatis).
-4. **`published.json`** dicatat dan di-commit balik oleh job. Push berikutnya
+5. **`published.json`** dicatat dan di-commit balik oleh job. Push berikutnya
    melewati episode yang sudah ada di situ — satu episode tidak mungkin tayang
    dua kali. Push oleh `GITHUB_TOKEN` tidak memicu workflow lain, jadi tidak ada
    lingkaran.
 
-Satu berkas antrean per push. `visibility` boleh `public`, `unlisted`, atau
-`private`.
+`visibility` boleh `public`, `unlisted`, atau `private`; semua tetap memakai
+jadwal, otorisasi, dan aturan satu-request-per-push yang sama.
 
 ### Idempotensi: mengapa mengulang tidak membuat video kedua
 
@@ -128,16 +159,23 @@ Ini yang membuat "jalankan ulang karena timeout" aman. Kalau memang ingin video
 persis sama terbit dua kali, tunggu lebih dari 24 jam — dan itu hampir selalu
 bukan yang diinginkan.
 
-### 4. Menjalankan manual (opsional)
+### 4. Validasi lokal tanpa unggah (opsional)
 
-Actions → **Upload episode to YouTube (Zernio)** → **Run workflow** →
-**Use workflow from**: `arena/66ec29bf-content-production`. Isi `dry_run: true`
-untuk melihat payload lengkap tanpa mengunggah, lalu `false` untuk mengunggah.
+Tidak ada lagi tombol **Run workflow** untuk unggahan langsung. Ia sengaja
+hanya dipicu oleh satu file antrean yang dipush, agar final authorization dan
+jadwal dapat diaudit. Sebelum push, pemeriksaan yang tidak menyentuh Drive atau
+Zernio dapat dijalankan secara lokal:
 
-Setiap `POST /v1/posts` tetap membawa `Idempotency-Key`, jadi menjalankan ulang
-episode yang sama dalam 24 jam mengembalikan post yang sama, bukan video kedua.
+```bash
+cd ODDCHAPTER_BRAND
+python3 tools/upload_zernio.py --request 11_CONTENT/06_UPLOAD/queue/B05-S01.json --validate-request
+```
 
-Hasil unggahan:
+Perintah itu hanya memeriksa JSON request; ia tidak mengunggah atau menjadwalkan
+apa pun. Jangan membuat file contoh B05-S01 tersebut sampai episode telah melewati
+seluruh gate dan pemilik memberi izin rilis eksplisit.
+
+Hasil unggahan yang sah:
 
 - tabel episode/status/tautan di halaman run,
 - log JSON di artifact `upload-log-*` (90 hari),
@@ -147,17 +185,15 @@ Hasil unggahan:
 
 ```bash
 cd ODDCHAPTER_BRAND
-export ZERNIO_API_KEY=...  ZERNIO_YOUTUBE_ACCOUNT_ID=...
-
-python3 tools/upload_zernio.py EP01                         # dry-run, baca payload
-python3 tools/upload_zernio.py --all --text-only            # cek judul/hook/tag saja,
-                                                            # tanpa master di mesin ini
-python3 tools/upload_zernio.py EP01 --send --visibility unlisted
-python3 tools/upload_zernio.py --all --send                 # EP01–EP03 berurutan
+# Hanya setelah satu request queue lengkap dan berizin final telah dibuat:
+python3 tools/upload_zernio.py --request 11_CONTENT/06_UPLOAD/queue/EP01.json --validate-request
+# Rilis produksi tetap melalui GitHub Actions setelah file yang sama dipush.
 ```
 
-`tools/upload_zernio.py` hanya memakai pustaka standar Python — tidak perlu
-`pip install` apa pun. `--media-dir` menunjuk folder berisi
+`--send` langsung tanpa `--request` dan `--all --send` diblokir. Kebijakan ini
+mencegah beberapa master terunggah sekaligus atau jadwal lampau berubah menjadi
+rilis saat ini. `tools/upload_zernio.py` hanya memakai pustaka standar Python —
+tidak perlu `pip install` apa pun. `--media-dir` menunjuk folder berisi
 `EP0n_1080x1920_master.mp4` + `EP0n_thumbnail.jpg`; tanpa flag itu, ia mencari di
 `10_FILM/remotion/output/episodes/` (butuh thumbnail di folder yang sama, lihat
 `10_FILM/upload/`).

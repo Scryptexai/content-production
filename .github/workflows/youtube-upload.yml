@@ -1,10 +1,12 @@
 name: Upload episode to YouTube (Zernio)
 
-# Otomatis, bukan diklik.
+# Rilis hanya dari antrean yang telah ditinjau, bukan dari tombol manual.
 #
 # Antreannya adalah berkas JSON di ODDCHAPTER_BRAND/11_CONTENT/06_UPLOAD/queue/.
-# Menambah satu berkas berstatus "requested" lalu push = video itu diunggah ke
-# Zernio lalu tayang di YouTube. Tidak ada tombol yang perlu ditekan.
+# Satu push boleh membawa satu berkas berstatus "requested" yang sudah memiliki
+# otorisasi final, jadwal masa depan Asia/Jakarta, dan cadence batch 3--5 jam.
+# Trigger manual dinonaktifkan: ia tidak dapat menggantikan antrean/audit
+# persetujuan pemilik.
 #
 # Kenapa di runner: zernio.com dan Drive tidak terjangkau dari sandbox, runner
 # punya internet penuh. Master MP4 (17–22 MB) tetap di Drive — runner yang
@@ -19,23 +21,6 @@ on:
   push:
     paths:
       - "ODDCHAPTER_BRAND/11_CONTENT/06_UPLOAD/queue/*.json"
-  workflow_dispatch:
-    inputs:
-      episode:
-        description: "Episode yang diunggah (manual)"
-        type: choice
-        options: ["EP01", "EP02", "EP03", "EP01SB", "ALL"]
-        default: "EP01"
-      visibility:
-        description: "Visibilitas di YouTube"
-        type: choice
-        options: ["public", "unlisted", "private"]
-        default: "public"
-      dry_run:
-        description: "true = susun payload, tidak mengunggah apa pun"
-        type: choice
-        options: ["true", "false"]
-        default: "true"
 
 permissions:
   contents: write
@@ -75,29 +60,10 @@ jobs:
       - name: Tentukan permintaan yang dijalankan
         id: req
         env:
-          EVENT: ${{ github.event_name }}
           BEFORE: ${{ github.event.before }}
           SHA: ${{ github.sha }}
-          EP_INPUT: ${{ inputs.episode }}
-          VIS_INPUT: ${{ inputs.visibility }}
-          DRY_INPUT: ${{ inputs.dry_run }}
         run: |
           set -euo pipefail
-          mkdir -p /tmp/req
-          if [ "$EVENT" = "workflow_dispatch" ]; then
-            EP="$EP_INPUT"
-            echo "dry=$DRY_INPUT" >> "$GITHUB_OUTPUT"
-            if [ "$EP" = "ALL" ]; then
-              echo "::error::Pilih satu episode untuk unggahan manual; antrean otomatis memproses satu berkas per push."
-              exit 1
-            fi
-            printf '{"episode":"%s","status":"requested","visibility":"%s","source":"workflow_dispatch"}\n' \
-              "$EP" "$VIS_INPUT" > "/tmp/req/$EP.json"
-            echo "request=/tmp/req/$EP.json" >> "$GITHUB_OUTPUT"
-            echo "::notice::Permintaan manual: $EP ($VIS_INPUT)"
-            exit 0
-          fi
-
           echo "dry=false" >> "$GITHUB_OUTPUT"
           CHANGED=$(git diff --name-only --diff-filter=AM "$BEFORE" "$SHA" -- 'ODDCHAPTER_BRAND/11_CONTENT/06_UPLOAD/queue/*.json' 2>/dev/null \
             || git show --pretty=format: --name-only --diff-filter=AM "$SHA" -- 'ODDCHAPTER_BRAND/11_CONTENT/06_UPLOAD/queue/*.json')
@@ -134,11 +100,18 @@ jobs:
         run: |
           set -euo pipefail
           APPROVED=$(python3 -c "import json,sys;print(1 if json.load(open(sys.argv[1])).get('approved') is True else 0)" "$REQ")
-          if [ "$APPROVED" != "1" ]; then
-            echo "::warning title=Menunggu persetujuan::Berkas antrean $REQ belum memuat \"approved\": true. Tidak ada yang diunggah."
+          FINAL=$(python3 -c "import json,sys;print(1 if json.load(open(sys.argv[1])).get('final_release_authorized') is True else 0)" "$REQ")
+          if [ "$APPROVED" != "1" ] || [ "$FINAL" != "1" ]; then
+            echo "::warning title=Menunggu persetujuan::Berkas antrean $REQ wajib memuat \"approved\": true dan \"final_release_authorized\": true. Tidak ada yang diunggah."
             exit 1
           fi
-          echo "::notice::Disetujui pemilik — unggahan dijalankan."
+          echo "::notice::Otorisasi final tercatat — jadwal akan divalidasi sebelum master diunduh."
+
+      - name: Validasi otorisasi, jadwal, dan jarak batch
+        if: steps.req.outputs.skip != '1' && steps.req.outputs.action != 'cancel' && steps.req.outputs.lookup != '1'
+        env:
+          REQ: ${{ steps.req.outputs.request }}
+        run: python3 ODDCHAPTER_BRAND/tools/upload_zernio.py --request "$REQ" --validate-request
 
       - name: Batalkan post terjadwal (aksi "cancel")
         if: steps.req.outputs.skip != '1' && steps.req.outputs.action == 'cancel'
@@ -159,13 +132,9 @@ jobs:
 
       - name: Unduh master dari Drive + siapkan thumbnail
         if: steps.req.outputs.skip != '1' && steps.req.outputs.action != 'cancel' && steps.req.outputs.lookup != '1'
-        env:
-          EPISODE_SELECT: ${{ github.event_name == 'workflow_dispatch' && inputs.episode || '' }}
         run: |
           set -euo pipefail
-          if [ -z "${EPISODE_SELECT:-}" ]; then
-            EPISODE_SELECT=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['episode'])" "${{ steps.req.outputs.request }}")
-          fi
+          EPISODE_SELECT=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['episode'])" "${{ steps.req.outputs.request }}")
           export EPISODE_SELECT
           pip install --quiet --disable-pip-version-check gdown
           python3 ODDCHAPTER_BRAND/tools/fetch_masters.py

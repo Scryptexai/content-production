@@ -2,9 +2,11 @@
 """
 upload_zernio.py — unggah satu episode ke YouTube lewat API Zernio.
 
-    python3 tools/upload_zernio.py EP01                    # dry-run: cetak payload
-    python3 tools/upload_zernio.py EP01 --send             # benar-benar unggah
-    python3 tools/upload_zernio.py --all --send
+    python3 tools/upload_zernio.py --request queue/B05-S01.json --validate-request
+    python3 tools/upload_zernio.py --request queue/B05-S01.json --send
+
+Rilis baru wajib melalui satu antrean yang sudah diotorisasi, bertimestamp masa
+depan Asia/Jakarta, dan berjarak 3--5 jam dari rilis batch yang masih tertunda.
 
 Kenapa lewat Zernio dan bukan YouTube Data API langsung: satu endpoint untuk
 video/Shorts, tanpa OAuth app review, tanpa kuota 10.000 unit per hari yang
@@ -13,9 +15,9 @@ harus dikelola sendiri. Kontraknya (dibaca dari docs.zernio.com, 2026-11-08):
   1. POST /v1/media/presign        {filename, contentType, size}
        → {uploadUrl, publicUrl, key, expiresIn}
   2. PUT  <uploadUrl>              isi file mentah
-  3. POST /v1/posts                {content, tags, mediaItems, platforms, publishNow}
-                                    atau {…, scheduledFor, timezone} kalau
-                                    antrean membawa "scheduledFor"
+  3. POST /v1/posts                {content, tags, mediaItems, platforms,
+                                    scheduledFor, timezone}; rilis baru tidak
+                                    pernah memakai publishNow
        → {post: {_id, status, platforms:[{platformPostUrl}]}}
 
 Kredensial (jangan pernah ditulis di repo):
@@ -28,6 +30,7 @@ Metadata per episode: 11_CONTENT/06_UPLOAD/EPxx.json
 
 import argparse
 import hashlib
+from datetime import datetime, timedelta, timezone
 import json
 import mimetypes
 import os
@@ -37,11 +40,18 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 META_DIR = ROOT / "11_CONTENT" / "06_UPLOAD"
 LOG_DIR = ROOT / "11_CONTENT" / "06_UPLOAD" / "upload-log"
+QUEUE_DIR = ROOT / "11_CONTENT" / "06_UPLOAD" / "queue"
+
+# A schedule closer than this can turn into an immediate public post while the
+# runner is still fetching the Drive master. It is deliberately a hard stop.
+SCHEDULE_MIN_LEAD_MINUTES = 90
+RELEASE_TIMEZONE = "Asia/Jakarta"
 
 API = os.environ.get("ZERNIO_API_BASE", "https://zernio.com/api/v1").rstrip("/")
 VIDEO_LIMIT = 5 * 1024 ** 3          # presign: maks 5 GB
@@ -301,6 +311,122 @@ def load_request(path):
     return ep, req
 
 
+def parse_scheduled_for(value, timezone_name=RELEASE_TIMEZONE):
+    """Return an aware UTC instant for a queue schedule.
+
+    Queue records normally use a local, offset-free ISO-8601 timestamp paired
+    with ``Asia/Jakarta``. An offset-bearing timestamp is also unambiguous and
+    is accepted, then normalized before any comparison. The parser never uses
+    the runner's local timezone.
+    """
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError("scheduledFor harus berupa waktu ISO-8601 yang tidak kosong")
+    try:
+        parsed = datetime.fromisoformat(value.strip().replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise ValueError(f"scheduledFor tidak dapat dibaca: {exc}") from exc
+    try:
+        zone = ZoneInfo(timezone_name)
+    except ZoneInfoNotFoundError as exc:
+        raise ValueError(f"timezone tidak dikenali: {timezone_name!r}") from exc
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=zone)
+    return parsed.astimezone(timezone.utc)
+
+
+def _authorized_pending_records(queue_dir):
+    """Read only future, authorized queue entries for release-spacing checks."""
+    records = []
+    if not queue_dir.exists():
+        return records
+    for path in queue_dir.glob("*.json"):
+        try:
+            item = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            # An invalid neighbor must be fixed before the workflow can use it;
+            # it is not silently treated as an approved schedule here.
+            continue
+        if item.get("status") not in {"requested", "scheduled"}:
+            continue
+        if item.get("approved") is not True or item.get("final_release_authorized") is not True:
+            continue
+        if item.get("timezone") != RELEASE_TIMEZONE or not item.get("scheduledFor"):
+            continue
+        try:
+            when = parse_scheduled_for(item["scheduledFor"], item["timezone"])
+        except ValueError:
+            continue
+        records.append((when, path.name, item))
+    return records
+
+
+def validate_release_request(request, *, now=None, queue_dir=QUEUE_DIR):
+    """Block unsafe posts before Drive/Zernio is contacted.
+
+    New releases are queue-only: each one needs an explicit final authorization,
+    a valid future Asia/Jakarta timestamp, and a declared 3--5 hour batch
+    cadence. This specifically prevents a stale ``scheduledFor`` from being
+    interpreted by Zernio as an immediate public post.
+    """
+    if not isinstance(request, dict):
+        fail("permintaan rilis harus berupa objek JSON antrean.")
+    if request.get("status") != "requested":
+        fail("status antrean harus 'requested' untuk rilis baru.")
+    if request.get("approved") is not True:
+        fail("approved:true dari gerbang pemilik diperlukan sebelum rilis.")
+    if request.get("final_release_authorized") is not True:
+        fail("final_release_authorized:true diperlukan; persetujuan lama atau draft tidak boleh tayang.")
+    note = request.get("authorization_note")
+    if not isinstance(note, str) or not note.strip():
+        fail("authorization_note yang menjelaskan otorisasi pemilik wajib diisi.")
+
+    episode = request.get("episode")
+    if not isinstance(episode, str) or not episode.strip():
+        fail("episode wajib berupa teks pada antrean rilis.")
+    batch_id = request.get("batch_id")
+    if not isinstance(batch_id, str) or not batch_id.strip():
+        fail("batch_id wajib diisi agar jarak rilis batch dapat diaudit.")
+    cadence_hours = request.get("cadence_hours")
+    if (not isinstance(cadence_hours, (int, float)) or isinstance(cadence_hours, bool)
+            or not 3 <= cadence_hours <= 5):
+        fail("cadence_hours wajib berada antara 3 dan 5 jam.")
+
+    timezone_name = request.get("timezone")
+    if timezone_name != RELEASE_TIMEZONE:
+        fail(f"timezone harus {RELEASE_TIMEZONE}; UTC atau zona lain tidak diizinkan untuk rilis baru.")
+    try:
+        candidate = parse_scheduled_for(request.get("scheduledFor"), timezone_name)
+    except ValueError as exc:
+        fail(str(exc))
+
+    if now is None:
+        now = datetime.now(timezone.utc)
+    elif now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    else:
+        now = now.astimezone(timezone.utc)
+    earliest = now + timedelta(minutes=SCHEDULE_MIN_LEAD_MINUTES)
+    if candidate <= earliest:
+        fail("scheduledFor harus sekurang-kurangnya "
+             f"{SCHEDULE_MIN_LEAD_MINUTES} menit di masa depan; waktu lewat/dekat dapat langsung tayang.")
+
+    # A single batch may be planned one queue file at a time, but every already
+    # authorized neighboring slot has to observe the owner-approved cadence.
+    # Across different batches, only overlap/too-close collisions are forbidden.
+    for other_time, filename, other in _authorized_pending_records(queue_dir):
+        if other.get("episode") == episode:
+            continue
+        # A stale queue file is historical bookkeeping, not a future neighbor.
+        if other_time <= now:
+            continue
+        gap_hours = abs((candidate - other_time).total_seconds()) / 3600
+        if other.get("batch_id") == batch_id:
+            if gap_hours < 3 or gap_hours > 5:
+                fail(f"{filename}: jarak dalam batch {gap_hours:.2f} jam; kebijakan pemilik mewajibkan 3--5 jam.")
+        elif gap_hours < 3:
+            fail(f"{filename}: rilis batch lain hanya berjarak {gap_hours:.2f} jam; jangan unggah beberapa video berdekatan.")
+
+
 def lookup(limit=50):
     """Daftar post terbaru dari Zernio tanpa mengubah post apa pun.
 
@@ -547,12 +673,14 @@ def validate(meta, media_dir, check_media=True):
 
 def build_payload(meta, video_url, thumb_url, visibility=None, schedule=None,
                   tiktok_only=False):
+    if not (schedule and schedule.get("scheduledFor")):
+        fail("scheduledFor wajib ada; payload publishNow tidak pernah dibuat untuk rilis baru.")
+    when = {"scheduledFor": schedule["scheduledFor"],
+            "timezone": schedule.get("timezone") or RELEASE_TIMEZONE}
+
     if tiktok_only:
         tk = os.environ.get("ZERNIO_TIKTOK_ACCOUNT_ID", "").strip()
         caption = (meta.get("tiktok_caption") or meta.get("title") or "")[:2200]
-        when = ({"publishNow": True} if not (schedule and schedule.get("scheduledFor"))
-                else {"scheduledFor": schedule["scheduledFor"],
-                      "timezone": schedule.get("timezone") or "Asia/Jakarta"})
         return {
             **when,
             "content": caption,
@@ -580,17 +708,8 @@ def build_payload(meta, video_url, thumb_url, visibility=None, schedule=None,
         psd["playlistId"] = playlist
     if meta.get("first_comment"):
         psd["firstComment"] = meta["first_comment"]
-    when = {}
-    if schedule and schedule.get("scheduledFor"):
-        # Dijadwalkan, bukan tayang sekarang: `scheduledFor` + `timezone`
-        # menggantikan `publishNow`. Tanpa zona, Zernio membaca jam itu sebagai
-        # waktu lokal `timezone`; dengan zona, nilainya dipakai apa adanya.
-        when = {
-            "scheduledFor": schedule["scheduledFor"],
-            "timezone": schedule.get("timezone") or "Asia/Jakarta",
-        }
-    else:
-        when = {"publishNow": True}
+    # `when` was created above only after a future schedule was supplied.
+    # There is deliberately no publishNow fallback in this release path.
     return {
         **when,
         "content": meta["description"],
@@ -605,6 +724,10 @@ def run(ep, media_dir, send, visibility, check_media=True, request=None, force=F
     WARNS.clear()
     meta = load_meta(ep)
     print(f"\n=== {ep} · {meta['title']} ({len(meta['title'])} karakter) ===")
+    if send:
+        # Do this before master validation or any network call. `--send` cannot
+        # bypass the queue/authorization/timing contract via a direct CLI call.
+        validate_release_request(request)
     validate(meta, media_dir, check_media)
 
     key = (os.environ.get("ZERNIO_API_KEY", "").strip()
@@ -749,6 +872,8 @@ def main():
     ap.add_argument("--send", action="store_true", help="benar-benar unggah (tanpa ini = dry-run)")
     ap.add_argument("--visibility", choices=["public", "unlisted", "private"])
     ap.add_argument("--request", help="berkas antrean (11_CONTENT/06_UPLOAD/queue/*.json)")
+    ap.add_argument("--validate-request", action="store_true",
+                    help="validasi otorisasi, jadwal Asia/Jakarta, dan jarak batch tanpa media/API")
     ap.add_argument("--tiktok-only", action="store_true",
                     help="post ke TikTok saja (Zernio), bukan YouTube")
     ap.add_argument("--force", action="store_true",
@@ -783,6 +908,23 @@ def main():
         args.episode = ep_from_request
         print(f"permintaan: {args.request} → {ep_from_request} "
               f"(status {(request.get('status') or '?')})")
+
+    if args.validate_request:
+        if not request:
+            fail("--validate-request memerlukan --request FILE.json")
+        validate_release_request(request)
+        print("  gerbang rilis: otorisasi, waktu, dan cadence lolos (belum ada unggahan).")
+        return 0
+
+    if args.send and args.all:
+        fail("--all --send diblokir: rilis batch harus satu episode terjadwal per antrean/push.")
+    if args.send and not request:
+        fail("--send memerlukan --request antrean yang lolos gerbang rilis; unggahan langsung diblokir.")
+    if args.send:
+        try:
+            pathlib.Path(args.request).resolve().relative_to(QUEUE_DIR.resolve())
+        except ValueError:
+            fail("--send hanya menerima request yang tersimpan di 11_CONTENT/06_UPLOAD/queue/.")
 
     eps = ([p.stem for p in sorted(META_DIR.glob("EP*.json"))]
            if args.all else [args.episode])
